@@ -1,0 +1,2 @@
+pypdf>=5.0,<7
+# OCR opcional para PDFs escaneados: instale pymupdf, pytesseract, pillow e o executável Tesseract.
