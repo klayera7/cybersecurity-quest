@@ -9,9 +9,13 @@
     <script>
       try {
         const saved = localStorage.getItem('netsec-theme');
-        const mode = saved || 'system';
+        const progress = JSON.parse(localStorage.getItem('netsec-progress-v1') || 'null');
+        const mode = progress?.theme || saved || 'system';
         const dark = mode === 'dark' || (mode === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
         document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        const storedLocale = progress?.locale === 'en-US' ? 'en' : progress?.locale;
+        const browser = navigator.language.toLowerCase();
+        document.documentElement.lang = storedLocale || (browser.startsWith('en') ? 'en' : browser.startsWith('es') ? 'es' : browser.startsWith('zh') ? 'zh-CN' : browser.startsWith('fr') ? 'fr' : 'pt-BR');
       } catch { document.documentElement.dataset.theme = 'dark'; }
     </script>
   </head>

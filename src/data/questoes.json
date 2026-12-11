@@ -11,7 +11,7 @@
     ],
     "gabarito": "Ethernet",
     "explicacao": "Ethernet é a tecnologia LAN cabeada predominante, padronizada pela família IEEE 802.3.",
-    "assunto": "Fundamentos",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Ethernet",
       "Fundamentos"
@@ -37,7 +37,7 @@
     ],
     "gabarito": "Ethernet",
     "explicacao": "Ethernet é a tecnologia LAN cabeada predominante, padronizada pela família IEEE 802.3.",
-    "assunto": "Fundamentos",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Ethernet",
       "Fundamentos"
@@ -63,7 +63,7 @@
     ],
     "gabarito": "Ethernet",
     "explicacao": "Ethernet é a tecnologia LAN cabeada predominante, padronizada pela família IEEE 802.3.",
-    "assunto": "Fundamentos",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Ethernet",
       "Fundamentos"
@@ -87,7 +87,7 @@
     ],
     "gabarito": "Certo",
     "explicacao": "Ethernet é a tecnologia LAN cabeada predominante, padronizada pela família IEEE 802.3.",
-    "assunto": "Fundamentos",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Ethernet",
       "Fundamentos"
@@ -113,7 +113,7 @@
     ],
     "gabarito": "Endereço MAC",
     "explicacao": "O endereço MAC identifica uma interface na camada de enlace; ele não substitui o endereço IP roteável.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Endereçamento MAC",
       "Equipamentos"
@@ -139,7 +139,7 @@
     ],
     "gabarito": "Endereço MAC",
     "explicacao": "O endereço MAC identifica uma interface na camada de enlace; ele não substitui o endereço IP roteável.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Endereçamento MAC",
       "Equipamentos"
@@ -165,7 +165,7 @@
     ],
     "gabarito": "Endereço MAC",
     "explicacao": "O endereço MAC identifica uma interface na camada de enlace; ele não substitui o endereço IP roteável.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Endereçamento MAC",
       "Equipamentos"
@@ -189,7 +189,7 @@
     ],
     "gabarito": "Errado",
     "explicacao": "O endereço MAC identifica uma interface na camada de enlace; ele não substitui o endereço IP roteável.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Endereçamento MAC",
       "Equipamentos"
@@ -215,7 +215,7 @@
     ],
     "gabarito": "Switch de camada 2",
     "explicacao": "Um switch de camada 2 encaminha quadros com base na tabela de endereços MAC.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Switch",
       "Equipamentos"
@@ -241,7 +241,7 @@
     ],
     "gabarito": "Switch de camada 2",
     "explicacao": "Um switch de camada 2 encaminha quadros com base na tabela de endereços MAC.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Switch",
       "Equipamentos"
@@ -267,7 +267,7 @@
     ],
     "gabarito": "Switch de camada 2",
     "explicacao": "Um switch de camada 2 encaminha quadros com base na tabela de endereços MAC.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Switch",
       "Equipamentos"
@@ -291,7 +291,7 @@
     ],
     "gabarito": "Certo",
     "explicacao": "Um switch de camada 2 encaminha quadros com base na tabela de endereços MAC.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Switch",
       "Equipamentos"
@@ -317,7 +317,7 @@
     ],
     "gabarito": "Roteador",
     "explicacao": "Um roteador encaminha pacotes entre redes IP distintas usando informações de rota.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Roteador",
       "Equipamentos"
@@ -343,7 +343,7 @@
     ],
     "gabarito": "Roteador",
     "explicacao": "Um roteador encaminha pacotes entre redes IP distintas usando informações de rota.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Roteador",
       "Equipamentos"
@@ -369,7 +369,7 @@
     ],
     "gabarito": "Roteador",
     "explicacao": "Um roteador encaminha pacotes entre redes IP distintas usando informações de rota.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Roteador",
       "Equipamentos"
@@ -393,7 +393,7 @@
     ],
     "gabarito": "Errado",
     "explicacao": "Um roteador encaminha pacotes entre redes IP distintas usando informações de rota.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Roteador",
       "Equipamentos"
@@ -419,7 +419,7 @@
     ],
     "gabarito": "Camada física (OSI 1)",
     "explicacao": "Um hub repete sinais para suas portas e não aprende endereços MAC como um switch.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Hub",
       "Equipamentos"
@@ -445,7 +445,7 @@
     ],
     "gabarito": "Camada física (OSI 1)",
     "explicacao": "Um hub repete sinais para suas portas e não aprende endereços MAC como um switch.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Hub",
       "Equipamentos"
@@ -471,7 +471,7 @@
     ],
     "gabarito": "Camada física (OSI 1)",
     "explicacao": "Um hub repete sinais para suas portas e não aprende endereços MAC como um switch.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Hub",
       "Equipamentos"
@@ -495,7 +495,7 @@
     ],
     "gabarito": "Certo",
     "explicacao": "Um hub repete sinais para suas portas e não aprende endereços MAC como um switch.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Hub",
       "Equipamentos"
@@ -521,7 +521,7 @@
     ],
     "gabarito": "32 bits",
     "explicacao": "Um endereço IPv4 tem 32 bits e costuma ser representado em quatro octetos decimais.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv4",
       "Endereçamento IPv4"
@@ -547,7 +547,7 @@
     ],
     "gabarito": "32 bits",
     "explicacao": "Um endereço IPv4 tem 32 bits e costuma ser representado em quatro octetos decimais.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv4",
       "Endereçamento IPv4"
@@ -573,7 +573,7 @@
     ],
     "gabarito": "32 bits",
     "explicacao": "Um endereço IPv4 tem 32 bits e costuma ser representado em quatro octetos decimais.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv4",
       "Endereçamento IPv4"
@@ -597,7 +597,7 @@
     ],
     "gabarito": "Errado",
     "explicacao": "Um endereço IPv4 tem 32 bits e costuma ser representado em quatro octetos decimais.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv4",
       "Endereçamento IPv4"
@@ -623,7 +623,7 @@
     ],
     "gabarito": "128 bits",
     "explicacao": "IPv6 usa endereços de 128 bits, normalmente escritos em hexadecimal separado por dois-pontos.",
-    "assunto": "Endereçamento IPv6",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv6",
       "Endereçamento IPv6"
@@ -649,7 +649,7 @@
     ],
     "gabarito": "128 bits",
     "explicacao": "IPv6 usa endereços de 128 bits, normalmente escritos em hexadecimal separado por dois-pontos.",
-    "assunto": "Endereçamento IPv6",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv6",
       "Endereçamento IPv6"
@@ -675,7 +675,7 @@
     ],
     "gabarito": "128 bits",
     "explicacao": "IPv6 usa endereços de 128 bits, normalmente escritos em hexadecimal separado por dois-pontos.",
-    "assunto": "Endereçamento IPv6",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv6",
       "Endereçamento IPv6"
@@ -699,7 +699,7 @@
     ],
     "gabarito": "Certo",
     "explicacao": "IPv6 usa endereços de 128 bits, normalmente escritos em hexadecimal separado por dois-pontos.",
-    "assunto": "Endereçamento IPv6",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv6",
       "Endereçamento IPv6"
@@ -725,7 +725,7 @@
     ],
     "gabarito": "Prefixo de rede em notação /n",
     "explicacao": "A notação CIDR indica quantos bits iniciais pertencem ao prefixo da rede, por exemplo /24.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "CIDR",
       "Endereçamento IPv4"
@@ -751,7 +751,7 @@
     ],
     "gabarito": "Prefixo de rede em notação /n",
     "explicacao": "A notação CIDR indica quantos bits iniciais pertencem ao prefixo da rede, por exemplo /24.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "CIDR",
       "Endereçamento IPv4"
@@ -777,7 +777,7 @@
     ],
     "gabarito": "Prefixo de rede em notação /n",
     "explicacao": "A notação CIDR indica quantos bits iniciais pertencem ao prefixo da rede, por exemplo /24.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "CIDR",
       "Endereçamento IPv4"
@@ -801,7 +801,7 @@
     ],
     "gabarito": "Errado",
     "explicacao": "A notação CIDR indica quantos bits iniciais pertencem ao prefixo da rede, por exemplo /24.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "CIDR",
       "Endereçamento IPv4"
@@ -827,7 +827,7 @@
     ],
     "gabarito": "Mapeia IPv4 para endereço MAC na rede local",
     "explicacao": "ARP resolve o endereço de enlace correspondente a um IPv4 no segmento local.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "ARP",
       "Endereçamento IPv4"
@@ -853,7 +853,7 @@
     ],
     "gabarito": "Mapeia IPv4 para endereço MAC na rede local",
     "explicacao": "ARP resolve o endereço de enlace correspondente a um IPv4 no segmento local.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "ARP",
       "Endereçamento IPv4"
@@ -879,7 +879,7 @@
     ],
     "gabarito": "Mapeia IPv4 para endereço MAC na rede local",
     "explicacao": "ARP resolve o endereço de enlace correspondente a um IPv4 no segmento local.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "ARP",
       "Endereçamento IPv4"
@@ -903,7 +903,7 @@
     ],
     "gabarito": "Certo",
     "explicacao": "ARP resolve o endereço de enlace correspondente a um IPv4 no segmento local.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "ARP",
       "Endereçamento IPv4"
@@ -929,7 +929,7 @@
     ],
     "gabarito": "Distribuição dinâmica de parâmetros IP",
     "explicacao": "DHCP entrega parâmetros como endereço IP, máscara, gateway e servidores DNS.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "DHCP",
       "Endereçamento IPv4"
@@ -955,7 +955,7 @@
     ],
     "gabarito": "Distribuição dinâmica de parâmetros IP",
     "explicacao": "DHCP entrega parâmetros como endereço IP, máscara, gateway e servidores DNS.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "DHCP",
       "Endereçamento IPv4"
@@ -981,7 +981,7 @@
     ],
     "gabarito": "Distribuição dinâmica de parâmetros IP",
     "explicacao": "DHCP entrega parâmetros como endereço IP, máscara, gateway e servidores DNS.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "DHCP",
       "Endereçamento IPv4"
@@ -1005,7 +1005,7 @@
     ],
     "gabarito": "Errado",
     "explicacao": "DHCP entrega parâmetros como endereço IP, máscara, gateway e servidores DNS.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "DHCP",
       "Endereçamento IPv4"
@@ -1031,7 +1031,7 @@
     ],
     "gabarito": "Resolução de nomes para registros de recursos",
     "explicacao": "DNS consulta registros como A, AAAA e MX; não é um mecanismo de criptografia por si só.",
-    "assunto": "Aplicação",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "DNS",
       "Aplicação"
@@ -1057,7 +1057,7 @@
     ],
     "gabarito": "Resolução de nomes para registros de recursos",
     "explicacao": "DNS consulta registros como A, AAAA e MX; não é um mecanismo de criptografia por si só.",
-    "assunto": "Aplicação",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "DNS",
       "Aplicação"
@@ -1083,7 +1083,7 @@
     ],
     "gabarito": "Resolução de nomes para registros de recursos",
     "explicacao": "DNS consulta registros como A, AAAA e MX; não é um mecanismo de criptografia por si só.",
-    "assunto": "Aplicação",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "DNS",
       "Aplicação"
@@ -1107,7 +1107,7 @@
     ],
     "gabarito": "Certo",
     "explicacao": "DNS consulta registros como A, AAAA e MX; não é um mecanismo de criptografia por si só.",
-    "assunto": "Aplicação",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "DNS",
       "Aplicação"
@@ -1133,7 +1133,7 @@
     ],
     "gabarito": "Transporte confiável, orientado a conexão e com controle de fluxo",
     "explicacao": "TCP estabelece uma conexão e oferece ordenação, retransmissão e controle de fluxo.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "TCP",
       "Transporte"
@@ -1159,7 +1159,7 @@
     ],
     "gabarito": "Transporte confiável, orientado a conexão e com controle de fluxo",
     "explicacao": "TCP estabelece uma conexão e oferece ordenação, retransmissão e controle de fluxo.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "TCP",
       "Transporte"
@@ -1185,7 +1185,7 @@
     ],
     "gabarito": "Transporte confiável, orientado a conexão e com controle de fluxo",
     "explicacao": "TCP estabelece uma conexão e oferece ordenação, retransmissão e controle de fluxo.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "TCP",
       "Transporte"
@@ -1209,7 +1209,7 @@
     ],
     "gabarito": "Errado",
     "explicacao": "TCP estabelece uma conexão e oferece ordenação, retransmissão e controle de fluxo.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "TCP",
       "Transporte"
@@ -1235,7 +1235,7 @@
     ],
     "gabarito": "Transporte sem conexão e sem garantia de entrega",
     "explicacao": "UDP tem cabeçalho enxuto e não garante entrega, ordenação ou retransmissão.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "UDP",
       "Transporte"
@@ -1261,7 +1261,7 @@
     ],
     "gabarito": "Transporte sem conexão e sem garantia de entrega",
     "explicacao": "UDP tem cabeçalho enxuto e não garante entrega, ordenação ou retransmissão.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "UDP",
       "Transporte"
@@ -1287,7 +1287,7 @@
     ],
     "gabarito": "Transporte sem conexão e sem garantia de entrega",
     "explicacao": "UDP tem cabeçalho enxuto e não garante entrega, ordenação ou retransmissão.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "UDP",
       "Transporte"
@@ -1311,7 +1311,7 @@
     ],
     "gabarito": "Certo",
     "explicacao": "UDP tem cabeçalho enxuto e não garante entrega, ordenação ou retransmissão.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "UDP",
       "Transporte"
@@ -1337,7 +1337,7 @@
     ],
     "gabarito": "SYN, SYN-ACK e ACK",
     "explicacao": "O estabelecimento TCP clássico usa SYN, SYN-ACK e ACK antes da transferência normal de dados.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "Handshake TCP",
       "Transporte"
@@ -1363,7 +1363,7 @@
     ],
     "gabarito": "SYN, SYN-ACK e ACK",
     "explicacao": "O estabelecimento TCP clássico usa SYN, SYN-ACK e ACK antes da transferência normal de dados.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "Handshake TCP",
       "Transporte"
@@ -1389,7 +1389,7 @@
     ],
     "gabarito": "SYN, SYN-ACK e ACK",
     "explicacao": "O estabelecimento TCP clássico usa SYN, SYN-ACK e ACK antes da transferência normal de dados.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "Handshake TCP",
       "Transporte"
@@ -1413,7 +1413,7 @@
     ],
     "gabarito": "Errado",
     "explicacao": "O estabelecimento TCP clássico usa SYN, SYN-ACK e ACK antes da transferência normal de dados.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "Handshake TCP",
       "Transporte"
@@ -1439,7 +1439,7 @@
     ],
     "gabarito": "Mensagens de controle e diagnóstico IP",
     "explicacao": "ICMP reporta condições e auxilia diagnóstico; ping usa Echo Request e Echo Reply.",
-    "assunto": "Rede",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "ICMP",
       "Rede"
@@ -1465,7 +1465,7 @@
     ],
     "gabarito": "Mensagens de controle e diagnóstico IP",
     "explicacao": "ICMP reporta condições e auxilia diagnóstico; ping usa Echo Request e Echo Reply.",
-    "assunto": "Rede",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "ICMP",
       "Rede"
@@ -1491,7 +1491,7 @@
     ],
     "gabarito": "Mensagens de controle e diagnóstico IP",
     "explicacao": "ICMP reporta condições e auxilia diagnóstico; ping usa Echo Request e Echo Reply.",
-    "assunto": "Rede",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "ICMP",
       "Rede"
@@ -1515,7 +1515,7 @@
     ],
     "gabarito": "Certo",
     "explicacao": "ICMP reporta condições e auxilia diagnóstico; ping usa Echo Request e Echo Reply.",
-    "assunto": "Rede",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "ICMP",
       "Rede"
@@ -1541,7 +1541,7 @@
     ],
     "gabarito": "Limitar a vida de um pacote e evitar circulação indefinida",
     "explicacao": "Roteadores decrementam TTL no IPv4 ou Hop Limit no IPv6; ao chegar a zero, descartam o pacote.",
-    "assunto": "Rede",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "TTL / Hop Limit",
       "Rede"
@@ -1567,7 +1567,7 @@
     ],
     "gabarito": "Limitar a vida de um pacote e evitar circulação indefinida",
     "explicacao": "Roteadores decrementam TTL no IPv4 ou Hop Limit no IPv6; ao chegar a zero, descartam o pacote.",
-    "assunto": "Rede",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "TTL / Hop Limit",
       "Rede"
@@ -1593,7 +1593,7 @@
     ],
     "gabarito": "Limitar a vida de um pacote e evitar circulação indefinida",
     "explicacao": "Roteadores decrementam TTL no IPv4 ou Hop Limit no IPv6; ao chegar a zero, descartam o pacote.",
-    "assunto": "Rede",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "TTL / Hop Limit",
       "Rede"
@@ -1617,7 +1617,7 @@
     ],
     "gabarito": "Errado",
     "explicacao": "Roteadores decrementam TTL no IPv4 ou Hop Limit no IPv6; ao chegar a zero, descartam o pacote.",
-    "assunto": "Rede",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "TTL / Hop Limit",
       "Rede"
@@ -1643,7 +1643,7 @@
     ],
     "gabarito": "Traduzir endereços entre domínios de rede",
     "explicacao": "NAT altera informações de endereçamento; PAT também diferencia sessões por portas.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "NAT",
       "Endereçamento IPv4"
@@ -1669,7 +1669,7 @@
     ],
     "gabarito": "Traduzir endereços entre domínios de rede",
     "explicacao": "NAT altera informações de endereçamento; PAT também diferencia sessões por portas.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "NAT",
       "Endereçamento IPv4"
@@ -1695,7 +1695,7 @@
     ],
     "gabarito": "Traduzir endereços entre domínios de rede",
     "explicacao": "NAT altera informações de endereçamento; PAT também diferencia sessões por portas.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "NAT",
       "Endereçamento IPv4"
@@ -1719,7 +1719,7 @@
     ],
     "gabarito": "Certo",
     "explicacao": "NAT altera informações de endereçamento; PAT também diferencia sessões por portas.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "NAT",
       "Endereçamento IPv4"
@@ -1745,7 +1745,7 @@
     ],
     "gabarito": "Segmentação lógica de camada 2",
     "explicacao": "VLAN separa domínios de broadcast logicamente; comunicação entre VLANs requer roteamento.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "VLAN",
       "Equipamentos"
@@ -1771,7 +1771,7 @@
     ],
     "gabarito": "Segmentação lógica de camada 2",
     "explicacao": "VLAN separa domínios de broadcast logicamente; comunicação entre VLANs requer roteamento.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "VLAN",
       "Equipamentos"
@@ -1797,7 +1797,7 @@
     ],
     "gabarito": "Segmentação lógica de camada 2",
     "explicacao": "VLAN separa domínios de broadcast logicamente; comunicação entre VLANs requer roteamento.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "VLAN",
       "Equipamentos"
@@ -1821,7 +1821,7 @@
     ],
     "gabarito": "Errado",
     "explicacao": "VLAN separa domínios de broadcast logicamente; comunicação entre VLANs requer roteamento.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "VLAN",
       "Equipamentos"
@@ -1847,7 +1847,7 @@
     ],
     "gabarito": "Protocolo IGP de estado de enlace",
     "explicacao": "OSPF é um protocolo IGP de estado de enlace que calcula caminhos com base em custo.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "OSPF",
       "Roteamento"
@@ -1873,7 +1873,7 @@
     ],
     "gabarito": "Protocolo IGP de estado de enlace",
     "explicacao": "OSPF é um protocolo IGP de estado de enlace que calcula caminhos com base em custo.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "OSPF",
       "Roteamento"
@@ -1899,7 +1899,7 @@
     ],
     "gabarito": "Protocolo IGP de estado de enlace",
     "explicacao": "OSPF é um protocolo IGP de estado de enlace que calcula caminhos com base em custo.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "OSPF",
       "Roteamento"
@@ -1923,7 +1923,7 @@
     ],
     "gabarito": "Certo",
     "explicacao": "OSPF é um protocolo IGP de estado de enlace que calcula caminhos com base em custo.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "OSPF",
       "Roteamento"
@@ -1949,7 +1949,7 @@
     ],
     "gabarito": "Roteamento entre sistemas autônomos",
     "explicacao": "BGP é o protocolo de roteamento interdomínio usado para trocar rotas entre sistemas autônomos.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "BGP",
       "Roteamento"
@@ -1975,7 +1975,7 @@
     ],
     "gabarito": "Roteamento entre sistemas autônomos",
     "explicacao": "BGP é o protocolo de roteamento interdomínio usado para trocar rotas entre sistemas autônomos.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "BGP",
       "Roteamento"
@@ -2001,7 +2001,7 @@
     ],
     "gabarito": "Roteamento entre sistemas autônomos",
     "explicacao": "BGP é o protocolo de roteamento interdomínio usado para trocar rotas entre sistemas autônomos.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "BGP",
       "Roteamento"
@@ -2025,7 +2025,7 @@
     ],
     "gabarito": "Errado",
     "explicacao": "BGP é o protocolo de roteamento interdomínio usado para trocar rotas entre sistemas autônomos.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "BGP",
       "Roteamento"
@@ -2051,7 +2051,7 @@
     ],
     "gabarito": "255.255.255.0",
     "explicacao": "Um prefixo /24 corresponde à máscara 255.255.255.0 e deixa 8 bits para host em IPv4.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "Máscara /24",
       "Endereçamento IPv4"
@@ -2077,7 +2077,7 @@
     ],
     "gabarito": "255.255.255.0",
     "explicacao": "Um prefixo /24 corresponde à máscara 255.255.255.0 e deixa 8 bits para host em IPv4.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "Máscara /24",
       "Endereçamento IPv4"
@@ -2103,7 +2103,7 @@
     ],
     "gabarito": "255.255.255.0",
     "explicacao": "Um prefixo /24 corresponde à máscara 255.255.255.0 e deixa 8 bits para host em IPv4.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "Máscara /24",
       "Endereçamento IPv4"
@@ -2129,7 +2129,7 @@
     ],
     "gabarito": "255.255.255.0",
     "explicacao": "Um prefixo /24 corresponde à máscara 255.255.255.0 e deixa 8 bits para host em IPv4.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "Máscara /24",
       "Endereçamento IPv4"
@@ -2155,7 +2155,7 @@
     ],
     "gabarito": "10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16",
     "explicacao": "Os intervalos privados IPv4 são definidos na RFC 1918; eles não são globalmente roteáveis.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv4 privado",
       "Endereçamento IPv4"
@@ -2181,7 +2181,7 @@
     ],
     "gabarito": "10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16",
     "explicacao": "Os intervalos privados IPv4 são definidos na RFC 1918; eles não são globalmente roteáveis.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv4 privado",
       "Endereçamento IPv4"
@@ -2207,7 +2207,7 @@
     ],
     "gabarito": "10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16",
     "explicacao": "Os intervalos privados IPv4 são definidos na RFC 1918; eles não são globalmente roteáveis.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv4 privado",
       "Endereçamento IPv4"
@@ -2233,7 +2233,7 @@
     ],
     "gabarito": "10.0.0.0/8, 172.16.0.0/12 e 192.168.0.0/16",
     "explicacao": "Os intervalos privados IPv4 são definidos na RFC 1918; eles não são globalmente roteáveis.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv4 privado",
       "Endereçamento IPv4"
@@ -2259,7 +2259,7 @@
     ],
     "gabarito": "FE80::/10",
     "explicacao": "Endereços IPv6 link-local ficam no escopo do enlace e usam o bloco FE80::/10.",
-    "assunto": "Endereçamento IPv6",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv6 link-local",
       "Endereçamento IPv6"
@@ -2285,7 +2285,7 @@
     ],
     "gabarito": "FE80::/10",
     "explicacao": "Endereços IPv6 link-local ficam no escopo do enlace e usam o bloco FE80::/10.",
-    "assunto": "Endereçamento IPv6",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv6 link-local",
       "Endereçamento IPv6"
@@ -2311,7 +2311,7 @@
     ],
     "gabarito": "FE80::/10",
     "explicacao": "Endereços IPv6 link-local ficam no escopo do enlace e usam o bloco FE80::/10.",
-    "assunto": "Endereçamento IPv6",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv6 link-local",
       "Endereçamento IPv6"
@@ -2337,7 +2337,7 @@
     ],
     "gabarito": "FE80::/10",
     "explicacao": "Endereços IPv6 link-local ficam no escopo do enlace e usam o bloco FE80::/10.",
-    "assunto": "Endereçamento IPv6",
+    "assunto": "Endereçamento IP",
     "tags": [
       "IPv6 link-local",
       "Endereçamento IPv6"
@@ -2675,7 +2675,7 @@
     ],
     "gabarito": "Transmitir e receber simultaneamente",
     "explicacao": "Full duplex permite transmissão e recepção ao mesmo tempo; half duplex alterna os sentidos.",
-    "assunto": "Transmissão de dados",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Full duplex",
       "Transmissão de dados"
@@ -2701,7 +2701,7 @@
     ],
     "gabarito": "Transmitir e receber simultaneamente",
     "explicacao": "Full duplex permite transmissão e recepção ao mesmo tempo; half duplex alterna os sentidos.",
-    "assunto": "Transmissão de dados",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Full duplex",
       "Transmissão de dados"
@@ -2727,7 +2727,7 @@
     ],
     "gabarito": "Transmitir e receber simultaneamente",
     "explicacao": "Full duplex permite transmissão e recepção ao mesmo tempo; half duplex alterna os sentidos.",
-    "assunto": "Transmissão de dados",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Full duplex",
       "Transmissão de dados"
@@ -2753,7 +2753,7 @@
     ],
     "gabarito": "Transmitir e receber simultaneamente",
     "explicacao": "Full duplex permite transmissão e recepção ao mesmo tempo; half duplex alterna os sentidos.",
-    "assunto": "Transmissão de dados",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Full duplex",
       "Transmissão de dados"
@@ -2779,7 +2779,7 @@
     ],
     "gabarito": "Núcleo menor e propagação de um modo, adequada a longas distâncias",
     "explicacao": "Fibra monomodo tem núcleo pequeno e é adequada a enlaces de maior alcance, conforme óptica e transceptores.",
-    "assunto": "Topologias e cabeamento",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Fibra monomodo",
       "Topologias e cabeamento"
@@ -2805,7 +2805,7 @@
     ],
     "gabarito": "Núcleo menor e propagação de um modo, adequada a longas distâncias",
     "explicacao": "Fibra monomodo tem núcleo pequeno e é adequada a enlaces de maior alcance, conforme óptica e transceptores.",
-    "assunto": "Topologias e cabeamento",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Fibra monomodo",
       "Topologias e cabeamento"
@@ -2831,7 +2831,7 @@
     ],
     "gabarito": "Núcleo menor e propagação de um modo, adequada a longas distâncias",
     "explicacao": "Fibra monomodo tem núcleo pequeno e é adequada a enlaces de maior alcance, conforme óptica e transceptores.",
-    "assunto": "Topologias e cabeamento",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Fibra monomodo",
       "Topologias e cabeamento"
@@ -2857,7 +2857,7 @@
     ],
     "gabarito": "Núcleo menor e propagação de um modo, adequada a longas distâncias",
     "explicacao": "Fibra monomodo tem núcleo pequeno e é adequada a enlaces de maior alcance, conforme óptica e transceptores.",
-    "assunto": "Topologias e cabeamento",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Fibra monomodo",
       "Topologias e cabeamento"
@@ -2883,7 +2883,7 @@
     ],
     "gabarito": "Taxa efetiva de dados entregue em uma comunicação",
     "explicacao": "Throughput mede a vazão efetiva; pode ser menor que a largura de banda nominal.",
-    "assunto": "Desempenho",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Throughput",
       "Desempenho"
@@ -2909,7 +2909,7 @@
     ],
     "gabarito": "Taxa efetiva de dados entregue em uma comunicação",
     "explicacao": "Throughput mede a vazão efetiva; pode ser menor que a largura de banda nominal.",
-    "assunto": "Desempenho",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Throughput",
       "Desempenho"
@@ -2935,7 +2935,7 @@
     ],
     "gabarito": "Taxa efetiva de dados entregue em uma comunicação",
     "explicacao": "Throughput mede a vazão efetiva; pode ser menor que a largura de banda nominal.",
-    "assunto": "Desempenho",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Throughput",
       "Desempenho"
@@ -2961,7 +2961,7 @@
     ],
     "gabarito": "Taxa efetiva de dados entregue em uma comunicação",
     "explicacao": "Throughput mede a vazão efetiva; pode ser menor que a largura de banda nominal.",
-    "assunto": "Desempenho",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Throughput",
       "Desempenho"
@@ -2987,7 +2987,7 @@
     ],
     "gabarito": "Tempo que um dado leva para atravessar o sistema ou caminho",
     "explicacao": "Latência expressa atraso; throughput expressa taxa de transferência e são métricas diferentes.",
-    "assunto": "Desempenho",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Latência",
       "Desempenho"
@@ -3013,7 +3013,7 @@
     ],
     "gabarito": "Tempo que um dado leva para atravessar o sistema ou caminho",
     "explicacao": "Latência expressa atraso; throughput expressa taxa de transferência e são métricas diferentes.",
-    "assunto": "Desempenho",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Latência",
       "Desempenho"
@@ -3039,7 +3039,7 @@
     ],
     "gabarito": "Tempo que um dado leva para atravessar o sistema ou caminho",
     "explicacao": "Latência expressa atraso; throughput expressa taxa de transferência e são métricas diferentes.",
-    "assunto": "Desempenho",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Latência",
       "Desempenho"
@@ -3065,7 +3065,7 @@
     ],
     "gabarito": "Tempo que um dado leva para atravessar o sistema ou caminho",
     "explicacao": "Latência expressa atraso; throughput expressa taxa de transferência e são métricas diferentes.",
-    "assunto": "Desempenho",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Latência",
       "Desempenho"
@@ -3091,7 +3091,7 @@
     ],
     "gabarito": "Classificar e tratar tráfego com políticas de prioridade e recursos",
     "explicacao": "QoS pode classificar, marcar, enfileirar e moldar tráfego, mas não cria largura de banda ilimitada.",
-    "assunto": "Desempenho",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "QoS",
       "Desempenho"
@@ -3117,7 +3117,7 @@
     ],
     "gabarito": "Classificar e tratar tráfego com políticas de prioridade e recursos",
     "explicacao": "QoS pode classificar, marcar, enfileirar e moldar tráfego, mas não cria largura de banda ilimitada.",
-    "assunto": "Desempenho",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "QoS",
       "Desempenho"
@@ -3143,7 +3143,7 @@
     ],
     "gabarito": "Classificar e tratar tráfego com políticas de prioridade e recursos",
     "explicacao": "QoS pode classificar, marcar, enfileirar e moldar tráfego, mas não cria largura de banda ilimitada.",
-    "assunto": "Desempenho",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "QoS",
       "Desempenho"
@@ -3169,7 +3169,7 @@
     ],
     "gabarito": "Classificar e tratar tráfego com políticas de prioridade e recursos",
     "explicacao": "QoS pode classificar, marcar, enfileirar e moldar tráfego, mas não cria largura de banda ilimitada.",
-    "assunto": "Desempenho",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "QoS",
       "Desempenho"
@@ -3195,7 +3195,7 @@
     ],
     "gabarito": "Entrega de tráfego a um grupo de receptores inscritos",
     "explicacao": "Multicast envia a um grupo; não é sinônimo de broadcast para todos os hosts.",
-    "assunto": "Multicast",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "Multicast",
       "Multicast"
@@ -3221,7 +3221,7 @@
     ],
     "gabarito": "Entrega de tráfego a um grupo de receptores inscritos",
     "explicacao": "Multicast envia a um grupo; não é sinônimo de broadcast para todos os hosts.",
-    "assunto": "Multicast",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "Multicast",
       "Multicast"
@@ -3247,7 +3247,7 @@
     ],
     "gabarito": "Entrega de tráfego a um grupo de receptores inscritos",
     "explicacao": "Multicast envia a um grupo; não é sinônimo de broadcast para todos os hosts.",
-    "assunto": "Multicast",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "Multicast",
       "Multicast"
@@ -3273,7 +3273,7 @@
     ],
     "gabarito": "Entrega de tráfego a um grupo de receptores inscritos",
     "explicacao": "Multicast envia a um grupo; não é sinônimo de broadcast para todos os hosts.",
-    "assunto": "Multicast",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "Multicast",
       "Multicast"
@@ -3299,7 +3299,7 @@
     ],
     "gabarito": "Descoberta de vizinhos e funções locais via ICMPv6",
     "explicacao": "NDP usa ICMPv6 para descoberta de vizinhos, roteadores e resolução de endereços no enlace.",
-    "assunto": "Endereçamento IPv6",
+    "assunto": "Endereçamento IP",
     "tags": [
       "NDP",
       "Endereçamento IPv6"
@@ -3325,7 +3325,7 @@
     ],
     "gabarito": "Descoberta de vizinhos e funções locais via ICMPv6",
     "explicacao": "NDP usa ICMPv6 para descoberta de vizinhos, roteadores e resolução de endereços no enlace.",
-    "assunto": "Endereçamento IPv6",
+    "assunto": "Endereçamento IP",
     "tags": [
       "NDP",
       "Endereçamento IPv6"
@@ -3351,7 +3351,7 @@
     ],
     "gabarito": "Descoberta de vizinhos e funções locais via ICMPv6",
     "explicacao": "NDP usa ICMPv6 para descoberta de vizinhos, roteadores e resolução de endereços no enlace.",
-    "assunto": "Endereçamento IPv6",
+    "assunto": "Endereçamento IP",
     "tags": [
       "NDP",
       "Endereçamento IPv6"
@@ -3377,7 +3377,7 @@
     ],
     "gabarito": "Descoberta de vizinhos e funções locais via ICMPv6",
     "explicacao": "NDP usa ICMPv6 para descoberta de vizinhos, roteadores e resolução de endereços no enlace.",
-    "assunto": "Endereçamento IPv6",
+    "assunto": "Endereçamento IP",
     "tags": [
       "NDP",
       "Endereçamento IPv6"
@@ -3403,7 +3403,7 @@
     ],
     "gabarito": "Proteger canais de comunicação com criptografia e autenticação negociadas",
     "explicacao": "TLS protege dados em trânsito e autentica o servidor com certificado quando configurado corretamente.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "TLS",
       "Segurança de redes"
@@ -3429,7 +3429,7 @@
     ],
     "gabarito": "Proteger canais de comunicação com criptografia e autenticação negociadas",
     "explicacao": "TLS protege dados em trânsito e autentica o servidor com certificado quando configurado corretamente.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "TLS",
       "Segurança de redes"
@@ -3455,7 +3455,7 @@
     ],
     "gabarito": "Proteger canais de comunicação com criptografia e autenticação negociadas",
     "explicacao": "TLS protege dados em trânsito e autentica o servidor com certificado quando configurado corretamente.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "TLS",
       "Segurança de redes"
@@ -3481,7 +3481,7 @@
     ],
     "gabarito": "Proteger canais de comunicação com criptografia e autenticação negociadas",
     "explicacao": "TLS protege dados em trânsito e autentica o servidor com certificado quando configurado corretamente.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "TLS",
       "Segurança de redes"
@@ -3507,7 +3507,7 @@
     ],
     "gabarito": "Identificar um endpoint de serviço dentro de um host",
     "explicacao": "Portas TCP/UDP identificam processos ou serviços de transporte em um host.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "Porta TCP",
       "Transporte"
@@ -3533,7 +3533,7 @@
     ],
     "gabarito": "Identificar um endpoint de serviço dentro de um host",
     "explicacao": "Portas TCP/UDP identificam processos ou serviços de transporte em um host.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "Porta TCP",
       "Transporte"
@@ -3559,7 +3559,7 @@
     ],
     "gabarito": "Identificar um endpoint de serviço dentro de um host",
     "explicacao": "Portas TCP/UDP identificam processos ou serviços de transporte em um host.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "Porta TCP",
       "Transporte"
@@ -3585,7 +3585,7 @@
     ],
     "gabarito": "Identificar um endpoint de serviço dentro de um host",
     "explicacao": "Portas TCP/UDP identificam processos ou serviços de transporte em um host.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "Porta TCP",
       "Transporte"
@@ -3611,7 +3611,7 @@
     ],
     "gabarito": "Intermediar clientes externos e encaminhar requisições a servidores de origem",
     "explicacao": "Um proxy reverso fica diante de servidores e pode aplicar cache, TLS ou distribuição de requisições.",
-    "assunto": "Modelos e serviços",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Proxy reverso",
       "Modelos e serviços"
@@ -3637,7 +3637,7 @@
     ],
     "gabarito": "Intermediar clientes externos e encaminhar requisições a servidores de origem",
     "explicacao": "Um proxy reverso fica diante de servidores e pode aplicar cache, TLS ou distribuição de requisições.",
-    "assunto": "Modelos e serviços",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Proxy reverso",
       "Modelos e serviços"
@@ -3663,7 +3663,7 @@
     ],
     "gabarito": "Intermediar clientes externos e encaminhar requisições a servidores de origem",
     "explicacao": "Um proxy reverso fica diante de servidores e pode aplicar cache, TLS ou distribuição de requisições.",
-    "assunto": "Modelos e serviços",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Proxy reverso",
       "Modelos e serviços"
@@ -3689,7 +3689,7 @@
     ],
     "gabarito": "Intermediar clientes externos e encaminhar requisições a servidores de origem",
     "explicacao": "Um proxy reverso fica diante de servidores e pode aplicar cache, TLS ou distribuição de requisições.",
-    "assunto": "Modelos e serviços",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Proxy reverso",
       "Modelos e serviços"
@@ -3715,7 +3715,7 @@
     ],
     "gabarito": "Distribuir conteúdo em pontos de presença próximos aos usuários",
     "explicacao": "CDNs reduzem latência ao entregar conteúdo a partir de pontos de presença distribuídos.",
-    "assunto": "Modelos e serviços",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "CDN",
       "Modelos e serviços"
@@ -3741,7 +3741,7 @@
     ],
     "gabarito": "Distribuir conteúdo em pontos de presença próximos aos usuários",
     "explicacao": "CDNs reduzem latência ao entregar conteúdo a partir de pontos de presença distribuídos.",
-    "assunto": "Modelos e serviços",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "CDN",
       "Modelos e serviços"
@@ -3767,7 +3767,7 @@
     ],
     "gabarito": "Distribuir conteúdo em pontos de presença próximos aos usuários",
     "explicacao": "CDNs reduzem latência ao entregar conteúdo a partir de pontos de presença distribuídos.",
-    "assunto": "Modelos e serviços",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "CDN",
       "Modelos e serviços"
@@ -3793,7 +3793,7 @@
     ],
     "gabarito": "Distribuir conteúdo em pontos de presença próximos aos usuários",
     "explicacao": "CDNs reduzem latência ao entregar conteúdo a partir de pontos de presença distribuídos.",
-    "assunto": "Modelos e serviços",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "CDN",
       "Modelos e serviços"
@@ -3819,7 +3819,7 @@
     ],
     "gabarito": "Protocolo IGP de vetor de distância com métrica de saltos",
     "explicacao": "RIP é um IGP de vetor de distância; sua métrica clássica é a contagem de saltos.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "RIP",
       "Roteamento"
@@ -3845,7 +3845,7 @@
     ],
     "gabarito": "Protocolo IGP de vetor de distância com métrica de saltos",
     "explicacao": "RIP é um IGP de vetor de distância; sua métrica clássica é a contagem de saltos.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "RIP",
       "Roteamento"
@@ -3871,7 +3871,7 @@
     ],
     "gabarito": "Protocolo IGP de vetor de distância com métrica de saltos",
     "explicacao": "RIP é um IGP de vetor de distância; sua métrica clássica é a contagem de saltos.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "RIP",
       "Roteamento"
@@ -3897,7 +3897,7 @@
     ],
     "gabarito": "Protocolo IGP de vetor de distância com métrica de saltos",
     "explicacao": "RIP é um IGP de vetor de distância; sua métrica clássica é a contagem de saltos.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "RIP",
       "Roteamento"
@@ -3923,7 +3923,7 @@
     ],
     "gabarito": "Ataque de negação de serviço que consome recursos com conexões TCP incompletas",
     "explicacao": "Um SYN flood explora o estado de conexões TCP semiabertas para esgotar recursos.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "SYN flood",
       "Segurança",
@@ -3950,7 +3950,7 @@
     ],
     "gabarito": "Ataque de negação de serviço que consome recursos com conexões TCP incompletas",
     "explicacao": "Um SYN flood explora o estado de conexões TCP semiabertas para esgotar recursos.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "SYN flood",
       "Segurança",
@@ -3977,7 +3977,7 @@
     ],
     "gabarito": "Ataque de negação de serviço que consome recursos com conexões TCP incompletas",
     "explicacao": "Um SYN flood explora o estado de conexões TCP semiabertas para esgotar recursos.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "SYN flood",
       "Segurança",
@@ -4004,7 +4004,7 @@
     ],
     "gabarito": "Ataque de negação de serviço que consome recursos com conexões TCP incompletas",
     "explicacao": "Um SYN flood explora o estado de conexões TCP semiabertas para esgotar recursos.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "SYN flood",
       "Segurança",
@@ -4031,7 +4031,7 @@
     ],
     "gabarito": "Filtrar tráfego considerando estado e contexto das conexões",
     "explicacao": "Firewalls stateful acompanham estados de conexão para avaliar pacotes relacionados a sessões.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Firewall stateful",
       "Segurança",
@@ -4058,7 +4058,7 @@
     ],
     "gabarito": "Filtrar tráfego considerando estado e contexto das conexões",
     "explicacao": "Firewalls stateful acompanham estados de conexão para avaliar pacotes relacionados a sessões.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Firewall stateful",
       "Segurança",
@@ -4085,7 +4085,7 @@
     ],
     "gabarito": "Filtrar tráfego considerando estado e contexto das conexões",
     "explicacao": "Firewalls stateful acompanham estados de conexão para avaliar pacotes relacionados a sessões.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Firewall stateful",
       "Segurança",
@@ -4112,7 +4112,7 @@
     ],
     "gabarito": "Filtrar tráfego considerando estado e contexto das conexões",
     "explicacao": "Firewalls stateful acompanham estados de conexão para avaliar pacotes relacionados a sessões.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Firewall stateful",
       "Segurança",
@@ -4139,7 +4139,7 @@
     ],
     "gabarito": "Filtrar e proteger tráfego HTTP/HTTPS de aplicações web",
     "explicacao": "WAF aplica controles voltados a requisições web, como regras contra padrões comuns de exploração.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "WAF",
       "Segurança",
@@ -4166,7 +4166,7 @@
     ],
     "gabarito": "Filtrar e proteger tráfego HTTP/HTTPS de aplicações web",
     "explicacao": "WAF aplica controles voltados a requisições web, como regras contra padrões comuns de exploração.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "WAF",
       "Segurança",
@@ -4193,7 +4193,7 @@
     ],
     "gabarito": "Filtrar e proteger tráfego HTTP/HTTPS de aplicações web",
     "explicacao": "WAF aplica controles voltados a requisições web, como regras contra padrões comuns de exploração.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "WAF",
       "Segurança",
@@ -4220,7 +4220,7 @@
     ],
     "gabarito": "Filtrar e proteger tráfego HTTP/HTTPS de aplicações web",
     "explicacao": "WAF aplica controles voltados a requisições web, como regras contra padrões comuns de exploração.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "WAF",
       "Segurança",
@@ -4247,7 +4247,7 @@
     ],
     "gabarito": "Detectar eventos suspeitos e gerar alertas",
     "explicacao": "IDS observa eventos e alerta; bloquear tráfego automaticamente é função típica de prevenção/IPS.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "IDS",
       "Segurança",
@@ -4274,7 +4274,7 @@
     ],
     "gabarito": "Detectar eventos suspeitos e gerar alertas",
     "explicacao": "IDS observa eventos e alerta; bloquear tráfego automaticamente é função típica de prevenção/IPS.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "IDS",
       "Segurança",
@@ -4301,7 +4301,7 @@
     ],
     "gabarito": "Detectar eventos suspeitos e gerar alertas",
     "explicacao": "IDS observa eventos e alerta; bloquear tráfego automaticamente é função típica de prevenção/IPS.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "IDS",
       "Segurança",
@@ -4328,7 +4328,7 @@
     ],
     "gabarito": "Detectar eventos suspeitos e gerar alertas",
     "explicacao": "IDS observa eventos e alerta; bloquear tráfego automaticamente é função típica de prevenção/IPS.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "IDS",
       "Segurança",
@@ -4355,7 +4355,7 @@
     ],
     "gabarito": "Detectar e prevenir tráfego malicioso, normalmente em linha",
     "explicacao": "IPS pode bloquear tráfego identificado como malicioso quando colocado em linha e configurado adequadamente.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "IPS",
       "Segurança",
@@ -4382,7 +4382,7 @@
     ],
     "gabarito": "Detectar e prevenir tráfego malicioso, normalmente em linha",
     "explicacao": "IPS pode bloquear tráfego identificado como malicioso quando colocado em linha e configurado adequadamente.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "IPS",
       "Segurança",
@@ -4409,7 +4409,7 @@
     ],
     "gabarito": "Detectar e prevenir tráfego malicioso, normalmente em linha",
     "explicacao": "IPS pode bloquear tráfego identificado como malicioso quando colocado em linha e configurado adequadamente.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "IPS",
       "Segurança",
@@ -4436,7 +4436,7 @@
     ],
     "gabarito": "Detectar e prevenir tráfego malicioso, normalmente em linha",
     "explicacao": "IPS pode bloquear tráfego identificado como malicioso quando colocado em linha e configurado adequadamente.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "IPS",
       "Segurança",
@@ -4463,7 +4463,7 @@
     ],
     "gabarito": "Centralizar, correlacionar e analisar eventos e logs de segurança",
     "explicacao": "SIEM agrega e correlaciona eventos de diferentes fontes para apoiar detecção e investigação.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "SIEM",
       "Segurança",
@@ -4490,7 +4490,7 @@
     ],
     "gabarito": "Centralizar, correlacionar e analisar eventos e logs de segurança",
     "explicacao": "SIEM agrega e correlaciona eventos de diferentes fontes para apoiar detecção e investigação.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "SIEM",
       "Segurança",
@@ -4517,7 +4517,7 @@
     ],
     "gabarito": "Centralizar, correlacionar e analisar eventos e logs de segurança",
     "explicacao": "SIEM agrega e correlaciona eventos de diferentes fontes para apoiar detecção e investigação.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "SIEM",
       "Segurança",
@@ -4544,7 +4544,7 @@
     ],
     "gabarito": "Centralizar, correlacionar e analisar eventos e logs de segurança",
     "explicacao": "SIEM agrega e correlaciona eventos de diferentes fontes para apoiar detecção e investigação.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "SIEM",
       "Segurança",
@@ -4571,7 +4571,7 @@
     ],
     "gabarito": "Equipe ou função operacional que monitora e responde a eventos de segurança",
     "explicacao": "Um SOC organiza pessoas, processos e tecnologia para operações e resposta de segurança.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "SOC",
       "Segurança",
@@ -4598,7 +4598,7 @@
     ],
     "gabarito": "Equipe ou função operacional que monitora e responde a eventos de segurança",
     "explicacao": "Um SOC organiza pessoas, processos e tecnologia para operações e resposta de segurança.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "SOC",
       "Segurança",
@@ -4625,7 +4625,7 @@
     ],
     "gabarito": "Equipe ou função operacional que monitora e responde a eventos de segurança",
     "explicacao": "Um SOC organiza pessoas, processos e tecnologia para operações e resposta de segurança.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "SOC",
       "Segurança",
@@ -4652,7 +4652,7 @@
     ],
     "gabarito": "Equipe ou função operacional que monitora e responde a eventos de segurança",
     "explicacao": "Um SOC organiza pessoas, processos e tecnologia para operações e resposta de segurança.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "SOC",
       "Segurança",
@@ -4679,7 +4679,7 @@
     ],
     "gabarito": "Enganar pessoas com mensagens ou páginas falsas para obter dados ou induzir ações",
     "explicacao": "Phishing usa engenharia social para induzir a vítima a revelar dados ou executar ações.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Phishing",
       "Ataques e ameaças",
@@ -4706,7 +4706,7 @@
     ],
     "gabarito": "Enganar pessoas com mensagens ou páginas falsas para obter dados ou induzir ações",
     "explicacao": "Phishing usa engenharia social para induzir a vítima a revelar dados ou executar ações.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Phishing",
       "Ataques e ameaças",
@@ -4733,7 +4733,7 @@
     ],
     "gabarito": "Enganar pessoas com mensagens ou páginas falsas para obter dados ou induzir ações",
     "explicacao": "Phishing usa engenharia social para induzir a vítima a revelar dados ou executar ações.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Phishing",
       "Ataques e ameaças",
@@ -4760,7 +4760,7 @@
     ],
     "gabarito": "Enganar pessoas com mensagens ou páginas falsas para obter dados ou induzir ações",
     "explicacao": "Phishing usa engenharia social para induzir a vítima a revelar dados ou executar ações.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Phishing",
       "Ataques e ameaças",
@@ -4787,7 +4787,7 @@
     ],
     "gabarito": "Malware que bloqueia ou cifra dados e exige resgate",
     "explicacao": "Ransomware costuma cifrar ou bloquear dados e extorquir a vítima; backup isolado ajuda na recuperação.",
-    "assunto": "Malwares",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Ransomware",
       "Malwares",
@@ -4814,7 +4814,7 @@
     ],
     "gabarito": "Malware que bloqueia ou cifra dados e exige resgate",
     "explicacao": "Ransomware costuma cifrar ou bloquear dados e extorquir a vítima; backup isolado ajuda na recuperação.",
-    "assunto": "Malwares",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Ransomware",
       "Malwares",
@@ -4841,7 +4841,7 @@
     ],
     "gabarito": "Malware que bloqueia ou cifra dados e exige resgate",
     "explicacao": "Ransomware costuma cifrar ou bloquear dados e extorquir a vítima; backup isolado ajuda na recuperação.",
-    "assunto": "Malwares",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Ransomware",
       "Malwares",
@@ -4868,7 +4868,7 @@
     ],
     "gabarito": "Malware que bloqueia ou cifra dados e exige resgate",
     "explicacao": "Ransomware costuma cifrar ou bloquear dados e extorquir a vítima; backup isolado ajuda na recuperação.",
-    "assunto": "Malwares",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Ransomware",
       "Malwares",
@@ -4895,7 +4895,7 @@
     ],
     "gabarito": "Inserir entrada não confiável que altera a consulta SQL da aplicação",
     "explicacao": "SQL injection ocorre quando dados controlados por usuário alteram a estrutura de uma consulta SQL.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "SQL injection",
       "Ataques e ameaças",
@@ -4922,7 +4922,7 @@
     ],
     "gabarito": "Inserir entrada não confiável que altera a consulta SQL da aplicação",
     "explicacao": "SQL injection ocorre quando dados controlados por usuário alteram a estrutura de uma consulta SQL.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "SQL injection",
       "Ataques e ameaças",
@@ -4949,7 +4949,7 @@
     ],
     "gabarito": "Inserir entrada não confiável que altera a consulta SQL da aplicação",
     "explicacao": "SQL injection ocorre quando dados controlados por usuário alteram a estrutura de uma consulta SQL.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "SQL injection",
       "Ataques e ameaças",
@@ -4976,7 +4976,7 @@
     ],
     "gabarito": "Inserir entrada não confiável que altera a consulta SQL da aplicação",
     "explicacao": "SQL injection ocorre quando dados controlados por usuário alteram a estrutura de uma consulta SQL.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "SQL injection",
       "Ataques e ameaças",
@@ -5003,7 +5003,7 @@
     ],
     "gabarito": "Injetar script que será executado no navegador de usuários",
     "explicacao": "XSS explora tratamento inadequado de conteúdo e executa script no contexto do navegador.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "XSS",
       "Ataques e ameaças",
@@ -5030,7 +5030,7 @@
     ],
     "gabarito": "Injetar script que será executado no navegador de usuários",
     "explicacao": "XSS explora tratamento inadequado de conteúdo e executa script no contexto do navegador.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "XSS",
       "Ataques e ameaças",
@@ -5057,7 +5057,7 @@
     ],
     "gabarito": "Injetar script que será executado no navegador de usuários",
     "explicacao": "XSS explora tratamento inadequado de conteúdo e executa script no contexto do navegador.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "XSS",
       "Ataques e ameaças",
@@ -5084,7 +5084,7 @@
     ],
     "gabarito": "Injetar script que será executado no navegador de usuários",
     "explicacao": "XSS explora tratamento inadequado de conteúdo e executa script no contexto do navegador.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "XSS",
       "Ataques e ameaças",
@@ -5111,7 +5111,7 @@
     ],
     "gabarito": "Enviar mensagens ARP falsas para associar IP de terceiros ao MAC do atacante",
     "explicacao": "ARP spoofing pode envenenar a tabela de vizinhos IPv4 e facilitar interceptação local.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "ARP spoofing",
       "Ataques e ameaças",
@@ -5138,7 +5138,7 @@
     ],
     "gabarito": "Enviar mensagens ARP falsas para associar IP de terceiros ao MAC do atacante",
     "explicacao": "ARP spoofing pode envenenar a tabela de vizinhos IPv4 e facilitar interceptação local.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "ARP spoofing",
       "Ataques e ameaças",
@@ -5165,7 +5165,7 @@
     ],
     "gabarito": "Enviar mensagens ARP falsas para associar IP de terceiros ao MAC do atacante",
     "explicacao": "ARP spoofing pode envenenar a tabela de vizinhos IPv4 e facilitar interceptação local.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "ARP spoofing",
       "Ataques e ameaças",
@@ -5192,7 +5192,7 @@
     ],
     "gabarito": "Enviar mensagens ARP falsas para associar IP de terceiros ao MAC do atacante",
     "explicacao": "ARP spoofing pode envenenar a tabela de vizinhos IPv4 e facilitar interceptação local.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "ARP spoofing",
       "Ataques e ameaças",
@@ -5219,7 +5219,7 @@
     ],
     "gabarito": "Inserir resposta DNS falsa em cache para direcionar usuários ao destino incorreto",
     "explicacao": "Envenenamento de cache DNS fornece associação falsa entre nome e destino.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "DNS cache poisoning",
       "Ataques e ameaças",
@@ -5246,7 +5246,7 @@
     ],
     "gabarito": "Inserir resposta DNS falsa em cache para direcionar usuários ao destino incorreto",
     "explicacao": "Envenenamento de cache DNS fornece associação falsa entre nome e destino.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "DNS cache poisoning",
       "Ataques e ameaças",
@@ -5273,7 +5273,7 @@
     ],
     "gabarito": "Inserir resposta DNS falsa em cache para direcionar usuários ao destino incorreto",
     "explicacao": "Envenenamento de cache DNS fornece associação falsa entre nome e destino.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "DNS cache poisoning",
       "Ataques e ameaças",
@@ -5300,7 +5300,7 @@
     ],
     "gabarito": "Inserir resposta DNS falsa em cache para direcionar usuários ao destino incorreto",
     "explicacao": "Envenenamento de cache DNS fornece associação falsa entre nome e destino.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "DNS cache poisoning",
       "Ataques e ameaças",
@@ -5327,7 +5327,7 @@
     ],
     "gabarito": "Negação de serviço distribuída a partir de múltiplas origens",
     "explicacao": "DDoS usa fontes distribuídas para degradar ou indisponibilizar um serviço.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "DDoS",
       "Ataques e ameaças",
@@ -5354,7 +5354,7 @@
     ],
     "gabarito": "Negação de serviço distribuída a partir de múltiplas origens",
     "explicacao": "DDoS usa fontes distribuídas para degradar ou indisponibilizar um serviço.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "DDoS",
       "Ataques e ameaças",
@@ -5381,7 +5381,7 @@
     ],
     "gabarito": "Negação de serviço distribuída a partir de múltiplas origens",
     "explicacao": "DDoS usa fontes distribuídas para degradar ou indisponibilizar um serviço.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "DDoS",
       "Ataques e ameaças",
@@ -5408,7 +5408,7 @@
     ],
     "gabarito": "Negação de serviço distribuída a partir de múltiplas origens",
     "explicacao": "DDoS usa fontes distribuídas para degradar ou indisponibilizar um serviço.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "DDoS",
       "Ataques e ameaças",
@@ -5435,7 +5435,7 @@
     ],
     "gabarito": "Exigir dois ou mais fatores de categorias distintas",
     "explicacao": "MFA combina fatores distintos, por exemplo conhecimento e posse; duas senhas continuam sendo um fator.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "MFA",
       "Autenticação e acesso",
@@ -5462,7 +5462,7 @@
     ],
     "gabarito": "Exigir dois ou mais fatores de categorias distintas",
     "explicacao": "MFA combina fatores distintos, por exemplo conhecimento e posse; duas senhas continuam sendo um fator.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "MFA",
       "Autenticação e acesso",
@@ -5489,7 +5489,7 @@
     ],
     "gabarito": "Exigir dois ou mais fatores de categorias distintas",
     "explicacao": "MFA combina fatores distintos, por exemplo conhecimento e posse; duas senhas continuam sendo um fator.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "MFA",
       "Autenticação e acesso",
@@ -5516,7 +5516,7 @@
     ],
     "gabarito": "Exigir dois ou mais fatores de categorias distintas",
     "explicacao": "MFA combina fatores distintos, por exemplo conhecimento e posse; duas senhas continuam sendo um fator.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "MFA",
       "Autenticação e acesso",
@@ -5543,7 +5543,7 @@
     ],
     "gabarito": "Conceder somente as permissões necessárias pelo tempo necessário",
     "explicacao": "Menor privilégio reduz exposição limitando permissões e duração de acesso ao mínimo necessário.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Princípio do menor privilégio",
       "Autenticação e acesso",
@@ -5570,7 +5570,7 @@
     ],
     "gabarito": "Conceder somente as permissões necessárias pelo tempo necessário",
     "explicacao": "Menor privilégio reduz exposição limitando permissões e duração de acesso ao mínimo necessário.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Princípio do menor privilégio",
       "Autenticação e acesso",
@@ -5597,7 +5597,7 @@
     ],
     "gabarito": "Conceder somente as permissões necessárias pelo tempo necessário",
     "explicacao": "Menor privilégio reduz exposição limitando permissões e duração de acesso ao mínimo necessário.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Princípio do menor privilégio",
       "Autenticação e acesso",
@@ -5624,7 +5624,7 @@
     ],
     "gabarito": "Conceder somente as permissões necessárias pelo tempo necessário",
     "explicacao": "Menor privilégio reduz exposição limitando permissões e duração de acesso ao mínimo necessário.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Princípio do menor privilégio",
       "Autenticação e acesso",
@@ -6191,7 +6191,7 @@
     ],
     "gabarito": "Infraestrutura de gestão de chaves e certificados digitais",
     "explicacao": "PKI reúne políticas, autoridades certificadoras, certificados e processos para estabelecer confiança em chaves públicas.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "PKI",
       "Certificados e PKI",
@@ -6218,7 +6218,7 @@
     ],
     "gabarito": "Infraestrutura de gestão de chaves e certificados digitais",
     "explicacao": "PKI reúne políticas, autoridades certificadoras, certificados e processos para estabelecer confiança em chaves públicas.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "PKI",
       "Certificados e PKI",
@@ -6245,7 +6245,7 @@
     ],
     "gabarito": "Infraestrutura de gestão de chaves e certificados digitais",
     "explicacao": "PKI reúne políticas, autoridades certificadoras, certificados e processos para estabelecer confiança em chaves públicas.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "PKI",
       "Certificados e PKI",
@@ -6272,7 +6272,7 @@
     ],
     "gabarito": "Infraestrutura de gestão de chaves e certificados digitais",
     "explicacao": "PKI reúne políticas, autoridades certificadoras, certificados e processos para estabelecer confiança em chaves públicas.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "PKI",
       "Certificados e PKI",
@@ -6299,7 +6299,7 @@
     ],
     "gabarito": "Vincular uma identidade a uma chave pública, emitido por entidade confiável",
     "explicacao": "Certificado associa identidade e chave pública; sua validade e cadeia de confiança precisam ser verificadas.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Certificado digital",
       "Certificados e PKI",
@@ -6326,7 +6326,7 @@
     ],
     "gabarito": "Vincular uma identidade a uma chave pública, emitido por entidade confiável",
     "explicacao": "Certificado associa identidade e chave pública; sua validade e cadeia de confiança precisam ser verificadas.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Certificado digital",
       "Certificados e PKI",
@@ -6353,7 +6353,7 @@
     ],
     "gabarito": "Vincular uma identidade a uma chave pública, emitido por entidade confiável",
     "explicacao": "Certificado associa identidade e chave pública; sua validade e cadeia de confiança precisam ser verificadas.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Certificado digital",
       "Certificados e PKI",
@@ -6380,7 +6380,7 @@
     ],
     "gabarito": "Vincular uma identidade a uma chave pública, emitido por entidade confiável",
     "explicacao": "Certificado associa identidade e chave pública; sua validade e cadeia de confiança precisam ser verificadas.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Certificado digital",
       "Certificados e PKI",
@@ -6407,7 +6407,7 @@
     ],
     "gabarito": "Conjunto de protocolos para proteger tráfego IP, com AH e ESP",
     "explicacao": "IPsec protege comunicações IP; ESP pode oferecer confidencialidade, integridade e autenticação conforme a configuração.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "IPsec",
       "Segurança de redes",
@@ -6434,7 +6434,7 @@
     ],
     "gabarito": "Conjunto de protocolos para proteger tráfego IP, com AH e ESP",
     "explicacao": "IPsec protege comunicações IP; ESP pode oferecer confidencialidade, integridade e autenticação conforme a configuração.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "IPsec",
       "Segurança de redes",
@@ -6461,7 +6461,7 @@
     ],
     "gabarito": "Conjunto de protocolos para proteger tráfego IP, com AH e ESP",
     "explicacao": "IPsec protege comunicações IP; ESP pode oferecer confidencialidade, integridade e autenticação conforme a configuração.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "IPsec",
       "Segurança de redes",
@@ -6488,7 +6488,7 @@
     ],
     "gabarito": "Conjunto de protocolos para proteger tráfego IP, com AH e ESP",
     "explicacao": "IPsec protege comunicações IP; ESP pode oferecer confidencialidade, integridade e autenticação conforme a configuração.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "IPsec",
       "Segurança de redes",
@@ -6515,7 +6515,7 @@
     ],
     "gabarito": "Criar túnel lógico por rede não confiável, com proteção conforme protocolo e configuração",
     "explicacao": "VPN pode proteger tráfego no trecho do túnel, mas não garante anonimato total nem protege automaticamente todo endpoint.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "VPN",
       "Segurança de redes",
@@ -6542,7 +6542,7 @@
     ],
     "gabarito": "Criar túnel lógico por rede não confiável, com proteção conforme protocolo e configuração",
     "explicacao": "VPN pode proteger tráfego no trecho do túnel, mas não garante anonimato total nem protege automaticamente todo endpoint.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "VPN",
       "Segurança de redes",
@@ -6569,7 +6569,7 @@
     ],
     "gabarito": "Criar túnel lógico por rede não confiável, com proteção conforme protocolo e configuração",
     "explicacao": "VPN pode proteger tráfego no trecho do túnel, mas não garante anonimato total nem protege automaticamente todo endpoint.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "VPN",
       "Segurança de redes",
@@ -6596,7 +6596,7 @@
     ],
     "gabarito": "Criar túnel lógico por rede não confiável, com proteção conforme protocolo e configuração",
     "explicacao": "VPN pode proteger tráfego no trecho do túnel, mas não garante anonimato total nem protege automaticamente todo endpoint.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "VPN",
       "Segurança de redes",
@@ -6623,7 +6623,7 @@
     ],
     "gabarito": "Verificar explicitamente cada acesso e aplicar menor privilégio, sem confiança implícita",
     "explicacao": "Zero Trust evita confiança implícita por localização e requer avaliação explícita de identidade, contexto e política.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Zero Trust",
       "Segurança de redes",
@@ -6650,7 +6650,7 @@
     ],
     "gabarito": "Verificar explicitamente cada acesso e aplicar menor privilégio, sem confiança implícita",
     "explicacao": "Zero Trust evita confiança implícita por localização e requer avaliação explícita de identidade, contexto e política.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Zero Trust",
       "Segurança de redes",
@@ -6677,7 +6677,7 @@
     ],
     "gabarito": "Verificar explicitamente cada acesso e aplicar menor privilégio, sem confiança implícita",
     "explicacao": "Zero Trust evita confiança implícita por localização e requer avaliação explícita de identidade, contexto e política.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Zero Trust",
       "Segurança de redes",
@@ -6704,7 +6704,7 @@
     ],
     "gabarito": "Verificar explicitamente cada acesso e aplicar menor privilégio, sem confiança implícita",
     "explicacao": "Zero Trust evita confiança implícita por localização e requer avaliação explícita de identidade, contexto e política.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Zero Trust",
       "Segurança de redes",
@@ -6731,7 +6731,7 @@
     ],
     "gabarito": "Reduzir superfície de ataque com configuração segura e remoção do desnecessário",
     "explicacao": "Hardening reduz exposição com configuração segura, atualização, controle de serviços e privilégios.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Hardening",
       "Segurança",
@@ -6758,7 +6758,7 @@
     ],
     "gabarito": "Reduzir superfície de ataque com configuração segura e remoção do desnecessário",
     "explicacao": "Hardening reduz exposição com configuração segura, atualização, controle de serviços e privilégios.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Hardening",
       "Segurança",
@@ -6785,7 +6785,7 @@
     ],
     "gabarito": "Reduzir superfície de ataque com configuração segura e remoção do desnecessário",
     "explicacao": "Hardening reduz exposição com configuração segura, atualização, controle de serviços e privilégios.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Hardening",
       "Segurança",
@@ -6812,7 +6812,7 @@
     ],
     "gabarito": "Reduzir superfície de ataque com configuração segura e remoção do desnecessário",
     "explicacao": "Hardening reduz exposição com configuração segura, atualização, controle de serviços e privilégios.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Hardening",
       "Segurança",
@@ -6839,7 +6839,7 @@
     ],
     "gabarito": "Avaliar, testar e aplicar atualizações de segurança de forma priorizada",
     "explicacao": "Gestão de patches prioriza correções conforme exposição, criticidade e risco, com validação e monitoramento.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Gestão de patches",
       "Segurança",
@@ -6866,7 +6866,7 @@
     ],
     "gabarito": "Avaliar, testar e aplicar atualizações de segurança de forma priorizada",
     "explicacao": "Gestão de patches prioriza correções conforme exposição, criticidade e risco, com validação e monitoramento.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Gestão de patches",
       "Segurança",
@@ -6893,7 +6893,7 @@
     ],
     "gabarito": "Avaliar, testar e aplicar atualizações de segurança de forma priorizada",
     "explicacao": "Gestão de patches prioriza correções conforme exposição, criticidade e risco, com validação e monitoramento.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Gestão de patches",
       "Segurança",
@@ -6920,7 +6920,7 @@
     ],
     "gabarito": "Avaliar, testar e aplicar atualizações de segurança de forma priorizada",
     "explicacao": "Gestão de patches prioriza correções conforme exposição, criticidade e risco, com validação e monitoramento.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Gestão de patches",
       "Segurança",
@@ -6947,7 +6947,7 @@
     ],
     "gabarito": "Registrar eventos relevantes com horário confiável, contexto e proteção contra alteração",
     "explicacao": "Logs úteis precisam de timestamps sincronizados, contexto suficiente e controles de integridade e retenção.",
-    "assunto": "Análise de logs",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Log de segurança",
       "Análise de logs",
@@ -6974,7 +6974,7 @@
     ],
     "gabarito": "Registrar eventos relevantes com horário confiável, contexto e proteção contra alteração",
     "explicacao": "Logs úteis precisam de timestamps sincronizados, contexto suficiente e controles de integridade e retenção.",
-    "assunto": "Análise de logs",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Log de segurança",
       "Análise de logs",
@@ -7001,7 +7001,7 @@
     ],
     "gabarito": "Registrar eventos relevantes com horário confiável, contexto e proteção contra alteração",
     "explicacao": "Logs úteis precisam de timestamps sincronizados, contexto suficiente e controles de integridade e retenção.",
-    "assunto": "Análise de logs",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Log de segurança",
       "Análise de logs",
@@ -7028,7 +7028,7 @@
     ],
     "gabarito": "Registrar eventos relevantes com horário confiável, contexto e proteção contra alteração",
     "explicacao": "Logs úteis precisam de timestamps sincronizados, contexto suficiente e controles de integridade e retenção.",
-    "assunto": "Análise de logs",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Log de segurança",
       "Análise de logs",
@@ -7055,7 +7055,7 @@
     ],
     "gabarito": "Preparação, detecção/análise, contenção, erradicação, recuperação e lições aprendidas",
     "explicacao": "Resposta estruturada contém, erradica e recupera com preservação de evidências e melhoria posterior.",
-    "assunto": "Resposta a incidentes",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Resposta a incidentes",
       "Resposta a incidentes",
@@ -7082,7 +7082,7 @@
     ],
     "gabarito": "Preparação, detecção/análise, contenção, erradicação, recuperação e lições aprendidas",
     "explicacao": "Resposta estruturada contém, erradica e recupera com preservação de evidências e melhoria posterior.",
-    "assunto": "Resposta a incidentes",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Resposta a incidentes",
       "Resposta a incidentes",
@@ -7109,7 +7109,7 @@
     ],
     "gabarito": "Preparação, detecção/análise, contenção, erradicação, recuperação e lições aprendidas",
     "explicacao": "Resposta estruturada contém, erradica e recupera com preservação de evidências e melhoria posterior.",
-    "assunto": "Resposta a incidentes",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Resposta a incidentes",
       "Resposta a incidentes",
@@ -7136,7 +7136,7 @@
     ],
     "gabarito": "Preparação, detecção/análise, contenção, erradicação, recuperação e lições aprendidas",
     "explicacao": "Resposta estruturada contém, erradica e recupera com preservação de evidências e melhoria posterior.",
-    "assunto": "Resposta a incidentes",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Resposta a incidentes",
       "Resposta a incidentes",
@@ -7163,7 +7163,7 @@
     ],
     "gabarito": "Manter 3 cópias, em 2 tipos de mídia, com 1 cópia fora do local",
     "explicacao": "A regra 3-2-1 recomenda redundância em mídias e localização distintas; cópias imutáveis e testes reforçam recuperação.",
-    "assunto": "Continuidade e recuperação",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Backup 3-2-1",
       "Continuidade e recuperação",
@@ -7190,7 +7190,7 @@
     ],
     "gabarito": "Manter 3 cópias, em 2 tipos de mídia, com 1 cópia fora do local",
     "explicacao": "A regra 3-2-1 recomenda redundância em mídias e localização distintas; cópias imutáveis e testes reforçam recuperação.",
-    "assunto": "Continuidade e recuperação",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Backup 3-2-1",
       "Continuidade e recuperação",
@@ -7217,7 +7217,7 @@
     ],
     "gabarito": "Manter 3 cópias, em 2 tipos de mídia, com 1 cópia fora do local",
     "explicacao": "A regra 3-2-1 recomenda redundância em mídias e localização distintas; cópias imutáveis e testes reforçam recuperação.",
-    "assunto": "Continuidade e recuperação",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Backup 3-2-1",
       "Continuidade e recuperação",
@@ -7244,7 +7244,7 @@
     ],
     "gabarito": "Manter 3 cópias, em 2 tipos de mídia, com 1 cópia fora do local",
     "explicacao": "A regra 3-2-1 recomenda redundância em mídias e localização distintas; cópias imutáveis e testes reforçam recuperação.",
-    "assunto": "Continuidade e recuperação",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Backup 3-2-1",
       "Continuidade e recuperação",
@@ -7595,7 +7595,7 @@
     ],
     "gabarito": "Identificador público padronizado de uma vulnerabilidade divulgada",
     "explicacao": "CVE identifica vulnerabilidades divulgadas; CVSS pontua severidade técnica, não substituindo contexto de risco.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "CVE",
       "Gestão de vulnerabilidades",
@@ -7622,7 +7622,7 @@
     ],
     "gabarito": "Identificador público padronizado de uma vulnerabilidade divulgada",
     "explicacao": "CVE identifica vulnerabilidades divulgadas; CVSS pontua severidade técnica, não substituindo contexto de risco.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "CVE",
       "Gestão de vulnerabilidades",
@@ -7649,7 +7649,7 @@
     ],
     "gabarito": "Identificador público padronizado de uma vulnerabilidade divulgada",
     "explicacao": "CVE identifica vulnerabilidades divulgadas; CVSS pontua severidade técnica, não substituindo contexto de risco.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "CVE",
       "Gestão de vulnerabilidades",
@@ -7676,7 +7676,7 @@
     ],
     "gabarito": "Identificador público padronizado de uma vulnerabilidade divulgada",
     "explicacao": "CVE identifica vulnerabilidades divulgadas; CVSS pontua severidade técnica, não substituindo contexto de risco.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "CVE",
       "Gestão de vulnerabilidades",
@@ -7703,7 +7703,7 @@
     ],
     "gabarito": "Sistema para expressar severidade técnica de vulnerabilidades",
     "explicacao": "CVSS atribui pontuação de severidade; a priorização final deve considerar exposição e contexto organizacional.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "CVSS",
       "Gestão de vulnerabilidades",
@@ -7730,7 +7730,7 @@
     ],
     "gabarito": "Sistema para expressar severidade técnica de vulnerabilidades",
     "explicacao": "CVSS atribui pontuação de severidade; a priorização final deve considerar exposição e contexto organizacional.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "CVSS",
       "Gestão de vulnerabilidades",
@@ -7757,7 +7757,7 @@
     ],
     "gabarito": "Sistema para expressar severidade técnica de vulnerabilidades",
     "explicacao": "CVSS atribui pontuação de severidade; a priorização final deve considerar exposição e contexto organizacional.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "CVSS",
       "Gestão de vulnerabilidades",
@@ -7784,7 +7784,7 @@
     ],
     "gabarito": "Sistema para expressar severidade técnica de vulnerabilidades",
     "explicacao": "CVSS atribui pontuação de severidade; a priorização final deve considerar exposição e contexto organizacional.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "CVSS",
       "Gestão de vulnerabilidades",
@@ -7811,7 +7811,7 @@
     ],
     "gabarito": "Monitorar endpoints, detectar atividade suspeita e apoiar investigação e resposta",
     "explicacao": "EDR oferece telemetria e capacidades de detecção/resposta em endpoints; não substitui todos os controles.",
-    "assunto": "Segurança de endpoints",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "EDR",
       "Segurança de endpoints",
@@ -7838,7 +7838,7 @@
     ],
     "gabarito": "Monitorar endpoints, detectar atividade suspeita e apoiar investigação e resposta",
     "explicacao": "EDR oferece telemetria e capacidades de detecção/resposta em endpoints; não substitui todos os controles.",
-    "assunto": "Segurança de endpoints",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "EDR",
       "Segurança de endpoints",
@@ -7865,7 +7865,7 @@
     ],
     "gabarito": "Monitorar endpoints, detectar atividade suspeita e apoiar investigação e resposta",
     "explicacao": "EDR oferece telemetria e capacidades de detecção/resposta em endpoints; não substitui todos os controles.",
-    "assunto": "Segurança de endpoints",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "EDR",
       "Segurança de endpoints",
@@ -7892,7 +7892,7 @@
     ],
     "gabarito": "Monitorar endpoints, detectar atividade suspeita e apoiar investigação e resposta",
     "explicacao": "EDR oferece telemetria e capacidades de detecção/resposta em endpoints; não substitui todos os controles.",
-    "assunto": "Segurança de endpoints",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "EDR",
       "Segurança de endpoints",
@@ -7919,7 +7919,7 @@
     ],
     "gabarito": "Autenticação verifica identidade; autorização define permissões",
     "explicacao": "Autenticação responde quem é o sujeito; autorização determina o que pode fazer.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Autenticação vs autorização",
       "Autenticação e acesso",
@@ -7946,7 +7946,7 @@
     ],
     "gabarito": "Autenticação verifica identidade; autorização define permissões",
     "explicacao": "Autenticação responde quem é o sujeito; autorização determina o que pode fazer.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Autenticação vs autorização",
       "Autenticação e acesso",
@@ -7973,7 +7973,7 @@
     ],
     "gabarito": "Autenticação verifica identidade; autorização define permissões",
     "explicacao": "Autenticação responde quem é o sujeito; autorização determina o que pode fazer.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Autenticação vs autorização",
       "Autenticação e acesso",
@@ -8000,7 +8000,7 @@
     ],
     "gabarito": "Autenticação verifica identidade; autorização define permissões",
     "explicacao": "Autenticação responde quem é o sujeito; autorização determina o que pode fazer.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Autenticação vs autorização",
       "Autenticação e acesso",
@@ -8027,7 +8027,7 @@
     ],
     "gabarito": "Framework de autorização delegada para acesso a recursos",
     "explicacao": "OAuth 2.0 delega autorização; autenticação de identidade costuma usar OpenID Connect sobre OAuth.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "OAuth 2.0",
       "Autenticação e acesso",
@@ -8054,7 +8054,7 @@
     ],
     "gabarito": "Framework de autorização delegada para acesso a recursos",
     "explicacao": "OAuth 2.0 delega autorização; autenticação de identidade costuma usar OpenID Connect sobre OAuth.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "OAuth 2.0",
       "Autenticação e acesso",
@@ -8081,7 +8081,7 @@
     ],
     "gabarito": "Framework de autorização delegada para acesso a recursos",
     "explicacao": "OAuth 2.0 delega autorização; autenticação de identidade costuma usar OpenID Connect sobre OAuth.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "OAuth 2.0",
       "Autenticação e acesso",
@@ -8108,7 +8108,7 @@
     ],
     "gabarito": "Framework de autorização delegada para acesso a recursos",
     "explicacao": "OAuth 2.0 delega autorização; autenticação de identidade costuma usar OpenID Connect sobre OAuth.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "OAuth 2.0",
       "Autenticação e acesso",
@@ -8135,7 +8135,7 @@
     ],
     "gabarito": "Camada de identidade/autenticação construída sobre OAuth 2.0",
     "explicacao": "OpenID Connect adiciona autenticação e informações de identidade ao framework OAuth 2.0.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "OpenID Connect",
       "Autenticação e acesso",
@@ -8162,7 +8162,7 @@
     ],
     "gabarito": "Camada de identidade/autenticação construída sobre OAuth 2.0",
     "explicacao": "OpenID Connect adiciona autenticação e informações de identidade ao framework OAuth 2.0.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "OpenID Connect",
       "Autenticação e acesso",
@@ -8189,7 +8189,7 @@
     ],
     "gabarito": "Camada de identidade/autenticação construída sobre OAuth 2.0",
     "explicacao": "OpenID Connect adiciona autenticação e informações de identidade ao framework OAuth 2.0.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "OpenID Connect",
       "Autenticação e acesso",
@@ -8216,7 +8216,7 @@
     ],
     "gabarito": "Camada de identidade/autenticação construída sobre OAuth 2.0",
     "explicacao": "OpenID Connect adiciona autenticação e informações de identidade ao framework OAuth 2.0.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "OpenID Connect",
       "Autenticação e acesso",
@@ -8243,7 +8243,7 @@
     ],
     "gabarito": "Limitar comunicação entre zonas para reduzir movimento lateral e exposição",
     "explicacao": "Segmentação cria limites e políticas entre zonas; reduz caminhos de ataque e facilita controle de acesso.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Segmentação de rede",
       "Segurança de redes",
@@ -8270,7 +8270,7 @@
     ],
     "gabarito": "Limitar comunicação entre zonas para reduzir movimento lateral e exposição",
     "explicacao": "Segmentação cria limites e políticas entre zonas; reduz caminhos de ataque e facilita controle de acesso.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Segmentação de rede",
       "Segurança de redes",
@@ -8297,7 +8297,7 @@
     ],
     "gabarito": "Limitar comunicação entre zonas para reduzir movimento lateral e exposição",
     "explicacao": "Segmentação cria limites e políticas entre zonas; reduz caminhos de ataque e facilita controle de acesso.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Segmentação de rede",
       "Segurança de redes",
@@ -8324,7 +8324,7 @@
     ],
     "gabarito": "Limitar comunicação entre zonas para reduzir movimento lateral e exposição",
     "explicacao": "Segmentação cria limites e políticas entre zonas; reduz caminhos de ataque e facilita controle de acesso.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Segmentação de rede",
       "Segurança de redes",
@@ -8351,7 +8351,7 @@
     ],
     "gabarito": "Manipular pessoas para obter informação ou induzir uma ação",
     "explicacao": "Engenharia social explora fatores humanos, como urgência, autoridade e confiança.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Engenharia social",
       "Ataques e ameaças",
@@ -8378,7 +8378,7 @@
     ],
     "gabarito": "Manipular pessoas para obter informação ou induzir uma ação",
     "explicacao": "Engenharia social explora fatores humanos, como urgência, autoridade e confiança.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Engenharia social",
       "Ataques e ameaças",
@@ -8405,7 +8405,7 @@
     ],
     "gabarito": "Manipular pessoas para obter informação ou induzir uma ação",
     "explicacao": "Engenharia social explora fatores humanos, como urgência, autoridade e confiança.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Engenharia social",
       "Ataques e ameaças",
@@ -8432,7 +8432,7 @@
     ],
     "gabarito": "Manipular pessoas para obter informação ou induzir uma ação",
     "explicacao": "Engenharia social explora fatores humanos, como urgência, autoridade e confiança.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Engenharia social",
       "Ataques e ameaças",
@@ -8459,7 +8459,7 @@
     ],
     "gabarito": "Avaliação controlada com autorização, escopo e regras de engajamento definidos",
     "explicacao": "Testes de intrusão exigem autorização explícita, escopo, regras de engajamento e tratamento de achados.",
-    "assunto": "Testes de segurança",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Pentest autorizado",
       "Testes de segurança",
@@ -8486,7 +8486,7 @@
     ],
     "gabarito": "Avaliação controlada com autorização, escopo e regras de engajamento definidos",
     "explicacao": "Testes de intrusão exigem autorização explícita, escopo, regras de engajamento e tratamento de achados.",
-    "assunto": "Testes de segurança",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Pentest autorizado",
       "Testes de segurança",
@@ -8513,7 +8513,7 @@
     ],
     "gabarito": "Avaliação controlada com autorização, escopo e regras de engajamento definidos",
     "explicacao": "Testes de intrusão exigem autorização explícita, escopo, regras de engajamento e tratamento de achados.",
-    "assunto": "Testes de segurança",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Pentest autorizado",
       "Testes de segurança",
@@ -8540,7 +8540,7 @@
     ],
     "gabarito": "Avaliação controlada com autorização, escopo e regras de engajamento definidos",
     "explicacao": "Testes de intrusão exigem autorização explícita, escopo, regras de engajamento e tratamento de achados.",
-    "assunto": "Testes de segurança",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Pentest autorizado",
       "Testes de segurança",
@@ -8567,7 +8567,7 @@
     ],
     "gabarito": "Aplicar identidade, política e privilégio mínimo aos recursos",
     "explicacao": "Controle de acesso deve considerar identidade e política, com privilégios mínimos e revisão periódica.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Controle de acesso",
       "Autenticação e acesso",
@@ -8594,7 +8594,7 @@
     ],
     "gabarito": "Aplicar identidade, política e privilégio mínimo aos recursos",
     "explicacao": "Controle de acesso deve considerar identidade e política, com privilégios mínimos e revisão periódica.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Controle de acesso",
       "Autenticação e acesso",
@@ -8621,7 +8621,7 @@
     ],
     "gabarito": "Aplicar identidade, política e privilégio mínimo aos recursos",
     "explicacao": "Controle de acesso deve considerar identidade e política, com privilégios mínimos e revisão periódica.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Controle de acesso",
       "Autenticação e acesso",
@@ -8648,7 +8648,7 @@
     ],
     "gabarito": "Aplicar identidade, política e privilégio mínimo aos recursos",
     "explicacao": "Controle de acesso deve considerar identidade e política, com privilégios mínimos e revisão periódica.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Controle de acesso",
       "Autenticação e acesso",
@@ -8675,7 +8675,7 @@
     ],
     "gabarito": "Manter sistemas e dados acessíveis quando necessários",
     "explicacao": "Disponibilidade é a propriedade de acesso oportuno a sistemas e informações para usuários autorizados.",
-    "assunto": "Fundamentos de segurança",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Disponibilidade",
       "Fundamentos de segurança",
@@ -8702,7 +8702,7 @@
     ],
     "gabarito": "Manter sistemas e dados acessíveis quando necessários",
     "explicacao": "Disponibilidade é a propriedade de acesso oportuno a sistemas e informações para usuários autorizados.",
-    "assunto": "Fundamentos de segurança",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Disponibilidade",
       "Fundamentos de segurança",
@@ -8729,7 +8729,7 @@
     ],
     "gabarito": "Manter sistemas e dados acessíveis quando necessários",
     "explicacao": "Disponibilidade é a propriedade de acesso oportuno a sistemas e informações para usuários autorizados.",
-    "assunto": "Fundamentos de segurança",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Disponibilidade",
       "Fundamentos de segurança",
@@ -8756,7 +8756,7 @@
     ],
     "gabarito": "Manter sistemas e dados acessíveis quando necessários",
     "explicacao": "Disponibilidade é a propriedade de acesso oportuno a sistemas e informações para usuários autorizados.",
-    "assunto": "Fundamentos de segurança",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Disponibilidade",
       "Fundamentos de segurança",
@@ -8783,7 +8783,7 @@
     ],
     "gabarito": "Preservar exatidão e completude contra alteração indevida",
     "explicacao": "Integridade protege a exatidão e completude; hashes e assinaturas ajudam a detectar alterações.",
-    "assunto": "Fundamentos de segurança",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Integridade",
       "Fundamentos de segurança",
@@ -8810,7 +8810,7 @@
     ],
     "gabarito": "Preservar exatidão e completude contra alteração indevida",
     "explicacao": "Integridade protege a exatidão e completude; hashes e assinaturas ajudam a detectar alterações.",
-    "assunto": "Fundamentos de segurança",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Integridade",
       "Fundamentos de segurança",
@@ -8837,7 +8837,7 @@
     ],
     "gabarito": "Preservar exatidão e completude contra alteração indevida",
     "explicacao": "Integridade protege a exatidão e completude; hashes e assinaturas ajudam a detectar alterações.",
-    "assunto": "Fundamentos de segurança",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Integridade",
       "Fundamentos de segurança",
@@ -8864,7 +8864,7 @@
     ],
     "gabarito": "Preservar exatidão e completude contra alteração indevida",
     "explicacao": "Integridade protege a exatidão e completude; hashes e assinaturas ajudam a detectar alterações.",
-    "assunto": "Fundamentos de segurança",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Integridade",
       "Fundamentos de segurança",
@@ -8891,7 +8891,7 @@
     ],
     "gabarito": "Evitar divulgação de informação a pessoas ou sistemas não autorizados",
     "explicacao": "Confidencialidade restringe acesso e divulgação a sujeitos autorizados.",
-    "assunto": "Fundamentos de segurança",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Confidencialidade",
       "Fundamentos de segurança",
@@ -8918,7 +8918,7 @@
     ],
     "gabarito": "Evitar divulgação de informação a pessoas ou sistemas não autorizados",
     "explicacao": "Confidencialidade restringe acesso e divulgação a sujeitos autorizados.",
-    "assunto": "Fundamentos de segurança",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Confidencialidade",
       "Fundamentos de segurança",
@@ -8945,7 +8945,7 @@
     ],
     "gabarito": "Evitar divulgação de informação a pessoas ou sistemas não autorizados",
     "explicacao": "Confidencialidade restringe acesso e divulgação a sujeitos autorizados.",
-    "assunto": "Fundamentos de segurança",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Confidencialidade",
       "Fundamentos de segurança",
@@ -8972,7 +8972,7 @@
     ],
     "gabarito": "Evitar divulgação de informação a pessoas ou sistemas não autorizados",
     "explicacao": "Confidencialidade restringe acesso e divulgação a sujeitos autorizados.",
-    "assunto": "Fundamentos de segurança",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Confidencialidade",
       "Fundamentos de segurança",
@@ -9215,7 +9215,7 @@
     ],
     "gabarito": "A ameaça pode explorar uma vulnerabilidade para causar impacto",
     "explicacao": "Ameaça é uma causa potencial; vulnerabilidade é uma fraqueza que pode ser explorada.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Ameaça x vulnerabilidade",
       "Gestão de vulnerabilidades",
@@ -9242,7 +9242,7 @@
     ],
     "gabarito": "A ameaça pode explorar uma vulnerabilidade para causar impacto",
     "explicacao": "Ameaça é uma causa potencial; vulnerabilidade é uma fraqueza que pode ser explorada.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Ameaça x vulnerabilidade",
       "Gestão de vulnerabilidades",
@@ -9269,7 +9269,7 @@
     ],
     "gabarito": "A ameaça pode explorar uma vulnerabilidade para causar impacto",
     "explicacao": "Ameaça é uma causa potencial; vulnerabilidade é uma fraqueza que pode ser explorada.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Ameaça x vulnerabilidade",
       "Gestão de vulnerabilidades",
@@ -9296,7 +9296,7 @@
     ],
     "gabarito": "A ameaça pode explorar uma vulnerabilidade para causar impacto",
     "explicacao": "Ameaça é uma causa potencial; vulnerabilidade é uma fraqueza que pode ser explorada.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Ameaça x vulnerabilidade",
       "Gestão de vulnerabilidades",
@@ -9323,7 +9323,7 @@
     ],
     "gabarito": "Criar e armazenar senhas únicas e fortes em cofre protegido",
     "explicacao": "Um gerenciador ajuda a reduzir reutilização e permite senhas longas e únicas, protegidas por autenticação forte.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Gerenciador de senhas",
       "Autenticação e acesso",
@@ -9350,7 +9350,7 @@
     ],
     "gabarito": "Criar e armazenar senhas únicas e fortes em cofre protegido",
     "explicacao": "Um gerenciador ajuda a reduzir reutilização e permite senhas longas e únicas, protegidas por autenticação forte.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Gerenciador de senhas",
       "Autenticação e acesso",
@@ -9377,7 +9377,7 @@
     ],
     "gabarito": "Criar e armazenar senhas únicas e fortes em cofre protegido",
     "explicacao": "Um gerenciador ajuda a reduzir reutilização e permite senhas longas e únicas, protegidas por autenticação forte.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Gerenciador de senhas",
       "Autenticação e acesso",
@@ -9404,7 +9404,7 @@
     ],
     "gabarito": "Criar e armazenar senhas únicas e fortes em cofre protegido",
     "explicacao": "Um gerenciador ajuda a reduzir reutilização e permite senhas longas e únicas, protegidas por autenticação forte.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Gerenciador de senhas",
       "Autenticação e acesso",
@@ -9539,7 +9539,7 @@
     ],
     "gabarito": "Verificar cadeia confiável, validade, nome do host e uso apropriado",
     "explicacao": "A validação TLS inclui cadeia de confiança, nome correspondente, período de validade e parâmetros de segurança.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Validação de certificado TLS",
       "Certificados e PKI",
@@ -9566,7 +9566,7 @@
     ],
     "gabarito": "Verificar cadeia confiável, validade, nome do host e uso apropriado",
     "explicacao": "A validação TLS inclui cadeia de confiança, nome correspondente, período de validade e parâmetros de segurança.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Validação de certificado TLS",
       "Certificados e PKI",
@@ -9593,7 +9593,7 @@
     ],
     "gabarito": "Verificar cadeia confiável, validade, nome do host e uso apropriado",
     "explicacao": "A validação TLS inclui cadeia de confiança, nome correspondente, período de validade e parâmetros de segurança.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Validação de certificado TLS",
       "Certificados e PKI",
@@ -9620,7 +9620,7 @@
     ],
     "gabarito": "Verificar cadeia confiável, validade, nome do host e uso apropriado",
     "explicacao": "A validação TLS inclui cadeia de confiança, nome correspondente, período de validade e parâmetros de segurança.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Validação de certificado TLS",
       "Certificados e PKI",
@@ -9647,7 +9647,7 @@
     ],
     "gabarito": "Publicar política para lidar com falhas SPF/DKIM e receber relatórios de domínio",
     "explicacao": "DMARC usa alinhamento com SPF e/ou DKIM e política publicada para reduzir falsificação de domínio.",
-    "assunto": "Segurança de e-mail",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "DMARC",
       "Segurança de e-mail",
@@ -9674,7 +9674,7 @@
     ],
     "gabarito": "Publicar política para lidar com falhas SPF/DKIM e receber relatórios de domínio",
     "explicacao": "DMARC usa alinhamento com SPF e/ou DKIM e política publicada para reduzir falsificação de domínio.",
-    "assunto": "Segurança de e-mail",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "DMARC",
       "Segurança de e-mail",
@@ -9701,7 +9701,7 @@
     ],
     "gabarito": "Publicar política para lidar com falhas SPF/DKIM e receber relatórios de domínio",
     "explicacao": "DMARC usa alinhamento com SPF e/ou DKIM e política publicada para reduzir falsificação de domínio.",
-    "assunto": "Segurança de e-mail",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "DMARC",
       "Segurança de e-mail",
@@ -9728,7 +9728,7 @@
     ],
     "gabarito": "Publicar política para lidar com falhas SPF/DKIM e receber relatórios de domínio",
     "explicacao": "DMARC usa alinhamento com SPF e/ou DKIM e política publicada para reduzir falsificação de domínio.",
-    "assunto": "Segurança de e-mail",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "DMARC",
       "Segurança de e-mail",
@@ -9755,7 +9755,7 @@
     ],
     "gabarito": "Adicionar autenticidade e integridade criptográfica aos dados DNS",
     "explicacao": "DNSSEC valida origem e integridade dos dados DNS assinados, mas não fornece confidencialidade.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "DNSSEC",
       "Segurança de redes",
@@ -9782,7 +9782,7 @@
     ],
     "gabarito": "Adicionar autenticidade e integridade criptográfica aos dados DNS",
     "explicacao": "DNSSEC valida origem e integridade dos dados DNS assinados, mas não fornece confidencialidade.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "DNSSEC",
       "Segurança de redes",
@@ -9809,7 +9809,7 @@
     ],
     "gabarito": "Adicionar autenticidade e integridade criptográfica aos dados DNS",
     "explicacao": "DNSSEC valida origem e integridade dos dados DNS assinados, mas não fornece confidencialidade.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "DNSSEC",
       "Segurança de redes",
@@ -9836,7 +9836,7 @@
     ],
     "gabarito": "Adicionar autenticidade e integridade criptográfica aos dados DNS",
     "explicacao": "DNSSEC valida origem e integridade dos dados DNS assinados, mas não fornece confidencialidade.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "DNSSEC",
       "Segurança de redes",
@@ -10187,7 +10187,7 @@
     ],
     "gabarito": "Elevar permissões de forma temporária, aprovada e auditável",
     "explicacao": "A elevação temporária reduz a janela de exposição e deve ser aprovada, limitada e registrada.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Privilégio just-in-time",
       "Autenticação e acesso",
@@ -10214,7 +10214,7 @@
     ],
     "gabarito": "Elevar permissões de forma temporária, aprovada e auditável",
     "explicacao": "A elevação temporária reduz a janela de exposição e deve ser aprovada, limitada e registrada.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Privilégio just-in-time",
       "Autenticação e acesso",
@@ -10241,7 +10241,7 @@
     ],
     "gabarito": "Elevar permissões de forma temporária, aprovada e auditável",
     "explicacao": "A elevação temporária reduz a janela de exposição e deve ser aprovada, limitada e registrada.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Privilégio just-in-time",
       "Autenticação e acesso",
@@ -10268,7 +10268,7 @@
     ],
     "gabarito": "Elevar permissões de forma temporária, aprovada e auditável",
     "explicacao": "A elevação temporária reduz a janela de exposição e deve ser aprovada, limitada e registrada.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "Privilégio just-in-time",
       "Autenticação e acesso",
@@ -10295,7 +10295,7 @@
     ],
     "gabarito": "Impedir alteração ou exclusão de cópias durante período de retenção",
     "explicacao": "Backups imutáveis dificultam que ransomware ou contas comprometidas apaguem as cópias de recuperação.",
-    "assunto": "Continuidade e recuperação",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Imutabilidade de backup",
       "Continuidade e recuperação",
@@ -10322,7 +10322,7 @@
     ],
     "gabarito": "Impedir alteração ou exclusão de cópias durante período de retenção",
     "explicacao": "Backups imutáveis dificultam que ransomware ou contas comprometidas apaguem as cópias de recuperação.",
-    "assunto": "Continuidade e recuperação",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Imutabilidade de backup",
       "Continuidade e recuperação",
@@ -10349,7 +10349,7 @@
     ],
     "gabarito": "Impedir alteração ou exclusão de cópias durante período de retenção",
     "explicacao": "Backups imutáveis dificultam que ransomware ou contas comprometidas apaguem as cópias de recuperação.",
-    "assunto": "Continuidade e recuperação",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Imutabilidade de backup",
       "Continuidade e recuperação",
@@ -10376,7 +10376,7 @@
     ],
     "gabarito": "Impedir alteração ou exclusão de cópias durante período de retenção",
     "explicacao": "Backups imutáveis dificultam que ransomware ou contas comprometidas apaguem as cópias de recuperação.",
-    "assunto": "Continuidade e recuperação",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Imutabilidade de backup",
       "Continuidade e recuperação",
@@ -10403,7 +10403,7 @@
     ],
     "gabarito": "Validar exposição, priorizar mitigação/correção e acompanhar até remediação",
     "explicacao": "A resposta deve combinar criticidade, exposição, mitigação, correção testada e verificação posterior.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Resposta a vulnerabilidade crítica",
       "Gestão de vulnerabilidades",
@@ -10430,7 +10430,7 @@
     ],
     "gabarito": "Validar exposição, priorizar mitigação/correção e acompanhar até remediação",
     "explicacao": "A resposta deve combinar criticidade, exposição, mitigação, correção testada e verificação posterior.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Resposta a vulnerabilidade crítica",
       "Gestão de vulnerabilidades",
@@ -10457,7 +10457,7 @@
     ],
     "gabarito": "Validar exposição, priorizar mitigação/correção e acompanhar até remediação",
     "explicacao": "A resposta deve combinar criticidade, exposição, mitigação, correção testada e verificação posterior.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Resposta a vulnerabilidade crítica",
       "Gestão de vulnerabilidades",
@@ -10484,7 +10484,7 @@
     ],
     "gabarito": "Validar exposição, priorizar mitigação/correção e acompanhar até remediação",
     "explicacao": "A resposta deve combinar criticidade, exposição, mitigação, correção testada e verificação posterior.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Resposta a vulnerabilidade crítica",
       "Gestão de vulnerabilidades",
@@ -10511,7 +10511,7 @@
     ],
     "gabarito": "Negar acesso quando o mecanismo de autorização não consegue validar a decisão",
     "explicacao": "Fail closed nega por padrão quando não é possível determinar uma autorização válida.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Princípio fail closed",
       "Segurança",
@@ -10538,7 +10538,7 @@
     ],
     "gabarito": "Negar acesso quando o mecanismo de autorização não consegue validar a decisão",
     "explicacao": "Fail closed nega por padrão quando não é possível determinar uma autorização válida.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Princípio fail closed",
       "Segurança",
@@ -10565,7 +10565,7 @@
     ],
     "gabarito": "Negar acesso quando o mecanismo de autorização não consegue validar a decisão",
     "explicacao": "Fail closed nega por padrão quando não é possível determinar uma autorização válida.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Princípio fail closed",
       "Segurança",
@@ -10592,7 +10592,7 @@
     ],
     "gabarito": "Negar acesso quando o mecanismo de autorização não consegue validar a decisão",
     "explicacao": "Fail closed nega por padrão quando não é possível determinar uma autorização válida.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Princípio fail closed",
       "Segurança",
@@ -10609,8 +10609,8 @@
   },
   {
     "id": "web-001",
-    "enunciado": "Which of the following should a junior security administrator recommend implementing to mitigate malicious network activity?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual recurso um administrador júnior deve recomendar para mitigar atividade maliciosa na rede?",
     "alternativas": [
       "IPS",
       "Honeypot",
@@ -10618,8 +10618,8 @@
       "VPN"
     ],
     "gabarito": "IPS",
-    "explicacao": "An IPS can detect and block malicious traffic inline; a SIEM primarily collects and correlates events.",
-    "assunto": "Segurança",
+    "explicacao": "Um IPS pode detectar e bloquear tráfego malicioso em linha; um SIEM principalmente coleta e correlaciona eventos.",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Network+",
       "IPS"
@@ -10630,14 +10630,15 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/network/practice-questions/",
     "certificacao": "CompTIA Network+ V9"
   },
   {
     "id": "web-002",
-    "enunciado": "Which of the following ports is used by a secure web protocol?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual porta é usada comumente por um protocolo web seguro?",
     "alternativas": [
       "20",
       "23",
@@ -10645,8 +10646,8 @@
       "445"
     ],
     "gabarito": "443",
-    "explicacao": "HTTPS commonly uses TCP port 443.",
-    "assunto": "Aplicação",
+    "explicacao": "HTTPS normalmente usa a porta TCP 443.",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "Network+",
       "HTTPS",
@@ -10658,22 +10659,23 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/network/practice-questions/",
     "certificacao": "CompTIA Network+ V9"
   },
   {
     "id": "web-003",
-    "enunciado": "Which antenna type is most likely to be used in a centrally located home-office repeater?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual tipo de antena é mais provável em um repetidor instalado no centro de um escritório doméstico?",
     "alternativas": [
-      "Omnidirectional",
-      "Parabolic",
-      "High-gain directional",
+      "Omnidirecional",
+      "Parabólica",
+      "Direcional de alto ganho",
       "Patch"
     ],
-    "gabarito": "Omnidirectional",
-    "explicacao": "An omnidirectional antenna provides coverage in multiple directions around a centrally placed access point.",
+    "gabarito": "Omnidirecional",
+    "explicacao": "Uma antena omnidirecional oferece cobertura em várias direções ao redor do ponto de acesso.",
     "assunto": "Redes sem fio",
     "tags": [
       "Network+",
@@ -10685,23 +10687,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/network/practice-questions/",
     "certificacao": "CompTIA Network+ V9"
   },
   {
     "id": "web-004",
-    "enunciado": "A network engineer wants to improve availability in the main equipment closet. What should be installed?",
     "tipo": "multiple-choice",
+    "enunciado": "Um engenheiro de redes quer melhorar a disponibilidade no armário principal de equipamentos. O que deve instalar?",
     "alternativas": [
-      "An uninterruptible power supply",
-      "A gaseous fire-suppression system",
-      "Lockable cabinets",
-      "A voltage monitor"
+      "Uma fonte de alimentação ininterrupta (UPS)",
+      "Um sistema de supressão de incêndio por gás",
+      "Armários com fechadura",
+      "Um monitor de tensão"
     ],
-    "gabarito": "An uninterruptible power supply",
-    "explicacao": "A UPS provides temporary power during an outage and helps maintain network availability.",
-    "assunto": "Equipamentos",
+    "gabarito": "Uma fonte de alimentação ininterrupta (UPS)",
+    "explicacao": "Uma UPS fornece energia temporária durante uma interrupção e ajuda a manter a disponibilidade da rede.",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "Network+",
       "disponibilidade"
@@ -10712,23 +10715,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/network/practice-questions/",
     "certificacao": "CompTIA Network+ V9"
   },
   {
     "id": "web-005",
-    "enunciado": "Which term describes a weakness in a mechanism or technical process?",
     "tipo": "multiple-choice",
+    "enunciado": "Que termo descreve uma fraqueza em um mecanismo ou processo técnico?",
     "alternativas": [
-      "Vulnerability",
-      "Risk",
-      "Exploit",
-      "Threat"
+      "Vulnerabilidade",
+      "Risco",
+      "Exploração",
+      "Ameaça"
     ],
-    "gabarito": "Vulnerability",
-    "explicacao": "A vulnerability is a weakness that a threat may exploit.",
-    "assunto": "Segurança",
+    "gabarito": "Vulnerabilidade",
+    "explicacao": "Uma vulnerabilidade é uma fraqueza que pode ser explorada por uma ameaça.",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Network+",
       "vulnerabilidade"
@@ -10739,23 +10743,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/network/practice-questions/",
     "certificacao": "CompTIA Network+ V9"
   },
   {
     "id": "web-006",
-    "enunciado": "An attacker watches a user enter corporate credentials in a coffee shop. Which attack is this?",
     "tipo": "multiple-choice",
+    "enunciado": "Em uma cafeteria, um invasor observa uma pessoa digitar credenciais corporativas. Que ataque é esse?",
     "alternativas": [
-      "Shoulder surfing",
-      "Dumpster diving",
+      "Shoulder surfing (observação sobre o ombro)",
+      "Busca em lixo descartado",
       "Phishing",
-      "Tailgating"
+      "Tailgating (entrada não autorizada seguindo alguém)"
     ],
-    "gabarito": "Shoulder surfing",
-    "explicacao": "Shoulder surfing is observing someone to capture sensitive information such as credentials.",
-    "assunto": "Ataques e ameaças",
+    "gabarito": "Shoulder surfing (observação sobre o ombro)",
+    "explicacao": "Shoulder surfing consiste em observar alguém para capturar informações sensíveis, como credenciais.",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Network+",
       "engenharia social"
@@ -10766,23 +10771,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/network/practice-questions/",
     "certificacao": "CompTIA Network+ V9"
   },
   {
     "id": "web-007",
-    "enunciado": "What is the first step in a standard network troubleshooting methodology?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual é a primeira etapa de uma metodologia padrão de solução de problemas de rede?",
     "alternativas": [
-      "Establish a plan of action",
-      "Document findings and outcomes",
-      "Test the theory",
-      "Identify the problem"
+      "Estabelecer um plano de ação",
+      "Documentar constatações e resultados",
+      "Testar a teoria",
+      "Identificar o problema"
     ],
-    "gabarito": "Identify the problem",
-    "explicacao": "Troubleshooting starts by identifying the problem before forming and testing a theory.",
-    "assunto": "Desempenho",
+    "gabarito": "Identificar o problema",
+    "explicacao": "A solução de problemas começa pela identificação do problema, antes de formular e testar uma teoria.",
+    "assunto": "Transmissão e desempenho",
     "tags": [
       "Network+",
       "troubleshooting"
@@ -10793,23 +10799,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/network/practice-questions/",
     "certificacao": "CompTIA Network+ V9"
   },
   {
     "id": "web-008",
-    "enunciado": "A host has assigned itself the address 169.254.0.1. What is the most likely explanation?",
     "tipo": "multiple-choice",
+    "enunciado": "Um host configurou automaticamente o endereço 169.254.0.1. Qual é a explicação mais provável?",
     "alternativas": [
-      "Duplicate IP detected in ARP",
-      "DHCP was unavailable",
-      "The host is an NTP server",
-      "It received a VPN address"
+      "Foi detectado IP duplicado no ARP",
+      "O DHCP estava indisponível",
+      "O host foi configurado como servidor NTP",
+      "O host recebeu um endereço de VPN"
     ],
-    "gabarito": "DHCP was unavailable",
-    "explicacao": "An IPv4 link-local address in 169.254.0.0/16 is commonly self-assigned when DHCP cannot be reached.",
-    "assunto": "Endereçamento IPv4",
+    "gabarito": "O DHCP estava indisponível",
+    "explicacao": "Um endereço IPv4 link-local em 169.254.0.0/16 costuma ser autoconfigurado quando o cliente não alcança um servidor DHCP.",
+    "assunto": "Endereçamento IP",
     "tags": [
       "Network+",
       "DHCP",
@@ -10821,23 +10828,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/network/practice-questions/",
     "certificacao": "CompTIA Network+ V9"
   },
   {
     "id": "web-009",
-    "enunciado": "Which cloud deployment model uses infrastructure dedicated to one organization?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual modelo de implantação em nuvem dedica a infraestrutura a uma única organização?",
     "alternativas": [
-      "Public",
-      "Private",
-      "Hybrid",
-      "Community"
+      "Pública",
+      "Privada",
+      "Híbrida",
+      "Comunitária"
     ],
-    "gabarito": "Private",
-    "explicacao": "A private cloud is provisioned for exclusive use by a single organization.",
-    "assunto": "Modelos e serviços",
+    "gabarito": "Privada",
+    "explicacao": "Uma nuvem privada é provisionada para uso exclusivo de uma organização.",
+    "assunto": "Fundamentos e arquitetura",
     "tags": [
       "Network+",
       "nuvem"
@@ -10848,23 +10856,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/network/practice-questions/",
     "certificacao": "CompTIA Network+ V9"
   },
   {
     "id": "web-010",
-    "enunciado": "Which attack uses many computers or bots to repeatedly request a resource?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual ataque usa muitos computadores ou bots para solicitar repetidamente o mesmo recurso?",
     "alternativas": [
-      "On-path",
+      "On-path (interceptação no caminho)",
       "DDoS",
-      "ARP spoofing",
-      "MAC flooding"
+      "ARP spoofing (falsificação ARP)",
+      "MAC flooding (inundação da tabela MAC)"
     ],
     "gabarito": "DDoS",
-    "explicacao": "A distributed denial-of-service attack uses multiple sources to overwhelm a target.",
-    "assunto": "Ataques e ameaças",
+    "explicacao": "Um ataque DDoS usa múltiplas origens para sobrecarregar ou indisponibilizar um alvo.",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Network+",
       "DDoS"
@@ -10875,14 +10884,15 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/network/practice-questions/",
     "certificacao": "CompTIA Network+ V9"
   },
   {
     "id": "web-011",
-    "enunciado": "Files are missing and a ransom note demands payment to restore access. Which attack is occurring?",
     "tipo": "multiple-choice",
+    "enunciado": "Arquivos desapareceram e uma nota exige pagamento para restaurar o acesso. Que ataque ocorreu?",
     "alternativas": [
       "Rootkit",
       "Ransomware",
@@ -10890,8 +10900,8 @@
       "Bloatware"
     ],
     "gabarito": "Ransomware",
-    "explicacao": "Ransomware encrypts or blocks access to data and demands payment.",
-    "assunto": "Malwares",
+    "explicacao": "Ransomware bloqueia ou cifra dados e exige pagamento. Backups isolados e testados ajudam na recuperação.",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Security+",
       "ransomware"
@@ -10902,23 +10912,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/security/v7/practice-questions/",
     "certificacao": "CompTIA Security+ V7"
   },
   {
     "id": "web-012",
-    "enunciado": "Which inbound rule blocks traffic whose source is 10.1.4.9/32?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual regra de entrada bloqueia o tráfego cuja origem é 10.1.4.9/32?",
     "alternativas": [
-      "deny source 0.0.0.0/0 to 10.1.4.9/32",
-      "deny source 10.1.4.9/32 to 0.0.0.0/0",
-      "permit source 10.1.4.9/32 to 0.0.0.0/0",
-      "permit source 0.0.0.0/0 to 10.1.4.9/32"
+      "negar origem 0.0.0.0/0 para destino 10.1.4.9/32",
+      "negar origem 10.1.4.9/32 para destino 0.0.0.0/0",
+      "permitir origem 10.1.4.9/32 para destino 0.0.0.0/0",
+      "permitir origem 0.0.0.0/0 para destino 10.1.4.9/32"
     ],
-    "gabarito": "deny source 10.1.4.9/32 to 0.0.0.0/0",
-    "explicacao": "For inbound traffic from the malicious host, deny the source address 10.1.4.9/32.",
-    "assunto": "Segurança de redes",
+    "gabarito": "negar origem 10.1.4.9/32 para destino 0.0.0.0/0",
+    "explicacao": "Para bloquear o host malicioso no tráfego de entrada, a regra deve negar a origem 10.1.4.9/32.",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Security+",
       "firewall",
@@ -10930,23 +10941,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/security/v7/practice-questions/",
     "certificacao": "CompTIA Security+ V7"
   },
   {
     "id": "web-013",
-    "enunciado": "Which threat actor is most likely to use readily available tools without advanced skills?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual agente de ameaça provavelmente usa ferramentas prontamente disponíveis, sem habilidades avançadas?",
     "alternativas": [
-      "Organized crime",
-      "Insider threat",
-      "Unskilled attacker",
-      "Nation-state"
+      "Crime organizado",
+      "Ameaça interna",
+      "Atacante sem sofisticação técnica",
+      "Ator estatal"
     ],
-    "gabarito": "Unskilled attacker",
-    "explicacao": "An unskilled attacker commonly relies on publicly available tools and instructions.",
-    "assunto": "Ataques e ameaças",
+    "gabarito": "Atacante sem sofisticação técnica",
+    "explicacao": "Um atacante sem sofisticação técnica costuma depender de ferramentas e instruções disponíveis publicamente.",
+    "assunto": "Ataques e malwares",
     "tags": [
       "Security+",
       "threat actors"
@@ -10957,22 +10969,23 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/security/v7/practice-questions/",
     "certificacao": "CompTIA Security+ V7"
   },
   {
     "id": "web-014",
-    "enunciado": "What provides evidence that a person performed an action and cannot reasonably deny it?",
     "tipo": "multiple-choice",
+    "enunciado": "O que fornece evidências de que uma pessoa realizou uma ação, dificultando que ela a negue posteriormente?",
     "alternativas": [
-      "Non-repudiation",
-      "Adaptive identity",
-      "Security zones",
-      "Deception"
+      "Não repúdio",
+      "Identidade adaptativa",
+      "Zonas de segurança",
+      "Engano e disrupção"
     ],
-    "gabarito": "Non-repudiation",
-    "explicacao": "Non-repudiation supports proof of origin or action; digital signatures can contribute when properly managed.",
+    "gabarito": "Não repúdio",
+    "explicacao": "O não repúdio sustenta evidências de autoria ou ação; assinaturas digitais podem contribuir quando gerenciadas corretamente.",
     "assunto": "Criptografia aplicada",
     "tags": [
       "Security+",
@@ -10984,23 +10997,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/security/v7/practice-questions/",
     "certificacao": "CompTIA Security+ V7"
   },
   {
     "id": "web-015",
-    "enunciado": "Which control type is intended to reduce the likelihood of a security breach?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual tipo de controle busca reduzir a probabilidade de uma violação de segurança?",
     "alternativas": [
-      "Corrective",
-      "Transfer",
-      "Detective",
-      "Preventive"
+      "Corretivo",
+      "Transferência",
+      "Detectivo",
+      "Preventivo"
     ],
-    "gabarito": "Preventive",
-    "explicacao": "Preventive controls aim to stop or reduce the likelihood of an incident.",
-    "assunto": "Segurança",
+    "gabarito": "Preventivo",
+    "explicacao": "Controles preventivos buscam impedir ou reduzir a probabilidade de um incidente.",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Security+",
       "controles"
@@ -11011,23 +11025,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/security/v7/practice-questions/",
     "certificacao": "CompTIA Security+ V7"
   },
   {
     "id": "web-016",
-    "enunciado": "A company pays researchers for vulnerabilities reported under a defined program. What is this?",
     "tipo": "multiple-choice",
+    "enunciado": "Uma empresa recompensa pesquisadores pelas vulnerabilidades relatadas em um programa definido. Como esse programa é chamado?",
     "alternativas": [
-      "Open-source intelligence",
+      "Inteligência de código aberto",
       "Bug bounty",
-      "Red team",
-      "Penetration testing"
+      "Equipe vermelha",
+      "Teste de intrusão"
     ],
     "gabarito": "Bug bounty",
-    "explicacao": "A bug bounty rewards external researchers for responsibly disclosed vulnerabilities under program rules.",
-    "assunto": "Testes de segurança",
+    "explicacao": "Um programa de bug bounty recompensa pesquisadores externos por divulgarem vulnerabilidades seguindo regras definidas.",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Security+",
       "bug bounty"
@@ -11038,23 +11053,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/security/v7/practice-questions/",
     "certificacao": "CompTIA Security+ V7"
   },
   {
     "id": "web-017",
-    "enunciado": "What is the final phase commonly emphasized in the incident-response lifecycle?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual é a etapa final comumente destacada no ciclo de resposta a incidentes?",
     "alternativas": [
-      "Containment",
-      "Lessons learned",
-      "Eradication",
-      "Detection"
+      "Contenção",
+      "Lições aprendidas",
+      "Erradicação",
+      "Detecção"
     ],
-    "gabarito": "Lessons learned",
-    "explicacao": "Lessons learned follow recovery and help improve the response process.",
-    "assunto": "Resposta a incidentes",
+    "gabarito": "Lições aprendidas",
+    "explicacao": "As lições aprendidas vêm após a recuperação e ajudam a aprimorar o processo de resposta.",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Security+",
       "incident response"
@@ -11065,23 +11081,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/security/v7/practice-questions/",
     "certificacao": "CompTIA Security+ V7"
   },
   {
     "id": "web-018",
-    "enunciado": "Which document defines the scope and rules for a third-party penetration test?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual documento define escopo e regras para um teste de intrusão realizado por terceiros?",
     "alternativas": [
-      "Rules of engagement",
-      "Supply-chain analysis",
-      "Right-to-audit clause",
-      "Due diligence report"
+      "Regras de engajamento",
+      "Análise da cadeia de suprimentos",
+      "Cláusula de direito de auditoria",
+      "Relatório de diligência prévia"
     ],
-    "gabarito": "Rules of engagement",
-    "explicacao": "Rules of engagement define authorized scope, boundaries, timing, contacts, and constraints.",
-    "assunto": "Testes de segurança",
+    "gabarito": "Regras de engajamento",
+    "explicacao": "As regras de engajamento definem escopo autorizado, limites, horários, contatos e restrições do teste.",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "Security+",
       "pentest"
@@ -11092,23 +11109,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/security/v7/practice-questions/",
     "certificacao": "CompTIA Security+ V7"
   },
   {
     "id": "web-019",
-    "enunciado": "A site-to-site VPN primarily protects which state of information across the public network?",
     "tipo": "multiple-choice",
+    "enunciado": "Uma VPN site-to-site protege principalmente qual estado da informação na rede pública?",
     "alternativas": [
-      "Data in use",
-      "Data in transit",
-      "Geographic restrictions",
-      "Data sovereignty"
+      "Dados em uso",
+      "Dados em trânsito",
+      "Restrições geográficas",
+      "Soberania de dados"
     ],
-    "gabarito": "Data in transit",
-    "explicacao": "A VPN tunnel protects data in transit across the network path, subject to configuration and endpoints.",
-    "assunto": "Segurança de redes",
+    "gabarito": "Dados em trânsito",
+    "explicacao": "O túnel VPN protege dados em trânsito no trecho coberto, dependendo da configuração e da segurança dos endpoints.",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "Security+",
       "VPN"
@@ -11119,23 +11137,24 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/security/v7/practice-questions/",
     "certificacao": "CompTIA Security+ V7"
   },
   {
     "id": "web-020",
-    "enunciado": "What is most useful for restoring data after ransomware has affected production systems?",
     "tipo": "multiple-choice",
+    "enunciado": "O que é mais útil para restaurar dados depois que ransomware afeta os sistemas de produção?",
     "alternativas": [
-      "Load balancing",
-      "Geographic dispersion",
-      "Encryption",
+      "Balanceamento de carga",
+      "Dispersão geográfica",
+      "Criptografia",
       "Backups"
     ],
     "gabarito": "Backups",
-    "explicacao": "Tested, isolated backups provide a recovery path when production data is encrypted or destroyed.",
-    "assunto": "Continuidade e recuperação",
+    "explicacao": "Backups isolados e testados oferecem um caminho de recuperação quando os dados de produção são cifrados ou destruídos.",
+    "assunto": "Operações e continuidade",
     "tags": [
       "Security+",
       "backup",
@@ -11147,14 +11166,15 @@
     "ano": null,
     "dificuldade": "médio",
     "fonte": "web",
-    "idioma": "en-US",
+    "idioma": "pt-BR",
+    "idiomaFonte": "en-US",
     "urlFonte": "https://www.comptia.org/en-us/certifications/security/v7/practice-questions/",
     "certificacao": "CompTIA Security+ V7"
   },
   {
     "id": "web-021",
-    "enunciado": "Sobre conceitos de segurança da informação: I. uma ameaça pode comprometer ativos vulneráveis; II. risco combina consequências de um incidente e sua probabilidade; III. vulnerabilidades técnicas são sempre mais críticas que as humanas. Está correto somente o que se afirma em:",
     "tipo": "multiple-choice",
+    "enunciado": "Sobre conceitos de segurança da informação: I. uma ameaça pode comprometer ativos vulneráveis; II. risco combina consequências de um incidente e sua probabilidade; III. vulnerabilidades técnicas são sempre mais críticas que as humanas. Está correto somente o que se afirma em:",
     "alternativas": [
       "I",
       "II",
@@ -11164,7 +11184,7 @@
     ],
     "gabarito": "I e II",
     "explicacao": "O gabarito definitivo é D: I e II. A criticidade de uma vulnerabilidade depende do contexto; não se pode afirmar que a técnica é sempre mais crítica.",
-    "assunto": "Segurança",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "FGV",
       "risco",
@@ -11178,13 +11198,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-022",
-    "enunciado": "Uma organização contrata seguro para cobrir prejuízos de um incidente em vez de implantar controles. Qual tratamento de risco foi adotado?",
     "tipo": "multiple-choice",
+    "enunciado": "Uma organização contrata seguro para cobrir prejuízos de um incidente em vez de implantar controles. Qual tratamento de risco foi adotado?",
     "alternativas": [
       "Mitigar",
       "Transferir",
@@ -11206,13 +11227,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-023",
-    "enunciado": "Qual tipo de ataque se baseia principalmente no aspecto humano?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual tipo de ataque se baseia principalmente no aspecto humano?",
     "alternativas": [
       "Worm",
       "Spoofing",
@@ -11222,7 +11244,7 @@
     ],
     "gabarito": "Engenharia social",
     "explicacao": "O gabarito definitivo é C: engenharia social explora interação e confiança humanas.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "FGV",
       "engenharia social"
@@ -11234,13 +11256,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-024",
-    "enunciado": "Entre engenharia social, phishing, man-in-the-middle, sniffing e SYN flood, qual ataque se enquadra na categoria que afeta principalmente recursos do sistema operacional?",
     "tipo": "multiple-choice",
+    "enunciado": "Entre engenharia social, phishing, man-in-the-middle, sniffing e SYN flood, qual ataque se enquadra na categoria que afeta principalmente recursos do sistema operacional?",
     "alternativas": [
       "Engenharia social",
       "Phishing",
@@ -11250,7 +11273,7 @@
     ],
     "gabarito": "SYN flood",
     "explicacao": "O gabarito definitivo é E: SYN flood consome recursos associados a conexões TCP semiabertas.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "FGV",
       "SYN flood",
@@ -11263,13 +11286,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-025",
-    "enunciado": "Um analista precisa detectar ataques a uma sub-rede e realizar contramedidas automaticamente. Qual instrumento é mais adequado?",
     "tipo": "multiple-choice",
+    "enunciado": "Um analista precisa detectar ataques a uma sub-rede e realizar contramedidas automaticamente. Qual instrumento é mais adequado?",
     "alternativas": [
       "IDS",
       "Firewall",
@@ -11279,7 +11303,7 @@
     ],
     "gabarito": "IPS",
     "explicacao": "O gabarito definitivo é C: um IPS pode detectar e bloquear tráfego em linha; um IDS normalmente alerta.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "FGV",
       "IPS"
@@ -11291,13 +11315,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-026",
-    "enunciado": "Um programa baixado como se fosse um jogo instala processos maliciosos. Qual malware melhor descreve o caso?",
     "tipo": "multiple-choice",
+    "enunciado": "Um programa baixado como se fosse um jogo instala processos maliciosos. Qual malware melhor descreve o caso?",
     "alternativas": [
       "Phishing",
       "Cavalo de Troia",
@@ -11307,7 +11332,7 @@
     ],
     "gabarito": "Cavalo de Troia",
     "explicacao": "O gabarito definitivo é B: um cavalo de Troia se disfarça de software legítimo para induzir sua instalação.",
-    "assunto": "Malwares",
+    "assunto": "Ataques e malwares",
     "tags": [
       "FGV",
       "cavalo de troia"
@@ -11319,13 +11344,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-027",
-    "enunciado": "Sobre a ISO/IEC 27001: I. os ativos da organização devem ser identificados e inventariados; II. a norma é voltada à adoção de boas práticas; III. a revisão de 2013 substituiu o conceito de proprietário de ativo por proprietário de risco. Está correto somente o que se afirma em:",
     "tipo": "multiple-choice",
+    "enunciado": "Sobre a ISO/IEC 27001: I. os ativos da organização devem ser identificados e inventariados; II. a norma é voltada à adoção de boas práticas; III. a revisão de 2013 substituiu o conceito de proprietário de ativo por proprietário de risco. Está correto somente o que se afirma em:",
     "alternativas": [
       "Somente I",
       "Somente II",
@@ -11348,13 +11374,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-028",
-    "enunciado": "Na questão sobre ISO/IEC 27002:2013, qual alternativa o gabarito definitivo indicou como correta?",
     "tipo": "multiple-choice",
+    "enunciado": "Na questão sobre ISO/IEC 27002:2013, qual alternativa o gabarito definitivo indicou como correta?",
     "alternativas": [
       "Uso obrigatório do ciclo PDCA",
       "A revisão criou seção específica de controles criptográficos",
@@ -11377,13 +11404,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-029",
-    "enunciado": "Um servidor responde a ping, mas uma conexão Telnet à porta HTTP não recebe resposta. Qual hipótese é mais provável?",
     "tipo": "multiple-choice",
+    "enunciado": "Um servidor responde a ping, mas uma conexão Telnet à porta HTTP não recebe resposta. Qual hipótese é mais provável?",
     "alternativas": [
       "O serviço web não está em execução",
       "Há um filtro para a porta TCP/80",
@@ -11393,7 +11421,7 @@
     ],
     "gabarito": "Há um filtro para a porta TCP/80",
     "explicacao": "O gabarito definitivo é B: o ping mostra conectividade ICMP, mas não confirma acesso TCP à porta 80, que pode estar filtrada.",
-    "assunto": "Aplicação",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "FGV",
       "HTTP",
@@ -11407,13 +11435,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-030",
-    "enunciado": "Qual afirmação sobre malware foi considerada correta pela FGV?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual afirmação sobre malware foi considerada correta pela FGV?",
     "alternativas": [
       "Bots não podem ser controlados remotamente",
       "Vírus se propagam sem programas hospedeiros",
@@ -11423,7 +11452,7 @@
     ],
     "gabarito": "Worms enviam cópias a outros equipamentos sem infectar outros programas",
     "explicacao": "O gabarito definitivo é E: worms podem se propagar entre equipamentos sem infectar um programa hospedeiro.",
-    "assunto": "Malwares",
+    "assunto": "Ataques e malwares",
     "tags": [
       "FGV",
       "worm"
@@ -11435,13 +11464,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-031",
-    "enunciado": "Na questão de 2015 sobre criptografia, qual combinação de afirmativas foi aceita no gabarito definitivo?",
     "tipo": "multiple-choice",
+    "enunciado": "Na questão de 2015 sobre criptografia, qual combinação de afirmativas foi aceita no gabarito definitivo?",
     "alternativas": [
       "Somente I",
       "Somente II",
@@ -11464,13 +11494,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-032",
-    "enunciado": "Qual configuração RAID foi indicada para espelhamento em pares, distribuição dos dados e ausência de paridade distribuída?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual configuração RAID foi indicada para espelhamento em pares, distribuição dos dados e ausência de paridade distribuída?",
     "alternativas": [
       "RAID 0",
       "RAID 1",
@@ -11480,7 +11511,7 @@
     ],
     "gabarito": "RAID 10",
     "explicacao": "O gabarito definitivo é D: RAID 10 combina espelhamento e striping; requer ao menos quatro discos.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "FGV",
       "RAID",
@@ -11493,13 +11524,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-033",
-    "enunciado": "Qual afirmação sobre NAS foi considerada correta?",
     "tipo": "multiple-choice",
+    "enunciado": "Qual afirmação sobre NAS foi considerada correta?",
     "alternativas": [
       "Só permite acesso por um servidor conectado diretamente",
       "É indicada apenas para sistemas não críticos",
@@ -11509,7 +11541,7 @@
     ],
     "gabarito": "Permite compartilhamento de arquivos entre servidores com sistemas operacionais diferentes",
     "explicacao": "O gabarito definitivo é E: NAS oferece compartilhamento de arquivos por rede a diferentes servidores e sistemas.",
-    "assunto": "Equipamentos",
+    "assunto": "Infraestrutura e equipamentos",
     "tags": [
       "FGV",
       "NAS",
@@ -11522,13 +11554,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-034",
-    "enunciado": "Pelas regras do firewall descritas na prova, qual conexão iniciada da rede interna é permitida à DMZ?",
     "tipo": "multiple-choice",
+    "enunciado": "Pelas regras do firewall descritas na prova, qual conexão iniciada da rede interna é permitida à DMZ?",
     "alternativas": [
       "SSH em qualquer servidor",
       "Qualquer porta em qualquer servidor",
@@ -11538,7 +11571,7 @@
     ],
     "gabarito": "SMTP ao servidor correspondente somente pela porta 25",
     "explicacao": "O gabarito definitivo é E: as regras permitem a saída da rede interna, mas a entrada na DMZ é limitada aos serviços e portas explicitados.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "FGV",
       "firewall",
@@ -11551,13 +11584,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-035",
-    "enunciado": "No gabarito definitivo da prova de 2015, quais algoritmos foram indicados, respectivamente, para assinatura digital e hash?",
     "tipo": "multiple-choice",
+    "enunciado": "No gabarito definitivo da prova de 2015, quais algoritmos foram indicados, respectivamente, para assinatura digital e hash?",
     "alternativas": [
       "MD5 e SHA",
       "RSA e IDEA",
@@ -11581,13 +11615,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-036",
-    "enunciado": "Sobre estratégias de backup: I. a deduplicação reduz a necessidade de armazenamento; II. backup incremental contém tudo desde o último backup completo; III. fita magnética é indicada quando a janela é curta e o volume grande. Está correto o que se afirma em:",
     "tipo": "multiple-choice",
+    "enunciado": "Sobre estratégias de backup: I. a deduplicação reduz a necessidade de armazenamento; II. backup incremental contém tudo desde o último backup completo; III. fita magnética é indicada quando a janela é curta e o volume grande. Está correto o que se afirma em:",
     "alternativas": [
       "Somente I",
       "Somente II",
@@ -11597,7 +11632,7 @@
     ],
     "gabarito": "Somente I",
     "explicacao": "O gabarito definitivo é A: somente I. Um incremental contém alterações desde o último backup (completo ou incremental), não tudo desde o último completo.",
-    "assunto": "Continuidade e recuperação",
+    "assunto": "Operações e continuidade",
     "tags": [
       "FGV",
       "backup",
@@ -11610,20 +11645,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/TCE_SE_Analista_de_Tecnologia_da_Informacao_-_Seguranca_da_Informacao_(ANTIINFO)_Tipo_1.pdf",
     "urlGabarito": "https://conhecimento.fgv.br/sites/default/files/concursos/tcese/tcese_gabarito_definitivo.pdf"
   },
   {
     "id": "web-037",
-    "enunciado": "Em uma rede IPv4 com endereço 172.27.10.0/24, é possível distribuir endereços de host para até 254 hosts.",
     "tipo": "true-false",
+    "enunciado": "Em uma rede IPv4 com endereço 172.27.10.0/24, é possível distribuir endereços de host para até 254 hosts.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Certo",
     "explicacao": "O gabarito definitivo do item 53 é Certo: uma sub-rede /24 tem 256 endereços, dos quais tradicionalmente 254 são atribuíveis a hosts.",
-    "assunto": "Endereçamento IPv4",
+    "assunto": "Endereçamento IP",
     "tags": [
       "CEBRASPE",
       "IPv4",
@@ -11636,20 +11672,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-038",
-    "enunciado": "O OSPF utiliza o algoritmo de Dijkstra como base para calcular caminhos.",
     "tipo": "true-false",
+    "enunciado": "O OSPF utiliza o algoritmo de Dijkstra como base para calcular caminhos.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Certo",
     "explicacao": "O gabarito definitivo do item 76 é Certo: o OSPF calcula caminhos mais curtos usando o algoritmo SPF de Dijkstra.",
-    "assunto": "Roteamento",
+    "assunto": "Roteamento e multicast",
     "tags": [
       "CEBRASPE",
       "OSPF",
@@ -11662,20 +11699,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-039",
-    "enunciado": "O UDP é um protocolo da camada de transporte que verifica a integridade dos segmentos recebidos por meio de checksum.",
     "tipo": "true-false",
+    "enunciado": "O UDP é um protocolo da camada de transporte que verifica a integridade dos segmentos recebidos por meio de checksum.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Certo",
     "explicacao": "O gabarito definitivo do item 78 é Certo: o checksum detecta corrupção; UDP ainda não garante entrega, ordenação ou retransmissão.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "CEBRASPE",
       "UDP",
@@ -11688,20 +11726,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-040",
-    "enunciado": "A finalização do TCP envolve trocas de FIN e ACK em dois processos de handshake bidirecionais.",
     "tipo": "true-false",
+    "enunciado": "A finalização do TCP envolve trocas de FIN e ACK em dois processos de handshake bidirecionais.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Certo",
     "explicacao": "O gabarito definitivo do item 79 é Certo: o encerramento usual troca FIN/ACK em cada sentido, frequentemente em quatro segmentos.",
-    "assunto": "Transporte",
+    "assunto": "Protocolos e transporte",
     "tags": [
       "CEBRASPE",
       "TCP",
@@ -11714,13 +11753,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-041",
-    "enunciado": "Avaliações de risco de segurança da informação devem ser feitas ad hoc mesmo sem mudanças significativas que justifiquem nova avaliação.",
     "tipo": "true-false",
+    "enunciado": "Avaliações de risco de segurança da informação devem ser feitas ad hoc mesmo sem mudanças significativas que justifiquem nova avaliação.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -11740,13 +11780,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-042",
-    "enunciado": "A alta direção pode atribuir responsabilidades e autoridades para relatar o desempenho do sistema de gestão de segurança da informação.",
     "tipo": "true-false",
+    "enunciado": "A alta direção pode atribuir responsabilidades e autoridades para relatar o desempenho do sistema de gestão de segurança da informação.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -11765,20 +11806,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-043",
-    "enunciado": "Um JWT pode ser assinado usando um segredo compartilhado ou um par de chaves, conforme o algoritmo e o cenário.",
     "tipo": "true-false",
+    "enunciado": "Um JWT pode ser assinado usando um segredo compartilhado ou um par de chaves, conforme o algoritmo e o cenário.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Certo",
     "explicacao": "O gabarito definitivo do item 84 é Certo: JWT pode usar algoritmos simétricos ou assimétricos para assinatura.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "CEBRASPE",
       "JWT"
@@ -11790,20 +11832,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-044",
-    "enunciado": "Uma notificação push pode ser usada como fator de posse em autenticação multifator, mas não elimina todos os riscos de phishing ou interceptação.",
     "tipo": "true-false",
+    "enunciado": "Uma notificação push pode ser usada como fator de posse em autenticação multifator, mas não elimina todos os riscos de phishing ou interceptação.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Certo",
     "explicacao": "O gabarito definitivo do item 85 é Certo: a notificação push é um método de posse; ela reduz certos riscos, mas não os elimina.",
-    "assunto": "Autenticação e acesso",
+    "assunto": "Identidade e certificados",
     "tags": [
       "CEBRASPE",
       "MFA",
@@ -11816,13 +11859,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-045",
-    "enunciado": "Uma falha de armazenamento inseguro pode envolver dados sensíveis sem cifragem, uso incorreto da criptografia, má proteção de chaves ou hashes de senha sem salt.",
     "tipo": "true-false",
+    "enunciado": "Uma falha de armazenamento inseguro pode envolver dados sensíveis sem cifragem, uso incorreto da criptografia, má proteção de chaves ou hashes de senha sem salt.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -11842,20 +11886,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-046",
-    "enunciado": "SQL injection pode explorar aplicações que incorporam entrada não confiável em consultas SQL sem controles adequados.",
     "tipo": "true-false",
+    "enunciado": "SQL injection pode explorar aplicações que incorporam entrada não confiável em consultas SQL sem controles adequados.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Certo",
     "explicacao": "O gabarito definitivo do item 92 é Certo: consultas parametrizadas são a defesa principal; validação de entrada é complementar.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "CEBRASPE",
       "SQL injection"
@@ -11867,20 +11912,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-047",
-    "enunciado": "Um ataque XSS tem como alvo direto os usuários do aplicativo web, executando conteúdo no navegador deles.",
     "tipo": "true-false",
+    "enunciado": "Um ataque XSS tem como alvo direto os usuários do aplicativo web, executando conteúdo no navegador deles.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Certo",
     "explicacao": "O gabarito definitivo do item 94 é Certo: XSS executa script no contexto do navegador do usuário afetado.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "CEBRASPE",
       "XSS"
@@ -11892,13 +11938,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-048",
-    "enunciado": "Uma das formas de prevenir SQL injection é validar os dados digitados pelo usuário, aceitando somente dados conhecidamente válidos.",
     "tipo": "true-false",
+    "enunciado": "Uma das formas de prevenir SQL injection é validar os dados digitados pelo usuário, aceitando somente dados conhecidamente válidos.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -11917,20 +11964,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-049",
-    "enunciado": "No XSS refletido, a carga pode vir na requisição, ser refletida na resposta HTTP e executar no navegador da vítima.",
     "tipo": "true-false",
+    "enunciado": "No XSS refletido, a carga pode vir na requisição, ser refletida na resposta HTTP e executar no navegador da vítima.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Certo",
     "explicacao": "O gabarito definitivo do item 96 é Certo: a carga refletida retorna ao navegador, geralmente após a vítima abrir um link ou enviar uma requisição preparada.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "CEBRASPE",
       "XSS refletido"
@@ -11942,13 +11990,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-050",
-    "enunciado": "IDOR é uma falha de controle de acesso; passagem de diretório é um tipo de ataque IDOR explorado simplesmente ao alterar um parâmetro.",
     "tipo": "true-false",
+    "enunciado": "IDOR é uma falha de controle de acesso; passagem de diretório é um tipo de ataque IDOR explorado simplesmente ao alterar um parâmetro.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -11968,20 +12017,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-051",
-    "enunciado": "Ferramentas automatizadas de varredura de vulnerabilidades podem encontrar serviços vulneráveis e produzir falsos positivos.",
     "tipo": "true-false",
+    "enunciado": "Ferramentas automatizadas de varredura de vulnerabilidades podem encontrar serviços vulneráveis e produzir falsos positivos.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Certo",
     "explicacao": "O gabarito definitivo do item 102 é Certo: resultados automatizados exigem validação humana para separar achados reais de falsos positivos.",
-    "assunto": "Gestão de vulnerabilidades",
+    "assunto": "Vulnerabilidades e testes",
     "tags": [
       "CEBRASPE",
       "scanner",
@@ -11994,13 +12044,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-052",
-    "enunciado": "Uma organização pode aceitar conscientemente uma parcela de risco após avaliá-la, quando o custo de controles adicionais for desproporcional.",
     "tipo": "true-false",
+    "enunciado": "Uma organização pode aceitar conscientemente uma parcela de risco após avaliá-la, quando o custo de controles adicionais for desproporcional.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -12020,13 +12071,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-053",
-    "enunciado": "A análise de vulnerabilidades de uma aplicação web deve ocorrer apenas durante seu desenvolvimento.",
     "tipo": "true-false",
+    "enunciado": "A análise de vulnerabilidades de uma aplicação web deve ocorrer apenas durante seu desenvolvimento.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -12045,20 +12097,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-054",
-    "enunciado": "A implementação de HTTPS é suficiente para proteger uma aplicação web contra todos os tipos de ataques cibernéticos.",
     "tipo": "true-false",
+    "enunciado": "A implementação de HTTPS é suficiente para proteger uma aplicação web contra todos os tipos de ataques cibernéticos.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Errado",
     "explicacao": "O gabarito definitivo do item 106 é Errado: HTTPS protege o canal, mas não corrige falhas de autorização, aplicação, endpoint ou configuração.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "CEBRASPE",
       "HTTPS",
@@ -12071,13 +12124,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-055",
-    "enunciado": "A OWASP recomenda que empresas implementem o OWASP Top 10 como padrão obrigatório para garantir a segurança de aplicações.",
     "tipo": "true-false",
+    "enunciado": "A OWASP recomenda que empresas implementem o OWASP Top 10 como padrão obrigatório para garantir a segurança de aplicações.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -12096,13 +12150,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-056",
-    "enunciado": "Um programa de governança em privacidade pode prever planos de resposta a incidentes e remediação.",
     "tipo": "true-false",
+    "enunciado": "Um programa de governança em privacidade pode prever planos de resposta a incidentes e remediação.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -12122,13 +12177,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-057",
-    "enunciado": "Sistemas de tratamento de dados pessoais devem atender requisitos de segurança, boas práticas e governança.",
     "tipo": "true-false",
+    "enunciado": "Sistemas de tratamento de dados pessoais devem atender requisitos de segurança, boas práticas e governança.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -12147,13 +12203,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-058",
-    "enunciado": "Na LGPD, o controlador deve seguir instruções do operador, que verifica a observância dessas instruções.",
     "tipo": "true-false",
+    "enunciado": "Na LGPD, o controlador deve seguir instruções do operador, que verifica a observância dessas instruções.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -12173,20 +12230,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-059",
-    "enunciado": "Bloquear ou proteger portas desnecessárias pode reduzir a superfície disponível para port scanning.",
     "tipo": "true-false",
+    "enunciado": "Bloquear ou proteger portas desnecessárias pode reduzir a superfície disponível para port scanning.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Certo",
     "explicacao": "O gabarito definitivo do item 112 é Certo: reduzir serviços e portas expostos ajuda, junto de monitoramento e controles de rede.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "CEBRASPE",
       "port scanning",
@@ -12199,20 +12257,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-060",
-    "enunciado": "Ataques DoS e DDoS usam sempre um único computador, e antivírus é suficiente para preveni-los.",
     "tipo": "true-false",
+    "enunciado": "Ataques DoS e DDoS usam sempre um único computador, e antivírus é suficiente para preveni-los.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Errado",
     "explicacao": "O gabarito definitivo do item 113 é Errado: DDoS envolve múltiplas origens e a mitigação requer controles de rede e de serviço, não apenas antivírus.",
-    "assunto": "Ataques e ameaças",
+    "assunto": "Ataques e malwares",
     "tags": [
       "CEBRASPE",
       "DoS",
@@ -12225,13 +12284,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-061",
-    "enunciado": "Criptografia ponta a ponta pode ajudar a proteger comunicações contra eavesdropping.",
     "tipo": "true-false",
+    "enunciado": "Criptografia ponta a ponta pode ajudar a proteger comunicações contra eavesdropping.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -12251,20 +12311,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-062",
-    "enunciado": "Port scanning pode ser usado por administradores para inventário e diagnóstico ou por atacantes para reconhecimento.",
     "tipo": "true-false",
+    "enunciado": "Port scanning pode ser usado por administradores para inventário e diagnóstico ou por atacantes para reconhecimento.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Certo",
     "explicacao": "O gabarito definitivo do item 115 é Certo: a técnica tem usos legítimos e maliciosos; autorização e contexto importam.",
-    "assunto": "Segurança de redes",
+    "assunto": "Segurança de redes e endpoints",
     "tags": [
       "CEBRASPE",
       "port scanning"
@@ -12276,13 +12337,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-063",
-    "enunciado": "Criptografia assimétrica utiliza um par de chaves, uma pública e uma privada.",
     "tipo": "true-false",
+    "enunciado": "Criptografia assimétrica utiliza um par de chaves, uma pública e uma privada.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -12301,13 +12363,14 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-064",
-    "enunciado": "RSA e ECC são algoritmos de criptografia simétrica.",
     "tipo": "true-false",
+    "enunciado": "RSA e ECC são algoritmos de criptografia simétrica.",
     "alternativas": [
       "Certo",
       "Errado"
@@ -12327,20 +12390,21 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   },
   {
     "id": "web-065",
-    "enunciado": "Assinatura digital e certificado digital têm o mesmo objetivo e ambos apenas autenticam a identidade de uma pessoa.",
     "tipo": "true-false",
+    "enunciado": "Assinatura digital e certificado digital têm o mesmo objetivo e ambos apenas autenticam a identidade de uma pessoa.",
     "alternativas": [
       "Certo",
       "Errado"
     ],
     "gabarito": "Errado",
     "explicacao": "O gabarito definitivo do item 120 é Errado: assinatura digital protege integridade e origem; certificado vincula uma identidade a uma chave pública.",
-    "assunto": "Certificados e PKI",
+    "assunto": "Identidade e certificados",
     "tags": [
       "CEBRASPE",
       "assinatura digital",
@@ -12353,6 +12417,7 @@
     "dificuldade": "médio",
     "fonte": "web",
     "idioma": "pt-BR",
+    "idiomaFonte": "pt-BR",
     "urlFonte": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/993_TCE_AC_020_01.PDF",
     "urlGabarito": "https://cdn.cebraspe.org.br/concursos/tce_ac_24/arquivos/GAB_DEFINITIVO_993_TCE_AC_020_01.PDF"
   }

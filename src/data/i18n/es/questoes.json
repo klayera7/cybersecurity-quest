@@ -1,0 +1,810 @@
+{
+  "web-001": {
+    "enunciado": "¿Qué control debería recomendar un administrador junior para mitigar actividad maliciosa en la red?",
+    "alternativas": [
+      "IPS",
+      "Honeypot",
+      "SIEM",
+      "VPN"
+    ],
+    "explicacao": "Un IPS puede detectar y bloquear tráfico malicioso en línea; un SIEM principalmente recopila y correlaciona eventos."
+  },
+  "web-002": {
+    "enunciado": "¿Qué puerto se usa habitualmente para un protocolo web seguro?",
+    "alternativas": [
+      "20",
+      "23",
+      "443",
+      "445"
+    ],
+    "explicacao": "HTTPS suele utilizar el puerto TCP 443."
+  },
+  "web-003": {
+    "enunciado": "¿Qué tipo de antena es más probable en un repetidor ubicado en el centro de una oficina doméstica?",
+    "alternativas": [
+      "Omnidireccional",
+      "Parabólica",
+      "Direccional de alta ganancia",
+      "Patch"
+    ],
+    "explicacao": "Una antena omnidireccional proporciona cobertura en varias direcciones alrededor del punto de acceso."
+  },
+  "web-004": {
+    "enunciado": "Un ingeniero quiere mejorar la disponibilidad en el armario principal de equipos. ¿Qué debería instalar?",
+    "alternativas": [
+      "Una fuente de alimentación ininterrumpida (UPS)",
+      "Un sistema de extinción por gas",
+      "Armarios con cerradura",
+      "Un monitor de voltaje"
+    ],
+    "explicacao": "Una UPS proporciona energía temporal durante un corte y ayuda a mantener la disponibilidad de la red."
+  },
+  "web-005": {
+    "enunciado": "¿Qué término describe una debilidad en un mecanismo o proceso técnico?",
+    "alternativas": [
+      "Vulnerabilidad",
+      "Riesgo",
+      "Exploit",
+      "Amenaza"
+    ],
+    "explicacao": "Una vulnerabilidad es una debilidad que una amenaza puede explotar."
+  },
+  "web-006": {
+    "enunciado": "En una cafetería, un atacante observa a una persona mientras introduce credenciales corporativas. ¿Qué ataque es?",
+    "alternativas": [
+      "Shoulder surfing (observación por encima del hombro)",
+      "Búsqueda en la basura",
+      "Phishing",
+      "Tailgating (acceso siguiendo a otra persona)"
+    ],
+    "explicacao": "Shoulder surfing consiste en observar a alguien para capturar información sensible, como credenciales."
+  },
+  "web-007": {
+    "enunciado": "¿Cuál es el primer paso de una metodología estándar para solucionar problemas de red?",
+    "alternativas": [
+      "Establecer un plan de acción",
+      "Documentar hallazgos y resultados",
+      "Probar la teoría",
+      "Identificar el problema"
+    ],
+    "explicacao": "La solución de problemas comienza identificando el problema, antes de formular y probar una teoría."
+  },
+  "web-008": {
+    "enunciado": "Un host se asignó la dirección 169.254.0.1. ¿Cuál es la explicación más probable?",
+    "alternativas": [
+      "Se detectó una IP duplicada en ARP",
+      "DHCP no estaba disponible",
+      "El host es un servidor NTP",
+      "Recibió una dirección VPN"
+    ],
+    "explicacao": "Una dirección IPv4 link-local de 169.254.0.0/16 suele asignarse automáticamente cuando el cliente no puede alcanzar DHCP."
+  },
+  "web-009": {
+    "enunciado": "¿Qué modelo de implementación en la nube dedica la infraestructura a una sola organización?",
+    "alternativas": [
+      "Pública",
+      "Privada",
+      "Híbrida",
+      "Comunitaria"
+    ],
+    "explicacao": "Una nube privada se aprovisiona para uso exclusivo de una organización."
+  },
+  "web-010": {
+    "enunciado": "¿Qué ataque utiliza muchos equipos o bots para solicitar repetidamente un recurso?",
+    "alternativas": [
+      "On-path (intermediario en la comunicación)",
+      "DDoS",
+      "Suplantación ARP",
+      "Inundación MAC"
+    ],
+    "explicacao": "Un ataque de denegación de servicio distribuido utiliza múltiples orígenes para saturar un objetivo."
+  },
+  "web-011": {
+    "enunciado": "Faltan archivos y una nota de rescate exige un pago para restaurar el acceso. ¿Qué ataque está ocurriendo?",
+    "alternativas": [
+      "Rootkit",
+      "Ransomware",
+      "Spyware",
+      "Bloatware"
+    ],
+    "explicacao": "El ransomware cifra o bloquea datos y exige un pago. Las copias aisladas y probadas ayudan a recuperar la información."
+  },
+  "web-012": {
+    "enunciado": "¿Qué regla de entrada bloquea el tráfico cuyo origen es 10.1.4.9/32?",
+    "alternativas": [
+      "denegar origen 0.0.0.0/0 a destino 10.1.4.9/32",
+      "denegar origen 10.1.4.9/32 a destino 0.0.0.0/0",
+      "permitir origen 10.1.4.9/32 a destino 0.0.0.0/0",
+      "permitir origen 0.0.0.0/0 a destino 10.1.4.9/32"
+    ],
+    "explicacao": "Para bloquear al host malicioso en el tráfico entrante, se debe denegar el origen 10.1.4.9/32."
+  },
+  "web-013": {
+    "enunciado": "¿Qué actor de amenazas probablemente usa herramientas disponibles públicamente sin habilidades avanzadas?",
+    "alternativas": [
+      "Crimen organizado",
+      "Amenaza interna",
+      "Atacante sin sofisticación técnica",
+      "Actor estatal"
+    ],
+    "explicacao": "Un atacante sin sofisticación técnica suele depender de herramientas e instrucciones disponibles públicamente."
+  },
+  "web-014": {
+    "enunciado": "¿Qué proporciona evidencia de que una persona realizó una acción y dificulta que pueda negarla después?",
+    "alternativas": [
+      "No repudio",
+      "Identidad adaptativa",
+      "Zonas de seguridad",
+      "Engaño y disrupción"
+    ],
+    "explicacao": "El no repudio respalda pruebas de autoría o acción; las firmas digitales pueden contribuir cuando se gestionan correctamente."
+  },
+  "web-015": {
+    "enunciado": "¿Qué tipo de control busca reducir la probabilidad de una brecha de seguridad?",
+    "alternativas": [
+      "Correctivo",
+      "Transferencia",
+      "Detectivo",
+      "Preventivo"
+    ],
+    "explicacao": "Los controles preventivos buscan impedir o reducir la probabilidad de un incidente."
+  },
+  "web-016": {
+    "enunciado": "Una empresa recompensa a investigadores por vulnerabilidades reportadas dentro de un programa definido. ¿Cómo se llama?",
+    "alternativas": [
+      "Inteligencia de fuentes abiertas",
+      "Bug bounty",
+      "Equipo rojo",
+      "Prueba de penetración"
+    ],
+    "explicacao": "Un programa de bug bounty recompensa a investigadores externos por divulgar vulnerabilidades de forma responsable según sus reglas."
+  },
+  "web-017": {
+    "enunciado": "¿Cuál es la fase final que suele destacarse en el ciclo de respuesta a incidentes?",
+    "alternativas": [
+      "Contención",
+      "Lecciones aprendidas",
+      "Erradicación",
+      "Detección"
+    ],
+    "explicacao": "Las lecciones aprendidas se revisan después de la recuperación y sirven para mejorar el proceso de respuesta."
+  },
+  "web-018": {
+    "enunciado": "¿Qué documento define el alcance y las reglas de una prueba de penetración realizada por terceros?",
+    "alternativas": [
+      "Reglas de compromiso",
+      "Análisis de la cadena de suministro",
+      "Cláusula de derecho de auditoría",
+      "Informe de diligencia debida"
+    ],
+    "explicacao": "Las reglas de compromiso definen el alcance autorizado, los límites, los horarios, los contactos y las restricciones."
+  },
+  "web-019": {
+    "enunciado": "Una VPN site-to-site protege principalmente qué estado de la información al atravesar una red pública?",
+    "alternativas": [
+      "Datos en uso",
+      "Datos en tránsito",
+      "Restricciones geográficas",
+      "Soberanía de datos"
+    ],
+    "explicacao": "El túnel VPN protege los datos en tránsito en el tramo cubierto, según la configuración y la seguridad de los endpoints."
+  },
+  "web-020": {
+    "enunciado": "¿Qué es más útil para restaurar datos después de que ransomware afecte los sistemas de producción?",
+    "alternativas": [
+      "Balanceo de carga",
+      "Dispersión geográfica",
+      "Cifrado",
+      "Copias de seguridad"
+    ],
+    "explicacao": "Las copias de seguridad aisladas y probadas permiten recuperarse cuando los datos de producción se cifran o destruyen."
+  },
+  "web-021": {
+    "enunciado": "Sobre conceptos de seguridad: I. una amenaza puede comprometer activos vulnerables; II. el riesgo combina consecuencias de un incidente y su probabilidad; III. las vulnerabilidades técnicas siempre son más críticas que las humanas. ¿Qué afirmaciones son correctas?",
+    "alternativas": [
+      "I",
+      "II",
+      "III",
+      "I y II",
+      "I y III"
+    ],
+    "explicacao": "La respuesta oficial es D (I y II). La criticidad depende del contexto; las vulnerabilidades técnicas no siempre son más críticas."
+  },
+  "web-022": {
+    "enunciado": "Una organización contrata un seguro para cubrir pérdidas de un incidente en vez de implantar más controles. ¿Qué tratamiento del riesgo aplicó?",
+    "alternativas": [
+      "Mitigar",
+      "Transferir",
+      "Evitar",
+      "Aceptar",
+      "Ocultar"
+    ],
+    "explicacao": "La respuesta oficial es B. El seguro transfiere parte del impacto financiero, pero no elimina el riesgo."
+  },
+  "web-023": {
+    "enunciado": "¿Qué tipo de ataque se basa principalmente en el factor humano?",
+    "alternativas": [
+      "Worm",
+      "Spoofing",
+      "Ingeniería social",
+      "Denegación de servicio",
+      "Desbordamiento de búfer"
+    ],
+    "explicacao": "La respuesta oficial es C. La ingeniería social explota la interacción y la confianza humanas."
+  },
+  "web-024": {
+    "enunciado": "¿Cuál de estos ataques afecta principalmente los recursos del sistema operativo?",
+    "alternativas": [
+      "Ingeniería social",
+      "Phishing",
+      "Man-in-the-middle",
+      "Sniffing",
+      "SYN flood"
+    ],
+    "explicacao": "La respuesta oficial es E. Un SYN flood consume recursos asociados a conexiones TCP incompletas."
+  },
+  "web-025": {
+    "enunciado": "Un analista debe detectar ataques contra una subred y aplicar contramedidas automáticamente. ¿Qué herramienta es la más adecuada?",
+    "alternativas": [
+      "IDS",
+      "Firewall",
+      "IPS",
+      "Proxy",
+      "Filtro de paquetes"
+    ],
+    "explicacao": "La respuesta oficial es C. Un IPS en línea puede detectar y bloquear tráfico; un IDS normalmente genera alertas."
+  },
+  "web-026": {
+    "enunciado": "Un programa descargado como si fuera un juego instala procesos maliciosos. ¿Qué malware describe mejor el caso?",
+    "alternativas": [
+      "Phishing",
+      "Caballo de Troya",
+      "Keylogger",
+      "Worm",
+      "Backdoor"
+    ],
+    "explicacao": "La respuesta oficial es B. Un caballo de Troya se disfraza de software legítimo para inducir su instalación."
+  },
+  "web-027": {
+    "enunciado": "Sobre ISO/IEC 27001: I. los activos deben identificarse e inventariarse; II. la norma es solo un conjunto de buenas prácticas; III. la revisión de 2013 sustituyó propietario del activo por propietario del riesgo. ¿Qué afirmaciones son correctas?",
+    "alternativas": [
+      "Solo I",
+      "Solo II",
+      "Solo III",
+      "I y II",
+      "I y III"
+    ],
+    "explicacao": "La respuesta oficial de 2015 es E (I y III). La terminología y la edición son históricas; consulta la versión vigente para decisiones actuales."
+  },
+  "web-028": {
+    "enunciado": "En la pregunta de 2015 sobre ISO/IEC 27002:2013, ¿qué afirmación indicó como correcta la plantilla oficial?",
+    "alternativas": [
+      "Exige el ciclo PDCA",
+      "La revisión añadió una sección específica de controles criptográficos",
+      "Se eliminó la gestión de activos",
+      "Las organizaciones pueden certificarse en ISO 27002",
+      "Se centra en la gestión del riesgo de seguridad"
+    ],
+    "explicacao": "La respuesta oficial es B para la edición de 2013. Es una cuestión histórica; consulta la edición actual para la práctica vigente."
+  },
+  "web-029": {
+    "enunciado": "Un servidor responde al ping, pero una conexión Telnet a su puerto HTTP no recibe respuesta. ¿Cuál es la causa más probable?",
+    "alternativas": [
+      "El servicio web no está activo",
+      "El puerto TCP 80 está filtrado",
+      "El servidor está apagado",
+      "ICMP está filtrado",
+      "Hay un problema de enrutamiento"
+    ],
+    "explicacao": "La respuesta oficial es B. El ping confirma conectividad ICMP, pero no acceso TCP al puerto 80, que podría estar filtrado."
+  },
+  "web-030": {
+    "enunciado": "¿Qué afirmación sobre malware indicó como correcta la FGV?",
+    "alternativas": [
+      "Los bots no pueden controlarse de forma remota",
+      "Los virus se propagan sin programas anfitriones",
+      "Las puertas traseras se replican sin acción humana",
+      "Los troyanos siempre se multiplican infectando programas",
+      "Los worms envían copias a otros equipos sin infectar otros programas"
+    ],
+    "explicacao": "La respuesta oficial es E. Los worms pueden propagarse entre equipos sin infectar un programa anfitrión."
+  },
+  "web-031": {
+    "enunciado": "En la pregunta de criptografía de 2015, ¿qué combinación de afirmaciones aceptó la plantilla oficial?",
+    "alternativas": [
+      "Solo I",
+      "Solo II",
+      "Solo III",
+      "I y II",
+      "I, II y III"
+    ],
+    "explicacao": "La respuesta oficial es D (I y II). La afirmación III invierte el uso de las claves: para confidencialidad, el emisor cifra con la clave pública del destinatario. La afirmación sobre longitud de clave es una simplificación histórica."
+  },
+  "web-032": {
+    "enunciado": "¿Qué configuración RAID ofrece espejo por pares, distribución de datos y ausencia de paridad distribuida?",
+    "alternativas": [
+      "RAID 0",
+      "RAID 1",
+      "RAID 5",
+      "RAID 10",
+      "RAID 50"
+    ],
+    "explicacao": "La respuesta oficial es D. RAID 10 combina espejo y striping y requiere al menos cuatro discos."
+  },
+  "web-033": {
+    "enunciado": "¿Qué afirmación sobre NAS se consideró correcta?",
+    "alternativas": [
+      "Solo permite acceso desde un servidor conectado directamente",
+      "Se recomienda únicamente para sistemas no críticos",
+      "Controla el sistema de archivos local sin compartirlo",
+      "Está aislado para un solo equipo",
+      "Permite compartir archivos entre servidores con distintos sistemas operativos"
+    ],
+    "explicacao": "La respuesta oficial es E. NAS ofrece almacenamiento de archivos compartido por red entre servidores y sistemas distintos."
+  },
+  "web-034": {
+    "enunciado": "Según las reglas de firewall de la prueba, ¿qué conexión iniciada desde la red interna hacia la DMZ está permitida?",
+    "alternativas": [
+      "SSH a cualquier servidor de la DMZ",
+      "Cualquier puerto a cualquier servidor",
+      "Cualquier puerto saliente desde la DMZ a Internet",
+      "Cualquier puerto interno hacia la DMZ",
+      "SMTP al servidor correspondiente solo por el puerto 25"
+    ],
+    "explicacao": "La respuesta oficial es E. La salida de la red interna está permitida, pero la entrada a la DMZ se limita a los servicios y puertos indicados."
+  },
+  "web-035": {
+    "enunciado": "Según la plantilla definitiva de 2015, ¿qué algoritmos se eligieron, respectivamente, para firma digital y hash?",
+    "alternativas": [
+      "MD5 y SHA",
+      "RSA e IDEA",
+      "RSA y MD5",
+      "AES y DES",
+      "IDEA y SHA"
+    ],
+    "explicacao": "La respuesta histórica oficial es C (RSA y MD5). MD5 está obsoleto y no debe usarse en sistemas actuales."
+  },
+  "web-036": {
+    "enunciado": "Sobre estrategias de backup: I. la deduplicación reduce el almacenamiento; II. un backup incremental contiene todo lo cambiado desde el último completo; III. la cinta es adecuada cuando la ventana es corta y el volumen grande. ¿Qué afirmaciones son correctas?",
+    "alternativas": [
+      "Solo I",
+      "Solo II",
+      "Solo III",
+      "Solo I y III",
+      "I, II y III"
+    ],
+    "explicacao": "La respuesta oficial es A: solo I. Un incremental contiene los cambios desde la copia más reciente, sea completa o incremental."
+  },
+  "web-037": {
+    "enunciado": "Una red IPv4 172.27.10.0/24 puede asignar direcciones de host a un máximo de 254 hosts.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 53 es Verdadero: una subred /24 tiene 256 direcciones, tradicionalmente 254 asignables a hosts."
+  },
+  "web-038": {
+    "enunciado": "OSPF utiliza el algoritmo de Dijkstra como base para calcular rutas.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 76 es Verdadero. OSPF calcula rutas mediante SPF basado en Dijkstra."
+  },
+  "web-039": {
+    "enunciado": "UDP es un protocolo de transporte que verifica la integridad de los segmentos recibidos mediante checksum.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 78 es Verdadero. El checksum detecta corrupción, pero UDP no garantiza entrega, orden ni retransmisión."
+  },
+  "web-040": {
+    "enunciado": "El cierre de una conexión TCP implica intercambios FIN y ACK en dos procesos de handshake bidireccional.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 79 es Verdadero. Cada dirección se cierra con intercambios FIN/ACK, normalmente en cuatro segmentos."
+  },
+  "web-041": {
+    "enunciado": "Las evaluaciones de riesgos de seguridad deben realizarse ad hoc incluso si no hay cambios importantes que justifiquen una nueva evaluación.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 81 es Falso. Las evaluaciones se planifican y repiten en intervalos definidos o ante cambios relevantes."
+  },
+  "web-042": {
+    "enunciado": "La alta dirección puede asignar responsabilidades y autoridad para informar sobre el desempeño del sistema de gestión de seguridad de la información.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 82 es Verdadero. La dirección puede asignar responsabilidades para informar del desempeño del SGSI."
+  },
+  "web-043": {
+    "enunciado": "Un JWT puede firmarse con un secreto compartido o con un par de claves, según el algoritmo y el caso de uso.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 84 es Verdadero. Las firmas JWT pueden usar algoritmos simétricos o asimétricos."
+  },
+  "web-044": {
+    "enunciado": "Una notificación push puede funcionar como factor de posesión en MFA, pero no elimina todos los riesgos de phishing o interceptación.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 85 es Verdadero. La aprobación push es un factor de posesión; reduce ciertos riesgos, pero no los elimina."
+  },
+  "web-045": {
+    "enunciado": "El almacenamiento inseguro puede incluir datos sensibles sin cifrar, criptografía mal aplicada, claves mal protegidas o hashes de contraseñas sin salt.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 91 es Verdadero. Todos los ejemplos pueden exponer datos sensibles o debilitar su protección."
+  },
+  "web-046": {
+    "enunciado": "SQL injection puede explotar aplicaciones que incorporan entradas no confiables en consultas SQL sin controles adecuados.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 92 es Verdadero. Las consultas parametrizadas son la defensa principal; la validación complementa."
+  },
+  "web-047": {
+    "enunciado": "Un ataque XSS apunta directamente a los usuarios de la aplicación al ejecutar contenido en sus navegadores.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 94 es Verdadero. XSS ejecuta scripts en el contexto del navegador afectado."
+  },
+  "web-048": {
+    "enunciado": "Una forma de prevenir SQL injection es validar la entrada del usuario y aceptar solo datos conocidos como válidos.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 95 es Verdadero. La validación reduce entradas inválidas; las consultas parametrizadas siguen siendo la defensa principal."
+  },
+  "web-049": {
+    "enunciado": "En XSS reflejado, la carga puede llegar en una solicitud, reflejarse en la respuesta HTTP y ejecutarse en el navegador de la víctima.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 96 es Verdadero. La carga reflejada vuelve al navegador, normalmente tras abrir un enlace o solicitud preparada."
+  },
+  "web-050": {
+    "enunciado": "IDOR es una falla de control de acceso; la traversal de directorios es un tipo de IDOR que se explota cambiando un parámetro.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 98 es Falso. IDOR y traversal de directorios son clases distintas de vulnerabilidad."
+  },
+  "web-051": {
+    "enunciado": "Los analizadores automáticos de vulnerabilidades pueden encontrar servicios vulnerables y también producir falsos positivos.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 102 es Verdadero. Los resultados automáticos requieren validación humana."
+  },
+  "web-052": {
+    "enunciado": "Tras evaluar el riesgo, una organización puede aceptar conscientemente una parte cuando los controles adicionales sean desproporcionados.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 104 es Verdadero. Aceptar el riesgo debe documentarse dentro de la tolerancia y autoridad definidas."
+  },
+  "web-053": {
+    "enunciado": "El análisis de vulnerabilidades de una aplicación web debe hacerse solo durante su desarrollo.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 105 es Falso. Las pruebas deben cubrir el ciclo de vida y continuar tras el despliegue según el riesgo."
+  },
+  "web-054": {
+    "enunciado": "Implementar HTTPS basta para proteger una aplicación web contra todos los ciberataques.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 106 es Falso. HTTPS protege el canal, no corrige fallas de aplicación, autorización, endpoint o configuración."
+  },
+  "web-055": {
+    "enunciado": "OWASP recomienda adoptar OWASP Top 10 como estándar obligatorio para garantizar la seguridad de las aplicaciones.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 107 es Falso. OWASP Top 10 es una referencia de riesgos, no un estándar universal obligatorio."
+  },
+  "web-056": {
+    "enunciado": "Un programa de gobernanza de privacidad puede incluir planes de respuesta a incidentes y remediación.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 108 es Verdadero. Estos planes pueden formar parte de un programa de gobernanza conforme a la LGPD."
+  },
+  "web-057": {
+    "enunciado": "Los sistemas que tratan datos personales deben cumplir requisitos de seguridad, buenas prácticas y gobernanza.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 109 es Verdadero. La LGPD establece requisitos de seguridad, buenas prácticas y gobernanza."
+  },
+  "web-058": {
+    "enunciado": "Según la LGPD, el controlador debe seguir las instrucciones del operador, quien verifica su cumplimiento.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 110 es Falso. El operador trata datos por cuenta del controlador, no al revés."
+  },
+  "web-059": {
+    "enunciado": "Bloquear o proteger puertos innecesarios puede reducir la superficie disponible para port scanning.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 112 es Verdadero. Reducir servicios y puertos expuestos ayuda junto con la monitorización y otros controles."
+  },
+  "web-060": {
+    "enunciado": "Los ataques DoS y DDoS siempre usan un solo equipo, y un antivirus basta para prevenirlos.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 113 es Falso. DDoS usa múltiples orígenes y requiere controles de red y servicio, no solo antivirus."
+  },
+  "web-061": {
+    "enunciado": "El cifrado de extremo a extremo puede ayudar a proteger las comunicaciones frente al eavesdropping.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 114 es Verdadero. Reduce la exposición del contenido a intermediarios si los endpoints y las claves están protegidos."
+  },
+  "web-062": {
+    "enunciado": "Los administradores pueden usar port scanning para inventario y diagnóstico; los atacantes pueden usarlo para reconocimiento.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 115 es Verdadero. La técnica tiene usos legítimos y maliciosos; importan la autorización y el contexto."
+  },
+  "web-063": {
+    "enunciado": "La criptografía asimétrica utiliza un par de claves: una pública y otra privada.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 116 es Verdadero. La clave pública puede distribuirse; la privada debe protegerse."
+  },
+  "web-064": {
+    "enunciado": "RSA y ECC son algoritmos de criptografía simétrica.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 117 es Falso. RSA y ECC son algoritmos asimétricos; AES es un cifrado simétrico."
+  },
+  "web-065": {
+    "enunciado": "La firma digital y el certificado digital tienen el mismo objetivo y solo autentican la identidad de una persona.",
+    "alternativas": [
+      "Verdadero",
+      "Falso"
+    ],
+    "explicacao": "La respuesta oficial del ítem 120 es Falso. La firma protege integridad y origen; el certificado vincula una identidad con una clave pública."
+  },
+  "au-001":{"enunciado":"¿Qué opción describe correctamente Ethernet?","alternativas":["Ethernet","Wi-Fi","Frame Relay","ARCnet"],"explicacao":"Ethernet es la tecnología LAN cableada predominante, estandarizada por la familia IEEE 802.3."},
+  "au-002":{"enunciado":"En la práctica, ¿qué tecnología corresponde a este escenario? Un equipo necesita conectar estaciones en una LAN cableada mediante tramas y direcciones MAC.","alternativas":["Ethernet","Wi-Fi","Frame Relay","ARCnet"],"explicacao":"Ethernet es la tecnología LAN cableada predominante, estandarizada por la familia IEEE 802.3."},
+  "au-003":{"enunciado":"En una revisión de fundamentos, ¿qué opción presenta la característica correcta de Ethernet?","alternativas":["Ethernet","Wi-Fi","Frame Relay","ARCnet"],"explicacao":"Ethernet es la tecnología LAN cableada predominante, estandarizada por la familia IEEE 802.3."},
+  "au-004":{"enunciado":"Verdadero o falso: La afirmación correcta sobre Ethernet es «Ethernet».","alternativas":["Verdadero","Falso"],"explicacao":"Ethernet es la tecnología LAN cableada predominante, estandarizada por la familia IEEE 802.3."},
+  "au-005":{"enunciado":"¿Qué opción describe correctamente el direccionamiento MAC?","alternativas":["Dirección MAC","Dirección IP","Número de puerto TCP","Nombre DNS"],"explicacao":"La dirección MAC identifica una interfaz de la capa de enlace; no sustituye a una dirección IP enrutable."},
+  "au-006":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un switch necesita aprender qué interfaz local alcanza cada destino de la LAN.","alternativas":["Dirección MAC","Dirección IP","Número de puerto TCP","Nombre DNS"],"explicacao":"La dirección MAC identifica una interfaz de la capa de enlace; no sustituye a una dirección IP enrutable."},
+  "au-007":{"enunciado":"En una revisión de equipos, ¿qué opción presenta la característica correcta del direccionamiento MAC?","alternativas":["Dirección MAC","Dirección IP","Número de puerto TCP","Nombre DNS"],"explicacao":"La dirección MAC identifica una interfaz de la capa de enlace; no sustituye a una dirección IP enrutable."},
+  "au-008":{"enunciado":"Verdadero o falso: La afirmación correcta sobre el direccionamiento MAC es «Dirección IP».","alternativas":["Verdadero","Falso"],"explicacao":"La dirección MAC identifica una interfaz de la capa de enlace; no sustituye a una dirección IP enrutable."},
+  "au-009":{"enunciado":"¿Qué opción describe correctamente un switch?","alternativas":["Switch de capa 2","Router","Hub","Proxy inverso"],"explicacao":"Un switch de capa 2 reenvía tramas según su tabla de direcciones MAC."},
+  "au-010":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Las tramas unicast conocidas deben enviarse al puerto asociado con la MAC de destino.","alternativas":["Switch de capa 2","Router","Hub","Proxy inverso"],"explicacao":"Un switch de capa 2 reenvía tramas según su tabla de direcciones MAC."},
+  "au-011":{"enunciado":"En una revisión de equipos, ¿qué opción presenta la característica correcta de un switch?","alternativas":["Switch de capa 2","Router","Hub","Proxy inverso"],"explicacao":"Un switch de capa 2 reenvía tramas según su tabla de direcciones MAC."},
+  "au-012":{"enunciado":"Verdadero o falso: La afirmación correcta sobre un switch es «Switch de capa 2».","alternativas":["Verdadero","Falso"],"explicacao":"Un switch de capa 2 reenvía tramas según su tabla de direcciones MAC."},
+  "au-013":{"enunciado":"¿Qué opción describe correctamente un router?","alternativas":["Router","Hub","Punto de acceso","Balanceador de carga de capa 4"],"explicacao":"Un router reenvía paquetes entre redes IP distintas usando información de enrutamiento."},
+  "au-014":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Los paquetes deben salir de una subred y llegar a otra.","alternativas":["Router","Hub","Punto de acceso","Balanceador de carga de capa 4"],"explicacao":"Un router reenvía paquetes entre redes IP distintas usando información de enrutamiento."},
+  "au-015":{"enunciado":"En una revisión de equipos, ¿qué opción presenta la característica correcta de un router?","alternativas":["Router","Hub","Punto de acceso","Balanceador de carga de capa 4"],"explicacao":"Un router reenvía paquetes entre redes IP distintas usando información de enrutamiento."},
+  "au-016":{"enunciado":"Verdadero o falso: La afirmación correcta sobre un router es «Hub».","alternativas":["Verdadero","Falso"],"explicacao":"Un router reenvía paquetes entre redes IP distintas usando información de enrutamiento."},
+  "au-017":{"enunciado":"¿Qué opción describe correctamente un hub?","alternativas":["Capa física (OSI 1)","Capa de enlace (OSI 2)","Capa de red (OSI 3)","Capa de transporte (OSI 4)"],"explicacao":"Un hub repite señales a sus puertos y no aprende direcciones MAC como un switch."},
+  "au-018":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un dispositivo repite bits sin interpretar direcciones de trama.","alternativas":["Capa física (OSI 1)","Capa de enlace (OSI 2)","Capa de red (OSI 3)","Capa de transporte (OSI 4)"],"explicacao":"Un hub repite señales a sus puertos y no aprende direcciones MAC como un switch."},
+  "au-019":{"enunciado":"En una revisión de equipos, ¿qué opción presenta la característica correcta de un hub?","alternativas":["Capa física (OSI 1)","Capa de enlace (OSI 2)","Capa de red (OSI 3)","Capa de transporte (OSI 4)"],"explicacao":"Un hub repite señales a sus puertos y no aprende direcciones MAC como un switch."},
+  "au-020":{"enunciado":"Verdadero o falso: La afirmación correcta sobre un hub es «Capa física (OSI 1)».","alternativas":["Verdadero","Falso"],"explicacao":"Un hub repite señales a sus puertos y no aprende direcciones MAC como un switch."},
+  "au-021":{"enunciado":"¿Qué opción describe correctamente IPv4?","alternativas":["32 bits","64 bits","128 bits","48 bits"],"explicacao":"Una dirección IPv4 tiene 32 bits y suele representarse en cuatro octetos decimales."},
+  "au-022":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un administrador necesita distinguir la longitud de las direcciones IPv4 e IPv6.","alternativas":["32 bits","64 bits","128 bits","48 bits"],"explicacao":"Una dirección IPv4 tiene 32 bits y suele representarse en cuatro octetos decimales."},
+  "au-023":{"enunciado":"En una revisión del direccionamiento IPv4, ¿qué opción presenta la característica correcta de IPv4?","alternativas":["32 bits","64 bits","128 bits","48 bits"],"explicacao":"Una dirección IPv4 tiene 32 bits y suele representarse en cuatro octetos decimales."},
+  "au-024":{"enunciado":"Verdadero o falso: La afirmación correcta sobre IPv4 es «64 bits».","alternativas":["Verdadero","Falso"],"explicacao":"Una dirección IPv4 tiene 32 bits y suele representarse en cuatro octetos decimales."},
+  "au-025":{"enunciado":"¿Qué opción describe correctamente IPv6?","alternativas":["128 bits","32 bits","48 bits","64 bits"],"explicacao":"IPv6 utiliza direcciones de 128 bits, normalmente escritas en hexadecimal y separadas por dos puntos."},
+  "au-026":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una red requiere un espacio de direccionamiento mucho mayor que el de IPv4.","alternativas":["128 bits","32 bits","48 bits","64 bits"],"explicacao":"IPv6 utiliza direcciones de 128 bits, normalmente escritas en hexadecimal y separadas por dos puntos."},
+  "au-027":{"enunciado":"En una revisión del direccionamiento IPv6, ¿qué opción presenta la característica correcta de IPv6?","alternativas":["128 bits","32 bits","48 bits","64 bits"],"explicacao":"IPv6 utiliza direcciones de 128 bits, normalmente escritas en hexadecimal y separadas por dos puntos."},
+  "au-028":{"enunciado":"Verdadero o falso: La afirmación correcta sobre IPv6 es «128 bits».","alternativas":["Verdadero","Falso"],"explicacao":"IPv6 utiliza direcciones de 128 bits, normalmente escritas en hexadecimal y separadas por dos puntos."},
+  "au-029":{"enunciado":"¿Qué opción describe correctamente CIDR?","alternativas":["Prefijo de red en notación /n","Número de puerto de servicio","Dirección MAC en hexadecimal","Identificador de VLAN"],"explicacao":"La notación CIDR indica cuántos bits iniciales pertenecen al prefijo de red, por ejemplo /24."},
+  "au-030":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una máscara de subred debe expresarse de forma compacta como cantidad de bits de red.","alternativas":["Prefijo de red en notación /n","Número de puerto de servicio","Dirección MAC en hexadecimal","Identificador de VLAN"],"explicacao":"La notación CIDR indica cuántos bits iniciales pertenecen al prefijo de red, por ejemplo /24."},
+  "au-031":{"enunciado":"En una revisión del direccionamiento IPv4, ¿qué opción presenta la característica correcta de CIDR?","alternativas":["Prefijo de red en notación /n","Número de puerto de servicio","Dirección MAC en hexadecimal","Identificador de VLAN"],"explicacao":"La notación CIDR indica cuántos bits iniciales pertenecen al prefijo de red, por ejemplo /24."},
+  "au-032":{"enunciado":"Verdadero o falso: La afirmación correcta sobre CIDR es «Número de puerto de servicio».","alternativas":["Verdadero","Falso"],"explicacao":"La notación CIDR indica cuántos bits iniciales pertenecen al prefijo de red, por ejemplo /24."},
+  "au-033":{"enunciado":"¿Qué opción describe correctamente ARP?","alternativas":["Asocia IPv4 con una dirección MAC en la red local","Asocia nombres DNS con direcciones IPv4","Negocia el cifrado TLS","Asigna direcciones IP automáticamente"],"explicacao":"ARP resuelve la dirección de la capa de enlace correspondiente a una IPv4 dentro del segmento local."},
+  "au-034":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un host conoce la IPv4 local del siguiente salto, pero aún debe descubrir su MAC.","alternativas":["Asocia IPv4 con una dirección MAC en la red local","Asocia nombres DNS con direcciones IPv4","Negocia el cifrado TLS","Asigna direcciones IP automáticamente"],"explicacao":"ARP resuelve la dirección de la capa de enlace correspondiente a una IPv4 dentro del segmento local."},
+  "au-035":{"enunciado":"En una revisión del direccionamiento IPv4, ¿qué opción presenta la característica correcta de ARP?","alternativas":["Asocia IPv4 con una dirección MAC en la red local","Asocia nombres DNS con direcciones IPv4","Negocia el cifrado TLS","Asigna direcciones IP automáticamente"],"explicacao":"ARP resuelve la dirección de la capa de enlace correspondiente a una IPv4 dentro del segmento local."},
+  "au-036":{"enunciado":"Verdadero o falso: La afirmación correcta sobre ARP es «Asocia IPv4 con una dirección MAC en la red local».","alternativas":["Verdadero","Falso"],"explicacao":"ARP resuelve la dirección de la capa de enlace correspondiente a una IPv4 dentro del segmento local."},
+  "au-037":{"enunciado":"¿Qué opción describe correctamente DHCP?","alternativas":["Asignación dinámica de parámetros IP","Resolución de nombres públicos","Sincronización del reloj","Cifrado de paquetes"],"explicacao":"DHCP entrega parámetros como dirección IP, máscara, puerta de enlace y servidores DNS."},
+  "au-038":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Los nuevos clientes deben recibir la configuración de red sin ajustes manuales.","alternativas":["Asignación dinámica de parámetros IP","Resolución de nombres públicos","Sincronización del reloj","Cifrado de paquetes"],"explicacao":"DHCP entrega parámetros como dirección IP, máscara, puerta de enlace y servidores DNS."},
+  "au-039":{"enunciado":"En una revisión del direccionamiento IPv4, ¿qué opción presenta la característica correcta de DHCP?","alternativas":["Asignación dinámica de parámetros IP","Resolución de nombres públicos","Sincronización del reloj","Cifrado de paquetes"],"explicacao":"DHCP entrega parámetros como dirección IP, máscara, puerta de enlace y servidores DNS."},
+  "au-040":{"enunciado":"Verdadero o falso: La afirmación correcta sobre DHCP es «Resolución de nombres públicos».","alternativas":["Verdadero","Falso"],"explicacao":"DHCP entrega parámetros como dirección IP, máscara, puerta de enlace y servidores DNS."},
+  "au-041":{"enunciado":"¿Qué opción describe correctamente DNS?","alternativas":["Resolución de nombres mediante registros de recursos","Entrega de direcciones MAC entre switches","Control de congestión de TCP","Asignación de direcciones mediante concesión"],"explicacao":"DNS consulta registros como A, AAAA y MX; no es por sí mismo un mecanismo de cifrado."},
+  "au-042":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una aplicación necesita localizar la dirección asociada a un nombre de dominio.","alternativas":["Resolución de nombres mediante registros de recursos","Entrega de direcciones MAC entre switches","Control de congestión de TCP","Asignación de direcciones mediante concesión"],"explicacao":"DNS consulta registros como A, AAAA y MX; no es por sí mismo un mecanismo de cifrado."},
+  "au-043":{"enunciado":"En una revisión de aplicaciones, ¿qué opción presenta la característica correcta de DNS?","alternativas":["Resolución de nombres mediante registros de recursos","Entrega de direcciones MAC entre switches","Control de congestión de TCP","Asignación de direcciones mediante concesión"],"explicacao":"DNS consulta registros como A, AAAA y MX; no es por sí mismo un mecanismo de cifrado."},
+  "au-044":{"enunciado":"Verdadero o falso: La afirmación correcta sobre DNS es «Resolución de nombres mediante registros de recursos».","alternativas":["Verdadero","Falso"],"explicacao":"DNS consulta registros como A, AAAA y MX; no es por sí mismo un mecanismo de cifrado."},
+  "au-045":{"enunciado":"¿Qué opción describe correctamente TCP?","alternativas":["Transporte fiable, orientado a conexión y con control de flujo","Transporte sin conexión y sin garantías de entrega","Protocolo de resolución de direcciones MAC","Protocolo de enrutamiento de estado de enlace"],"explicacao":"TCP establece una conexión y ofrece ordenación, retransmisión y control de flujo."},
+  "au-046":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una aplicación requiere entrega ordenada y retransmisión de segmentos perdidos.","alternativas":["Transporte fiable, orientado a conexión y con control de flujo","Transporte sin conexión y sin garantías de entrega","Protocolo de resolución de direcciones MAC","Protocolo de enrutamiento de estado de enlace"],"explicacao":"TCP establece una conexión y ofrece ordenación, retransmisión y control de flujo."},
+  "au-047":{"enunciado":"En una revisión de la capa de transporte, ¿qué opción presenta la característica correcta de TCP?","alternativas":["Transporte fiable, orientado a conexión y con control de flujo","Transporte sin conexión y sin garantías de entrega","Protocolo de resolución de direcciones MAC","Protocolo de enrutamiento de estado de enlace"],"explicacao":"TCP establece una conexión y ofrece ordenación, retransmisión y control de flujo."},
+  "au-048":{"enunciado":"Verdadero o falso: La afirmación correcta sobre TCP es «Transporte sin conexión y sin garantías de entrega».","alternativas":["Verdadero","Falso"],"explicacao":"TCP establece una conexión y ofrece ordenación, retransmisión y control de flujo."},
+  "au-049":{"enunciado":"¿Qué opción describe correctamente UDP?","alternativas":["Transporte sin conexión y sin garantía de entrega","Transporte fiable con handshake obligatorio","Resolución de direcciones MAC","Protocolo de configuración de VLAN"],"explicacao":"UDP tiene una cabecera ligera y no garantiza entrega, orden ni retransmisión."},
+  "au-050":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una aplicación tolera pérdidas y prioriza baja sobrecarga y latencia.","alternativas":["Transporte sin conexión y sin garantía de entrega","Transporte fiable con handshake obligatorio","Resolución de direcciones MAC","Protocolo de configuración de VLAN"],"explicacao":"UDP tiene una cabecera ligera y no garantiza entrega, orden ni retransmisión."},
+  "au-051":{"enunciado":"En una revisión de transporte, ¿qué opción presenta la característica correcta de UDP?","alternativas":["Transporte sin conexión y sin garantía de entrega","Transporte fiable con handshake obligatorio","Resolución de direcciones MAC","Protocolo de configuración de VLAN"],"explicacao":"UDP tiene una cabecera ligera y no garantiza entrega, orden ni retransmisión."},
+  "au-052":{"enunciado":"Verdadero o falso: La afirmación correcta sobre UDP es «Transporte sin conexión y sin garantía de entrega».","alternativas":["Verdadero","Falso"],"explicacao":"UDP tiene una cabecera ligera y no garantiza entrega, orden ni retransmisión."},
+  "au-053":{"enunciado":"¿Qué opción describe correctamente el handshake de TCP?","alternativas":["SYN, SYN-ACK y ACK","FIN, FIN-ACK y RST","Solicitud ARP, respuesta y ACK","Discover, offer y release de DHCP"],"explicacao":"El establecimiento clásico de TCP usa SYN, SYN-ACK y ACK antes de transferir datos normalmente."},
+  "au-054":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Dos extremos TCP deben iniciar una conexión antes de intercambiar datos.","alternativas":["SYN, SYN-ACK y ACK","FIN, FIN-ACK y RST","Solicitud ARP, respuesta y ACK","Discover, offer y release de DHCP"],"explicacao":"El establecimiento clásico de TCP usa SYN, SYN-ACK y ACK antes de transferir datos normalmente."},
+  "au-055":{"enunciado":"En una revisión de transporte, ¿qué opción presenta la característica correcta del handshake de TCP?","alternativas":["SYN, SYN-ACK y ACK","FIN, FIN-ACK y RST","Solicitud ARP, respuesta y ACK","Discover, offer y release de DHCP"],"explicacao":"El establecimiento clásico de TCP usa SYN, SYN-ACK y ACK antes de transferir datos normalmente."},
+  "au-056":{"enunciado":"Verdadero o falso: La afirmación correcta sobre el handshake de TCP es «FIN, FIN-ACK y RST».","alternativas":["Verdadero","Falso"],"explicacao":"El establecimiento clásico de TCP usa SYN, SYN-ACK y ACK antes de transferir datos normalmente."},
+  "au-057":{"enunciado":"¿Qué opción describe correctamente ICMP?","alternativas":["Mensajes IP de control y diagnóstico","Transferencia fiable de archivos","Resolución de nombres de aplicaciones","Cifrado de transporte"],"explicacao":"ICMP informa de condiciones y ayuda al diagnóstico; ping usa mensajes Echo Request y Echo Reply."},
+  "au-058":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una herramienta debe probar el alcance IP mediante mensajes Echo.","alternativas":["Mensajes IP de control y diagnóstico","Transferencia fiable de archivos","Resolución de nombres de aplicaciones","Cifrado de transporte"],"explicacao":"ICMP informa de condiciones y ayuda al diagnóstico; ping usa mensajes Echo Request y Echo Reply."},
+  "au-059":{"enunciado":"En una revisión de redes, ¿qué opción presenta la característica correcta de ICMP?","alternativas":["Mensajes IP de control y diagnóstico","Transferencia fiable de archivos","Resolución de nombres de aplicaciones","Cifrado de transporte"],"explicacao":"ICMP informa de condiciones y ayuda al diagnóstico; ping usa mensajes Echo Request y Echo Reply."},
+  "au-060":{"enunciado":"Verdadero o falso: La afirmación correcta sobre ICMP es «Mensajes IP de control y diagnóstico».","alternativas":["Verdadero","Falso"],"explicacao":"ICMP informa de condiciones y ayuda al diagnóstico; ping usa mensajes Echo Request y Echo Reply."},
+  "au-061":{"enunciado":"¿Qué opción describe correctamente TTL / Hop Limit?","alternativas":["Limitar la vida de un paquete y evitar su circulación indefinida","Cifrar la carga del paquete","Indicar el número de puerto TCP","Garantizar la entrega ordenada"],"explicacao":"Los routers reducen el TTL de IPv4 o el Hop Limit de IPv6; descartan el paquete cuando el valor llega a cero."},
+  "au-062":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un paquete no debe permanecer indefinidamente en un bucle de enrutamiento.","alternativas":["Limitar la vida de un paquete y evitar su circulación indefinida","Cifrar la carga del paquete","Indicar el número de puerto TCP","Garantizar la entrega ordenada"],"explicacao":"Los routers reducen el TTL de IPv4 o el Hop Limit de IPv6; descartan el paquete cuando el valor llega a cero."},
+  "au-063":{"enunciado":"En una revisión de redes, ¿qué opción presenta la característica correcta de TTL / Hop Limit?","alternativas":["Limitar la vida de un paquete y evitar su circulación indefinida","Cifrar la carga del paquete","Indicar el número de puerto TCP","Garantizar la entrega ordenada"],"explicacao":"Los routers reducen el TTL de IPv4 o el Hop Limit de IPv6; descartan el paquete cuando el valor llega a cero."},
+  "au-064":{"enunciado":"Verdadero o falso: La afirmación correcta sobre TTL / Hop Limit es «Cifrar la carga del paquete».","alternativas":["Verdadero","Falso"],"explicacao":"Los routers reducen el TTL de IPv4 o el Hop Limit de IPv6; descartan el paquete cuando el valor llega a cero."},
+  "au-065":{"enunciado":"¿Qué opción describe correctamente NAT?","alternativas":["Traducir direcciones entre dominios de red","Autenticar usuarios mediante certificados","Detectar malware en archivos","Elegir rutas OSPF por costo"],"explicacao":"NAT modifica información de direccionamiento; PAT también distingue sesiones mediante puertos."},
+  "au-066":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Varios hosts con direcciones privadas comparten una dirección pública mediante traducción de puertos.","alternativas":["Traducir direcciones entre dominios de red","Autenticar usuarios mediante certificados","Detectar malware en archivos","Elegir rutas OSPF por costo"],"explicacao":"NAT modifica información de direccionamiento; PAT también distingue sesiones mediante puertos."},
+  "au-067":{"enunciado":"En una revisión del direccionamiento IPv4, ¿qué opción presenta la característica correcta de NAT?","alternativas":["Traducir direcciones entre dominios de red","Autenticar usuarios mediante certificados","Detectar malware en archivos","Elegir rutas OSPF por costo"],"explicacao":"NAT modifica información de direccionamiento; PAT también distingue sesiones mediante puertos."},
+  "au-068":{"enunciado":"Verdadero o falso: La afirmación correcta sobre NAT es «Traducir direcciones entre dominios de red».","alternativas":["Verdadero","Falso"],"explicacao":"NAT modifica información de direccionamiento; PAT también distingue sesiones mediante puertos."},
+  "au-069":{"enunciado":"¿Qué opción describe correctamente una VLAN?","alternativas":["Segmentación lógica de capa 2","Cifrado de extremo a extremo","Protocolo de transporte fiable","Resolución inversa de nombres"],"explicacao":"Una VLAN separa lógicamente los dominios de broadcast; la comunicación entre VLAN requiere enrutamiento."},
+  "au-070":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un equipo quiere separar departamentos dentro del mismo conjunto de switches.","alternativas":["Segmentación lógica de capa 2","Cifrado de extremo a extremo","Protocolo de transporte fiable","Resolución inversa de nombres"],"explicacao":"Una VLAN separa lógicamente los dominios de broadcast; la comunicación entre VLAN requiere enrutamiento."},
+  "au-071":{"enunciado":"En una revisión de equipos, ¿qué opción presenta la característica correcta de una VLAN?","alternativas":["Segmentación lógica de capa 2","Cifrado de extremo a extremo","Protocolo de transporte fiable","Resolución inversa de nombres"],"explicacao":"Una VLAN separa lógicamente los dominios de broadcast; la comunicación entre VLAN requiere enrutamiento."},
+  "au-072":{"enunciado":"Verdadero o falso: La afirmación correcta sobre una VLAN es «Cifrado de extremo a extremo».","alternativas":["Verdadero","Falso"],"explicacao":"Una VLAN separa lógicamente los dominios de broadcast; la comunicación entre VLAN requiere enrutamiento."},
+  "au-073":{"enunciado":"¿Qué opción describe correctamente OSPF?","alternativas":["IGP de estado de enlace","Protocolo de aplicación para nombres","Protocolo de vector de distancia para Internet global","Protocolo de control de acceso Wi-Fi"],"explicacao":"OSPF es un IGP de estado de enlace que calcula rutas en función del costo."},
+  "au-074":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una organización necesita convergencia dinámica dentro de un sistema autónomo.","alternativas":["IGP de estado de enlace","Protocolo de aplicación para nombres","Protocolo de vector de distancia para Internet global","Protocolo de control de acceso Wi-Fi"],"explicacao":"OSPF es un IGP de estado de enlace que calcula rutas en función del costo."},
+  "au-075":{"enunciado":"En una revisión de enrutamiento, ¿qué opción presenta la característica correcta de OSPF?","alternativas":["IGP de estado de enlace","Protocolo de aplicación para nombres","Protocolo de vector de distancia para Internet global","Protocolo de control de acceso Wi-Fi"],"explicacao":"OSPF es un IGP de estado de enlace que calcula rutas en función del costo."},
+  "au-076":{"enunciado":"Verdadero o falso: La afirmación correcta sobre OSPF es «IGP de estado de enlace».","alternativas":["Verdadero","Falso"],"explicacao":"OSPF es un IGP de estado de enlace que calcula rutas en función del costo."},
+  "au-077":{"enunciado":"¿Qué opción describe correctamente BGP?","alternativas":["Enrutamiento entre sistemas autónomos","Descubrimiento de MAC en la LAN","Enrutamiento interno simple por vector de distancia","Negociación de sesiones TLS"],"explicacao":"BGP es el protocolo de enrutamiento entre dominios que intercambia rutas entre sistemas autónomos."},
+  "au-078":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Los proveedores intercambian información de alcance entre dominios administrativos distintos.","alternativas":["Enrutamiento entre sistemas autónomos","Descubrimiento de MAC en la LAN","Enrutamiento interno simple por vector de distancia","Negociación de sesiones TLS"],"explicacao":"BGP es el protocolo de enrutamiento entre dominios que intercambia rutas entre sistemas autónomos."},
+  "au-079":{"enunciado":"En una revisión de enrutamiento, ¿qué opción presenta la característica correcta de BGP?","alternativas":["Enrutamiento entre sistemas autónomos","Descubrimiento de MAC en la LAN","Enrutamiento interno simple por vector de distancia","Negociación de sesiones TLS"],"explicacao":"BGP es el protocolo de enrutamiento entre dominios que intercambia rutas entre sistemas autónomos."},
+  "au-080":{"enunciado":"Verdadero o falso: La afirmación correcta sobre BGP es «Descubrimiento de MAC en la LAN».","alternativas":["Verdadero","Falso"],"explicacao":"BGP es el protocolo de enrutamiento entre dominios que intercambia rutas entre sistemas autónomos."},
+  "au-081":{"enunciado":"¿Qué opción describe correctamente una máscara /24?","alternativas":["255.255.255.0","255.0.0.0","255.255.0.0","255.255.255.252"],"explicacao":"El prefijo /24 corresponde a la máscara 255.255.255.0 y deja 8 bits para hosts IPv4."},
+  "au-082":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? El prefijo de red tiene 24 bits.","alternativas":["255.255.255.0","255.0.0.0","255.255.0.0","255.255.255.252"],"explicacao":"El prefijo /24 corresponde a la máscara 255.255.255.0 y deja 8 bits para hosts IPv4."},
+  "au-083":{"enunciado":"En una revisión del direccionamiento IPv4, ¿qué opción presenta la característica correcta de una máscara /24?","alternativas":["255.255.255.0","255.0.0.0","255.255.0.0","255.255.255.252"],"explicacao":"El prefijo /24 corresponde a la máscara 255.255.255.0 y deja 8 bits para hosts IPv4."},
+  "au-084":{"enunciado":"Un equipo tiene esta necesidad: El prefijo de red tiene 24 bits. ¿Qué opción se ajusta mejor?","alternativas":["255.255.255.0","255.0.0.0","255.255.0.0","255.255.255.252"],"explicacao":"El prefijo /24 corresponde a la máscara 255.255.255.0 y deja 8 bits para hosts IPv4."},
+  "au-085":{"enunciado":"¿Qué opción describe correctamente los rangos IPv4 privados?","alternativas":["10.0.0.0/8, 172.16.0.0/12 y 192.168.0.0/16","100.64.0.0/10, 192.0.2.0/24 y 198.51.100.0/24","127.0.0.0/8, 224.0.0.0/4 y 240.0.0.0/4","8.8.8.0/24, 1.1.1.0/24 y 9.9.9.0/24"],"explicacao":"Los rangos IPv4 privados se definen en la RFC 1918 y no son enrutables globalmente."},
+  "au-086":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un plan de direccionamiento interno debe usar rangos privados reservados.","alternativas":["10.0.0.0/8, 172.16.0.0/12 y 192.168.0.0/16","100.64.0.0/10, 192.0.2.0/24 y 198.51.100.0/24","127.0.0.0/8, 224.0.0.0/4 y 240.0.0.0/4","8.8.8.0/24, 1.1.1.0/24 y 9.9.9.0/24"],"explicacao":"Los rangos IPv4 privados se definen en la RFC 1918 y no son enrutables globalmente."},
+  "au-087":{"enunciado":"En una revisión del direccionamiento IPv4, ¿qué opción presenta la característica correcta de los rangos privados?","alternativas":["10.0.0.0/8, 172.16.0.0/12 y 192.168.0.0/16","100.64.0.0/10, 192.0.2.0/24 y 198.51.100.0/24","127.0.0.0/8, 224.0.0.0/4 y 240.0.0.0/4","8.8.8.0/24, 1.1.1.0/24 y 9.9.9.0/24"],"explicacao":"Los rangos IPv4 privados se definen en la RFC 1918 y no son enrutables globalmente."},
+  "au-088":{"enunciado":"Un equipo tiene esta necesidad: Un plan de direccionamiento interno debe usar rangos privados reservados. ¿Qué opción se ajusta mejor?","alternativas":["10.0.0.0/8, 172.16.0.0/12 y 192.168.0.0/16","100.64.0.0/10, 192.0.2.0/24 y 198.51.100.0/24","127.0.0.0/8, 224.0.0.0/4 y 240.0.0.0/4","8.8.8.0/24, 1.1.1.0/24 y 9.9.9.0/24"],"explicacao":"Los rangos IPv4 privados se definen en la RFC 1918 y no son enrutables globalmente."},
+  "au-089":{"enunciado":"¿Qué opción describe correctamente las direcciones IPv6 link-local?","alternativas":["FE80::/10","2000::/3","FC00::/7","FF00::/8"],"explicacao":"Las direcciones IPv6 link-local tienen alcance limitado al enlace local y usan el bloque FE80::/10."},
+  "au-090":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un host IPv6 necesita comunicarse en el enlace local sin depender del enrutamiento global.","alternativas":["FE80::/10","2000::/3","FC00::/7","FF00::/8"],"explicacao":"Las direcciones IPv6 link-local tienen alcance limitado al enlace local y usan el bloque FE80::/10."},
+  "au-091":{"enunciado":"En una revisión del direccionamiento IPv6, ¿qué opción presenta la característica correcta de las direcciones link-local?","alternativas":["FE80::/10","2000::/3","FC00::/7","FF00::/8"],"explicacao":"Las direcciones IPv6 link-local tienen alcance limitado al enlace local y usan el bloque FE80::/10."},
+  "au-092":{"enunciado":"Un equipo tiene esta necesidad: Un host IPv6 necesita comunicarse en el enlace local sin depender del enrutamiento global. ¿Qué opción se ajusta mejor?","alternativas":["FE80::/10","2000::/3","FC00::/7","FF00::/8"],"explicacao":"Las direcciones IPv6 link-local tienen alcance limitado al enlace local y usan el bloque FE80::/10."},
+  "au-093":{"enunciado":"¿Qué opción describe correctamente Wi-Fi 6?","alternativas":["IEEE 802.11ax","IEEE 802.11ac","IEEE 802.11n","IEEE 802.11be"],"explicacao":"Wi-Fi 6 corresponde a IEEE 802.11ax; Wi-Fi 7 corresponde a 802.11be."},
+  "au-094":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un analista necesita asociar el nombre comercial Wi-Fi 6 con su estándar IEEE.","alternativas":["IEEE 802.11ax","IEEE 802.11ac","IEEE 802.11n","IEEE 802.11be"],"explicacao":"Wi-Fi 6 corresponde a IEEE 802.11ax; Wi-Fi 7 corresponde a 802.11be."},
+  "au-095":{"enunciado":"En una revisión de redes inalámbricas, ¿qué opción presenta la característica correcta de Wi-Fi 6?","alternativas":["IEEE 802.11ax","IEEE 802.11ac","IEEE 802.11n","IEEE 802.11be"],"explicacao":"Wi-Fi 6 corresponde a IEEE 802.11ax; Wi-Fi 7 corresponde a 802.11be."},
+  "au-096":{"enunciado":"Un equipo tiene esta necesidad: Un analista necesita asociar el nombre comercial Wi-Fi 6 con su estándar IEEE. ¿Qué opción se ajusta mejor?","alternativas":["IEEE 802.11ax","IEEE 802.11ac","IEEE 802.11n","IEEE 802.11be"],"explicacao":"Wi-Fi 6 corresponde a IEEE 802.11ax; Wi-Fi 7 corresponde a 802.11be."},
+  "au-097":{"enunciado":"¿Qué opción describe correctamente Wi-Fi 7?","alternativas":["IEEE 802.11be","IEEE 802.11ax","IEEE 802.11ac","IEEE 802.11g"],"explicacao":"Wi-Fi 7 se basa en IEEE 802.11be y puede usar canales de hasta 320 MHz en la banda de 6 GHz."},
+  "au-098":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un dispositivo inalámbrico anuncia compatibilidad con canales de 320 MHz.","alternativas":["IEEE 802.11be","IEEE 802.11ax","IEEE 802.11ac","IEEE 802.11g"],"explicacao":"Wi-Fi 7 se basa en IEEE 802.11be y puede usar canales de hasta 320 MHz en la banda de 6 GHz."},
+  "au-099":{"enunciado":"En una revisión de redes inalámbricas, ¿qué opción presenta la característica correcta de Wi-Fi 7?","alternativas":["IEEE 802.11be","IEEE 802.11ax","IEEE 802.11ac","IEEE 802.11g"],"explicacao":"Wi-Fi 7 se basa en IEEE 802.11be y puede usar canales de hasta 320 MHz en la banda de 6 GHz."},
+  "au-100":{"enunciado":"Un equipo tiene esta necesidad: Un dispositivo inalámbrico anuncia compatibilidad con canales de 320 MHz. ¿Qué opción se ajusta mejor?","alternativas":["IEEE 802.11be","IEEE 802.11ax","IEEE 802.11ac","IEEE 802.11g"],"explicacao":"Wi-Fi 7 se basa en IEEE 802.11be y puede usar canales de hasta 320 MHz en la banda de 6 GHz."},
+  "au-101":{"enunciado":"¿Qué opción describe correctamente OFDMA?","alternativas":["Dividir un canal en unidades de recursos para atender a varios clientes","Aumentar la longitud de una dirección MAC","Cifrar una asociación con un certificado TLS","Reenviar tramas usando solo direcciones IP"],"explicacao":"OFDMA divide los recursos de frecuencia en unidades menores y permite atender a varios clientes simultáneamente."},
+  "au-102":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un punto de acceso moderno debe reducir la contención al programar transmisiones para varios clientes.","alternativas":["Dividir un canal en unidades de recursos para atender a varios clientes","Aumentar la longitud de una dirección MAC","Cifrar una asociación con un certificado TLS","Reenviar tramas usando solo direcciones IP"],"explicacao":"OFDMA divide los recursos de frecuencia en unidades menores y permite atender a varios clientes simultáneamente."},
+  "au-103":{"enunciado":"En una revisión de redes inalámbricas, ¿qué opción presenta la característica correcta de OFDMA?","alternativas":["Dividir un canal en unidades de recursos para atender a varios clientes","Aumentar la longitud de una dirección MAC","Cifrar una asociación con un certificado TLS","Reenviar tramas usando solo direcciones IP"],"explicacao":"OFDMA divide los recursos de frecuencia en unidades menores y permite atender a varios clientes simultáneamente."},
+  "au-104":{"enunciado":"Un equipo tiene esta necesidad: Un punto de acceso moderno debe reducir la contención al programar transmisiones para varios clientes. ¿Qué opción se ajusta mejor?","alternativas":["Dividir un canal en unidades de recursos para atender a varios clientes","Aumentar la longitud de una dirección MAC","Cifrar una asociación con un certificado TLS","Reenviar tramas usando solo direcciones IP"],"explicacao":"OFDMA divide los recursos de frecuencia en unidades menores y permite atender a varios clientes simultáneamente."},
+  "au-105":{"enunciado":"¿Qué opción describe correctamente full duplex?","alternativas":["Transmitir y recibir simultáneamente","Transmitir o recibir, pero nunca ambas cosas a la vez","Transmitir en una sola dirección","Alternar entre direcciones IP"],"explicacao":"Full duplex permite transmitir y recibir al mismo tiempo; half duplex alterna las direcciones."},
+  "au-106":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una conexión Ethernet dedicada debe enviar y recibir simultáneamente.","alternativas":["Transmitir y recibir simultáneamente","Transmitir o recibir, pero nunca ambas cosas a la vez","Transmitir en una sola dirección","Alternar entre direcciones IP"],"explicacao":"Full duplex permite transmitir y recibir al mismo tiempo; half duplex alterna las direcciones."},
+  "au-107":{"enunciado":"En una revisión de transmisión de datos, ¿qué opción presenta la característica correcta de full duplex?","alternativas":["Transmitir y recibir simultáneamente","Transmitir o recibir, pero nunca ambas cosas a la vez","Transmitir en una sola dirección","Alternar entre direcciones IP"],"explicacao":"Full duplex permite transmitir y recibir al mismo tiempo; half duplex alterna las direcciones."},
+  "au-108":{"enunciado":"Un equipo tiene esta necesidad: Una conexión Ethernet dedicada debe enviar y recibir simultáneamente. ¿Qué opción se ajusta mejor?","alternativas":["Transmitir y recibir simultáneamente","Transmitir o recibir, pero nunca ambas cosas a la vez","Transmitir en una sola dirección","Alternar entre direcciones IP"],"explicacao":"Full duplex permite transmitir y recibir al mismo tiempo; half duplex alterna las direcciones."},
+  "au-109":{"enunciado":"¿Qué opción describe correctamente la fibra monomodo?","alternativas":["Núcleo más pequeño y propagación de un modo, adecuada para largas distancias","Núcleo más grande y varios modos para distancias cortas","Conductor de cobre con pares trenzados","Transmisión de radio en 2,4 GHz"],"explicacao":"La fibra monomodo tiene un núcleo pequeño y es adecuada para enlaces de mayor alcance, según la óptica y los transceptores."},
+  "au-110":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una red troncal metropolitana debe transportar una señal óptica a larga distancia.","alternativas":["Núcleo más pequeño y propagación de un modo, adecuada para largas distancias","Núcleo más grande y varios modos para distancias cortas","Conductor de cobre con pares trenzados","Transmisión de radio en 2,4 GHz"],"explicacao":"La fibra monomodo tiene un núcleo pequeño y es adecuada para enlaces de mayor alcance, según la óptica y los transceptores."},
+  "au-111":{"enunciado":"En una revisión de topologías y cableado, ¿qué opción presenta la característica correcta de la fibra monomodo?","alternativas":["Núcleo más pequeño y propagación de un modo, adecuada para largas distancias","Núcleo más grande y varios modos para distancias cortas","Conductor de cobre con pares trenzados","Transmisión de radio en 2,4 GHz"],"explicacao":"La fibra monomodo tiene un núcleo pequeño y es adecuada para enlaces de mayor alcance, según la óptica y los transceptores."},
+  "au-112":{"enunciado":"Un equipo tiene esta necesidad: Una red troncal metropolitana debe transportar una señal óptica a larga distancia. ¿Qué opción se ajusta mejor?","alternativas":["Núcleo más pequeño y propagación de un modo, adecuada para largas distancias","Núcleo más grande y varios modos para distancias cortas","Conductor de cobre con pares trenzados","Transmisión de radio en 2,4 GHz"],"explicacao":"La fibra monomodo tiene un núcleo pequeño y es adecuada para enlaces de mayor alcance, según la óptica y los transceptores."},
+  "au-113":{"enunciado":"¿Qué opción describe correctamente el throughput?","alternativas":["Tasa efectiva de datos entregados en una comunicación","Solo la capacidad teórica máxima del medio","Tiempo de ida y vuelta de un paquete","Cantidad de rutas en la tabla"],"explicacao":"El throughput mide la tasa efectiva de datos y puede ser inferior al ancho de banda nominal."},
+  "au-114":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un equipo quiere medir la tasa real de datos útiles observada durante una transferencia.","alternativas":["Tasa efectiva de datos entregados en una comunicación","Solo la capacidad teórica máxima del medio","Tiempo de ida y vuelta de un paquete","Cantidad de rutas en la tabla"],"explicacao":"El throughput mide la tasa efectiva de datos y puede ser inferior al ancho de banda nominal."},
+  "au-115":{"enunciado":"En una revisión de rendimiento, ¿qué opción presenta la característica correcta del throughput?","alternativas":["Tasa efectiva de datos entregados en una comunicación","Solo la capacidad teórica máxima del medio","Tiempo de ida y vuelta de un paquete","Cantidad de rutas en la tabla"],"explicacao":"El throughput mide la tasa efectiva de datos y puede ser inferior al ancho de banda nominal."},
+  "au-116":{"enunciado":"Un equipo tiene esta necesidad: Quiere medir la tasa real de datos útiles observada durante una transferencia. ¿Qué opción se ajusta mejor?","alternativas":["Tasa efectiva de datos entregados en una comunicación","Solo la capacidad teórica máxima del medio","Tiempo de ida y vuelta de un paquete","Cantidad de rutas en la tabla"],"explicacao":"El throughput mide la tasa efectiva de datos y puede ser inferior al ancho de banda nominal."},
+  "au-117":{"enunciado":"¿Qué opción describe correctamente la latencia?","alternativas":["Tiempo que tardan los datos en atravesar un sistema o una ruta","Cantidad máxima de bits por segundo","Número de interfaces de un router","Tasa de paquetes descartados"],"explicacao":"La latencia expresa el retardo; el throughput expresa la tasa de transferencia. Son métricas distintas."},
+  "au-118":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una aplicación interactiva es sensible al retardo de ida y vuelta.","alternativas":["Tiempo que tardan los datos en atravesar un sistema o una ruta","Cantidad máxima de bits por segundo","Número de interfaces de un router","Tasa de paquetes descartados"],"explicacao":"La latencia expresa el retardo; el throughput expresa la tasa de transferencia. Son métricas distintas."},
+  "au-119":{"enunciado":"En una revisión de rendimiento, ¿qué opción presenta la característica correcta de la latencia?","alternativas":["Tiempo que tardan los datos en atravesar un sistema o una ruta","Cantidad máxima de bits por segundo","Número de interfaces de un router","Tasa de paquetes descartados"],"explicacao":"La latencia expresa el retardo; el throughput expresa la tasa de transferencia. Son métricas distintas."},
+  "au-120":{"enunciado":"Un equipo tiene esta necesidad: Una aplicación interactiva es sensible al retardo de ida y vuelta. ¿Qué opción se ajusta mejor?","alternativas":["Tiempo que tardan los datos en atravesar un sistema o una ruta","Cantidad máxima de bits por segundo","Número de interfaces de un router","Tasa de paquetes descartados"],"explicacao":"La latencia expresa el retardo; el throughput expresa la tasa de transferencia. Son métricas distintas."},
+  "au-121":{"enunciado":"¿Qué opción describe correctamente QoS?","alternativas":["Clasificar y tratar el tráfico con políticas de prioridad y recursos","Cifrar automáticamente todo el tráfico","Sustituir el enrutamiento IP","Eliminar toda pérdida y latencia"],"explicacao":"QoS puede clasificar, marcar, poner en cola y moldear el tráfico, pero no crea ancho de banda ilimitado."},
+  "au-122":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? La voz y el vídeo necesitan un tratamiento coherente cuando hay congestión.","alternativas":["Clasificar y tratar el tráfico con políticas de prioridad y recursos","Cifrar automáticamente todo el tráfico","Sustituir el enrutamiento IP","Eliminar toda pérdida y latencia"],"explicacao":"QoS puede clasificar, marcar, poner en cola y moldear el tráfico, pero no crea ancho de banda ilimitado."},
+  "au-123":{"enunciado":"En una revisión de rendimiento, ¿qué opción presenta la característica correcta de QoS?","alternativas":["Clasificar y tratar el tráfico con políticas de prioridad y recursos","Cifrar automáticamente todo el tráfico","Sustituir el enrutamiento IP","Eliminar toda pérdida y latencia"],"explicacao":"QoS puede clasificar, marcar, poner en cola y moldear el tráfico, pero no crea ancho de banda ilimitado."},
+  "au-124":{"enunciado":"Un equipo tiene esta necesidad: La voz y el vídeo necesitan un tratamiento coherente cuando hay congestión. ¿Qué opción se ajusta mejor?","alternativas":["Clasificar y tratar el tráfico con políticas de prioridad y recursos","Cifrar automáticamente todo el tráfico","Sustituir el enrutamiento IP","Eliminar toda pérdida y latencia"],"explicacao":"QoS puede clasificar, marcar, poner en cola y moldear el tráfico, pero no crea ancho de banda ilimitado."},
+  "au-125":{"enunciado":"¿Qué opción describe correctamente multicast?","alternativas":["Entregar tráfico a un grupo de receptores suscritos","Entregar individualmente a un único destino","Enviar tramas a todas las redes de Internet","Ofrecer transferencia fiable entre dos sockets"],"explicacao":"Multicast envía tráfico a un grupo; no equivale a broadcast dirigido a todos los hosts."},
+  "au-126":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una fuente envía el mismo contenido a receptores que se han unido a un grupo.","alternativas":["Entregar tráfico a un grupo de receptores suscritos","Entregar individualmente a un único destino","Enviar tramas a todas las redes de Internet","Ofrecer transferencia fiable entre dos sockets"],"explicacao":"Multicast envía tráfico a un grupo; no equivale a broadcast dirigido a todos los hosts."},
+  "au-127":{"enunciado":"En una revisión de multicast, ¿qué opción presenta la característica correcta de multicast?","alternativas":["Entregar tráfico a un grupo de receptores suscritos","Entregar individualmente a un único destino","Enviar tramas a todas las redes de Internet","Ofrecer transferencia fiable entre dos sockets"],"explicacao":"Multicast envía tráfico a un grupo; no equivale a broadcast dirigido a todos los hosts."},
+  "au-128":{"enunciado":"Un equipo tiene esta necesidad: Una fuente envía el mismo contenido a receptores que se han unido a un grupo. ¿Qué opción se ajusta mejor?","alternativas":["Entregar tráfico a un grupo de receptores suscritos","Entregar individualmente a un único destino","Enviar tramas a todas las redes de Internet","Ofrecer transferencia fiable entre dos sockets"],"explicacao":"Multicast envía tráfico a un grupo; no equivale a broadcast dirigido a todos los hosts."},
+  "au-129":{"enunciado":"¿Qué opción describe correctamente NDP?","alternativas":["Descubrimiento de vecinos y funciones locales mediante ICMPv6","Traducir nombres DNS a direcciones IPv6","Cifrar obligatoriamente todos los paquetes","Asignar direcciones IPv4 mediante DHCP"],"explicacao":"NDP utiliza ICMPv6 para descubrir vecinos y routers y resolver direcciones de enlace."},
+  "au-130":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un host IPv6 necesita descubrir la MAC de un vecino sin usar ARP.","alternativas":["Descubrimiento de vecinos y funciones locales mediante ICMPv6","Traducir nombres DNS a direcciones IPv6","Cifrar obligatoriamente todos los paquetes","Asignar direcciones IPv4 mediante DHCP"],"explicacao":"NDP utiliza ICMPv6 para descubrir vecinos y routers y resolver direcciones de enlace."},
+  "au-131":{"enunciado":"En una revisión del direccionamiento IPv6, ¿qué opción presenta la característica correcta de NDP?","alternativas":["Descubrimiento de vecinos y funciones locales mediante ICMPv6","Traducir nombres DNS a direcciones IPv6","Cifrar obligatoriamente todos los paquetes","Asignar direcciones IPv4 mediante DHCP"],"explicacao":"NDP utiliza ICMPv6 para descubrir vecinos y routers y resolver direcciones de enlace."},
+  "au-132":{"enunciado":"Un equipo tiene esta necesidad: Un host IPv6 necesita descubrir la MAC de un vecino sin usar ARP. ¿Qué opción se ajusta mejor?","alternativas":["Descubrimiento de vecinos y funciones locales mediante ICMPv6","Traducir nombres DNS a direcciones IPv6","Cifrar obligatoriamente todos los paquetes","Asignar direcciones IPv4 mediante DHCP"],"explicacao":"NDP utiliza ICMPv6 para descubrir vecinos y routers y resolver direcciones de enlace."},
+  "au-133":{"enunciado":"¿Qué opción describe correctamente TLS?","alternativas":["Proteger canales de comunicación con cifrado y autenticación negociados","Sustituir DNS por una tabla estática","Garantizar que un servidor nunca tenga vulnerabilidades","Aplicar NAT a todos los paquetes"],"explicacao":"TLS protege los datos en tránsito y puede autenticar el servidor mediante un certificado si está bien configurado."},
+  "au-134":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un navegador necesita establecer un canal HTTPS autenticado con un servicio.","alternativas":["Proteger canales de comunicación con cifrado y autenticación negociados","Sustituir DNS por una tabla estática","Garantizar que un servidor nunca tenga vulnerabilidades","Aplicar NAT a todos los paquetes"],"explicacao":"TLS protege los datos en tránsito y puede autenticar el servidor mediante un certificado si está bien configurado."},
+  "au-135":{"enunciado":"En una revisión de seguridad de redes, ¿qué opción presenta la característica correcta de TLS?","alternativas":["Proteger canales de comunicación con cifrado y autenticación negociados","Sustituir DNS por una tabla estática","Garantizar que un servidor nunca tenga vulnerabilidades","Aplicar NAT a todos los paquetes"],"explicacao":"TLS protege los datos en tránsito y puede autenticar el servidor mediante un certificado si está bien configurado."},
+  "au-136":{"enunciado":"Un equipo tiene esta necesidad: Un navegador necesita establecer un canal HTTPS autenticado con un servicio. ¿Qué opción se ajusta mejor?","alternativas":["Proteger canales de comunicación con cifrado y autenticación negociados","Sustituir DNS por una tabla estática","Garantizar que un servidor nunca tenga vulnerabilidades","Aplicar NAT a todos los paquetes"],"explicacao":"TLS protege los datos en tránsito y puede autenticar el servidor mediante un certificado si está bien configurado."},
+  "au-137":{"enunciado":"¿Qué opción describe correctamente un puerto TCP?","alternativas":["Identificar un endpoint de servicio dentro de un host","Identificar una red física","Sustituir la dirección IP global","Codificar la versión del sistema operativo"],"explicacao":"Los puertos TCP/UDP identifican procesos o servicios de transporte en un host."},
+  "au-138":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un servidor ofrece servicios web y SSH simultáneamente en la misma dirección IP.","alternativas":["Identificar un endpoint de servicio dentro de un host","Identificar una red física","Sustituir la dirección IP global","Codificar la versión del sistema operativo"],"explicacao":"Los puertos TCP/UDP identifican procesos o servicios de transporte en un host."},
+  "au-139":{"enunciado":"En una revisión de transporte, ¿qué opción presenta la característica correcta de un puerto TCP?","alternativas":["Identificar un endpoint de servicio dentro de un host","Identificar una red física","Sustituir la dirección IP global","Codificar la versión del sistema operativo"],"explicacao":"Los puertos TCP/UDP identifican procesos o servicios de transporte en un host."},
+  "au-140":{"enunciado":"Un equipo tiene esta necesidad: Un servidor ofrece servicios web y SSH simultáneamente en la misma dirección IP. ¿Qué opción se ajusta mejor?","alternativas":["Identificar un endpoint de servicio dentro de un host","Identificar una red física","Sustituir la dirección IP global","Codificar la versión del sistema operativo"],"explicacao":"Los puertos TCP/UDP identifican procesos o servicios de transporte en un host."},
+  "au-141":{"enunciado":"¿Qué opción describe correctamente un proxy inverso?","alternativas":["Intermediar entre clientes externos y servidores de origen y reenviar solicitudes","Navegar por Internet en nombre de usuarios internos","Distribuir concesiones DHCP en la LAN","Resolver direcciones MAC"],"explicacao":"Un proxy inverso se sitúa delante de los servidores y puede ofrecer caché, terminación TLS o distribución de solicitudes."},
+  "au-142":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un servicio web necesita ocultar los servidores de origen y distribuir solicitudes externas.","alternativas":["Intermediar entre clientes externos y servidores de origen y reenviar solicitudes","Navegar por Internet en nombre de usuarios internos","Distribuir concesiones DHCP en la LAN","Resolver direcciones MAC"],"explicacao":"Un proxy inverso se sitúa delante de los servidores y puede ofrecer caché, terminación TLS o distribución de solicitudes."},
+  "au-143":{"enunciado":"En una revisión de modelos y servicios, ¿qué opción presenta la característica correcta de un proxy inverso?","alternativas":["Intermediar entre clientes externos y servidores de origen y reenviar solicitudes","Navegar por Internet en nombre de usuarios internos","Distribuir concesiones DHCP en la LAN","Resolver direcciones MAC"],"explicacao":"Un proxy inverso se sitúa delante de los servidores y puede ofrecer caché, terminación TLS o distribución de solicitudes."},
+  "au-144":{"enunciado":"Un equipo tiene esta necesidad: Un servicio web necesita ocultar los servidores de origen y distribuir solicitudes externas. ¿Qué opción se ajusta mejor?","alternativas":["Intermediar entre clientes externos y servidores de origen y reenviar solicitudes","Navegar por Internet en nombre de usuarios internos","Distribuir concesiones DHCP en la LAN","Resolver direcciones MAC"],"explicacao":"Un proxy inverso se sitúa delante de los servidores y puede ofrecer caché, terminación TLS o distribución de solicitudes."},
+  "au-145":{"enunciado":"¿Qué opción describe correctamente una CDN?","alternativas":["Distribuir contenido desde puntos de presencia cercanos a los usuarios","Administrar las claves privadas de todos los usuarios","Sustituir el enrutamiento entre proveedores","Asignar direcciones IP locales"],"explicacao":"Las CDN reducen la latencia al entregar contenido desde puntos de presencia distribuidos."},
+  "au-146":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Usuarios geográficamente distantes necesitan descargar los mismos recursos estáticos.","alternativas":["Distribuir contenido desde puntos de presencia cercanos a los usuarios","Administrar las claves privadas de todos los usuarios","Sustituir el enrutamiento entre proveedores","Asignar direcciones IP locales"],"explicacao":"Las CDN reducen la latencia al entregar contenido desde puntos de presencia distribuidos."},
+  "au-147":{"enunciado":"En una revisión de modelos y servicios, ¿qué opción presenta la característica correcta de una CDN?","alternativas":["Distribuir contenido desde puntos de presencia cercanos a los usuarios","Administrar las claves privadas de todos los usuarios","Sustituir el enrutamiento entre proveedores","Asignar direcciones IP locales"],"explicacao":"Las CDN reducen la latencia al entregar contenido desde puntos de presencia distribuidos."},
+  "au-148":{"enunciado":"Un equipo tiene esta necesidad: Usuarios geográficamente distantes necesitan descargar los mismos recursos estáticos. ¿Qué opción se ajusta mejor?","alternativas":["Distribuir contenido desde puntos de presencia cercanos a los usuarios","Administrar las claves privadas de todos los usuarios","Sustituir el enrutamiento entre proveedores","Asignar direcciones IP locales"],"explicacao":"Las CDN reducen la latencia al entregar contenido desde puntos de presencia distribuidos."},
+  "au-149":{"enunciado":"¿Qué opción describe correctamente RIP?","alternativas":["IGP de vector de distancia con métrica de saltos","Protocolo interdominio basado en políticas","Protocolo de estado de enlace con áreas","Protocolo de aplicación para archivos"],"explicacao":"RIP es un IGP de vector de distancia; su métrica clásica es el recuento de saltos."},
+  "au-150":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un examen compara protocolos internos mediante una métrica basada en el número de saltos.","alternativas":["IGP de vector de distancia con métrica de saltos","Protocolo interdominio basado en políticas","Protocolo de estado de enlace con áreas","Protocolo de aplicación para archivos"],"explicacao":"RIP es un IGP de vector de distancia; su métrica clásica es el recuento de saltos."},
+  "au-151":{"enunciado":"En una revisión de enrutamiento, ¿qué opción presenta la característica correcta de RIP?","alternativas":["IGP de vector de distancia con métrica de saltos","Protocolo interdominio basado en políticas","Protocolo de estado de enlace con áreas","Protocolo de aplicación para archivos"],"explicacao":"RIP es un IGP de vector de distancia; su métrica clásica es el recuento de saltos."},
+  "au-152":{"enunciado":"Un equipo tiene esta necesidad: Un examen compara protocolos internos mediante una métrica basada en el número de saltos. ¿Qué opción se ajusta mejor?","alternativas":["IGP de vector de distancia con métrica de saltos","Protocolo interdominio basado en políticas","Protocolo de estado de enlace con áreas","Protocolo de aplicación para archivos"],"explicacao":"RIP es un IGP de vector de distancia; su métrica clásica es el recuento de saltos."},
+  "au-153":{"enunciado":"¿Qué opción describe correctamente un SYN flood?","alternativas":["Ataque de denegación de servicio que consume recursos con conexiones TCP incompletas","Ataque de envenenamiento de caché DNS","Ataque de fuerza bruta contra hashes sin conexión","Técnica legítima de balanceo de carga"],"explicacao":"Un SYN flood explota el estado de las conexiones TCP semiabiertas para agotar recursos."},
+  "au-154":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un servicio recibe un gran volumen de SYN sin completar el handshake.","alternativas":["Ataque de denegación de servicio que consume recursos con conexiones TCP incompletas","Ataque de envenenamiento de caché DNS","Ataque de fuerza bruta contra hashes sin conexión","Técnica legítima de balanceo de carga"],"explicacao":"Un SYN flood explota el estado de las conexiones TCP semiabiertas para agotar recursos."},
+  "au-155":{"enunciado":"En una revisión de seguridad, ¿qué opción presenta la característica correcta de un SYN flood?","alternativas":["Ataque de denegación de servicio que consume recursos con conexiones TCP incompletas","Ataque de envenenamiento de caché DNS","Ataque de fuerza bruta contra hashes sin conexión","Técnica legítima de balanceo de carga"],"explicacao":"Un SYN flood explota el estado de las conexiones TCP semiabiertas para agotar recursos."},
+  "au-156":{"enunciado":"Un equipo tiene esta necesidad: Un servicio recibe un gran volumen de SYN sin completar el handshake. ¿Qué opción se ajusta mejor?","alternativas":["Ataque de denegación de servicio que consume recursos con conexiones TCP incompletas","Ataque de envenenamiento de caché DNS","Ataque de fuerza bruta contra hashes sin conexión","Técnica legítima de balanceo de carga"],"explicacao":"Un SYN flood explota el estado de las conexiones TCP semiabiertas para agotar recursos."},
+  "au-157":{"enunciado":"¿Qué opción describe correctamente un firewall con estado?","alternativas":["Filtrar tráfico considerando el estado y el contexto de las conexiones","Almacenar copias de páginas web","Detectar solo firmas de archivos locales","Cifrar discos automáticamente"],"explicacao":"Los firewalls con estado siguen las conexiones para evaluar los paquetes relacionados con cada sesión."},
+  "au-158":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una regla debe permitir respuestas a conexiones iniciadas desde dentro sin abrir todos los puertos.","alternativas":["Filtrar tráfico considerando el estado y el contexto de las conexiones","Almacenar copias de páginas web","Detectar solo firmas de archivos locales","Cifrar discos automáticamente"],"explicacao":"Los firewalls con estado siguen las conexiones para evaluar los paquetes relacionados con cada sesión."},
+  "au-159":{"enunciado":"En una revisión de seguridad, ¿qué opción presenta la característica correcta de un firewall con estado?","alternativas":["Filtrar tráfico considerando el estado y el contexto de las conexiones","Almacenar copias de páginas web","Detectar solo firmas de archivos locales","Cifrar discos automáticamente"],"explicacao":"Los firewalls con estado siguen las conexiones para evaluar los paquetes relacionados con cada sesión."},
+  "au-160":{"enunciado":"Un equipo tiene esta necesidad: Una regla debe permitir respuestas a conexiones iniciadas desde dentro sin abrir todos los puertos. ¿Qué opción se ajusta mejor?","alternativas":["Filtrar tráfico considerando el estado y el contexto de las conexiones","Almacenar copias de páginas web","Detectar solo firmas de archivos locales","Cifrar discos automáticamente"],"explicacao":"Los firewalls con estado siguen las conexiones para evaluar los paquetes relacionados con cada sesión."},
+  "au-161":{"enunciado":"¿Qué opción describe correctamente un WAF?","alternativas":["Filtrar y proteger el tráfico HTTP/HTTPS de aplicaciones web","Sustituir un router de núcleo","Asignar direcciones IP a servidores","Autenticar enlaces Wi-Fi mediante WPA3"],"explicacao":"Un WAF aplica controles a solicitudes web, como reglas contra patrones de explotación comunes."},
+  "au-162":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una organización quiere una capa de protección específica para sus aplicaciones HTTP.","alternativas":["Filtrar y proteger el tráfico HTTP/HTTPS de aplicaciones web","Sustituir un router de núcleo","Asignar direcciones IP a servidores","Autenticar enlaces Wi-Fi mediante WPA3"],"explicacao":"Un WAF aplica controles a solicitudes web, como reglas contra patrones de explotación comunes."},
+  "au-163":{"enunciado":"En una revisión de seguridad, ¿qué opción presenta la característica correcta de un WAF?","alternativas":["Filtrar y proteger el tráfico HTTP/HTTPS de aplicaciones web","Sustituir un router de núcleo","Asignar direcciones IP a servidores","Autenticar enlaces Wi-Fi mediante WPA3"],"explicacao":"Un WAF aplica controles a solicitudes web, como reglas contra patrones de explotación comunes."},
+  "au-164":{"enunciado":"Un equipo tiene esta necesidad: Una organización quiere una capa de protección específica para sus aplicaciones HTTP. ¿Qué opción se ajusta mejor?","alternativas":["Filtrar y proteger el tráfico HTTP/HTTPS de aplicaciones web","Sustituir un router de núcleo","Asignar direcciones IP a servidores","Autenticar enlaces Wi-Fi mediante WPA3"],"explicacao":"Un WAF aplica controles a solicitudes web, como reglas contra patrones de explotación comunes."},
+  "au-165":{"enunciado":"¿Qué opción describe correctamente un IDS?","alternativas":["Detectar eventos sospechosos y generar alertas","Bloquear automáticamente todo el tráfico sospechoso en línea","Generar certificados TLS para usuarios","Sustituir una política de backup"],"explicacao":"Un IDS observa eventos y genera alertas; bloquear tráfico automáticamente es una función típica de un IPS."},
+  "au-166":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un equipo necesita vigilar actividades sospechosas sin interrumpir el tráfico en línea.","alternativas":["Detectar eventos sospechosos y generar alertas","Bloquear automáticamente todo el tráfico sospechoso en línea","Generar certificados TLS para usuarios","Sustituir una política de backup"],"explicacao":"Un IDS observa eventos y genera alertas; bloquear tráfico automáticamente es una función típica de un IPS."},
+  "au-167":{"enunciado":"En una revisión de seguridad, ¿qué opción presenta la característica correcta de un IDS?","alternativas":["Detectar eventos sospechosos y generar alertas","Bloquear automáticamente todo el tráfico sospechoso en línea","Generar certificados TLS para usuarios","Sustituir una política de backup"],"explicacao":"Un IDS observa eventos y genera alertas; bloquear tráfico automáticamente es una función típica de un IPS."},
+  "au-168":{"enunciado":"Un equipo tiene esta necesidad: Vigilar actividades sospechosas sin interrumpir el tráfico en línea. ¿Qué opción se ajusta mejor?","alternativas":["Detectar eventos sospechosos y generar alertas","Bloquear automáticamente todo el tráfico sospechoso en línea","Generar certificados TLS para usuarios","Sustituir una política de backup"],"explicacao":"Un IDS observa eventos y genera alertas; bloquear tráfico automáticamente es una función típica de un IPS."},
+  "au-169":{"enunciado":"¿Qué opción describe correctamente un IPS?","alternativas":["Detectar y prevenir tráfico malicioso, normalmente en línea","Solo registrar eventos sin acción preventiva","Realizar búsquedas DNS inversas","Almacenar registros durante mucho tiempo"],"explicacao":"Un IPS puede bloquear el tráfico identificado como malicioso cuando está en línea y configurado adecuadamente."},
+  "au-170":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un control debe detectar e interrumpir el tráfico malicioso antes de que llegue a su destino.","alternativas":["Detectar y prevenir tráfico malicioso, normalmente en línea","Solo registrar eventos sin acción preventiva","Realizar búsquedas DNS inversas","Almacenar registros durante mucho tiempo"],"explicacao":"Un IPS puede bloquear el tráfico identificado como malicioso cuando está en línea y configurado adecuadamente."},
+  "au-171":{"enunciado":"En una revisión de seguridad, ¿qué opción presenta la característica correcta de un IPS?","alternativas":["Detectar y prevenir tráfico malicioso, normalmente en línea","Solo registrar eventos sin acción preventiva","Realizar búsquedas DNS inversas","Almacenar registros durante mucho tiempo"],"explicacao":"Un IPS puede bloquear el tráfico identificado como malicioso cuando está en línea y configurado adecuadamente."},
+  "au-172":{"enunciado":"Un equipo tiene esta necesidad: Detectar e interrumpir el tráfico malicioso antes de que llegue a su destino. ¿Qué opción se ajusta mejor?","alternativas":["Detectar y prevenir tráfico malicioso, normalmente en línea","Solo registrar eventos sin acción preventiva","Realizar búsquedas DNS inversas","Almacenar registros durante mucho tiempo"],"explicacao":"Un IPS puede bloquear el tráfico identificado como malicioso cuando está en línea y configurado adecuadamente."},
+  "au-173":{"enunciado":"¿Qué opción describe correctamente un SIEM?","alternativas":["Centralizar, correlacionar y analizar eventos y registros de seguridad","Distribuir actualizaciones de direcciones IP","Ejecutar escaneos de puertos como única función","Sustituir la autenticación multifactor"],"explicacao":"Un SIEM agrega y correlaciona eventos de distintas fuentes para apoyar la detección y la investigación."},
+  "au-174":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Los analistas necesitan relacionar autenticaciones, firewall y endpoint en una cronología.","alternativas":["Centralizar, correlacionar y analizar eventos y registros de seguridad","Distribuir actualizaciones de direcciones IP","Ejecutar escaneos de puertos como única función","Sustituir la autenticación multifactor"],"explicacao":"Un SIEM agrega y correlaciona eventos de distintas fuentes para apoyar la detección y la investigación."},
+  "au-175":{"enunciado":"En una revisión de seguridad, ¿qué opción presenta la característica correcta de un SIEM?","alternativas":["Centralizar, correlacionar y analizar eventos y registros de seguridad","Distribuir actualizaciones de direcciones IP","Ejecutar escaneos de puertos como única función","Sustituir la autenticación multifactor"],"explicacao":"Un SIEM agrega y correlaciona eventos de distintas fuentes para apoyar la detección y la investigación."},
+  "au-176":{"enunciado":"Un equipo tiene esta necesidad: Los analistas necesitan relacionar autenticaciones, firewall y endpoint en una cronología. ¿Qué opción se ajusta mejor?","alternativas":["Centralizar, correlacionar y analizar eventos y registros de seguridad","Distribuir actualizaciones de direcciones IP","Ejecutar escaneos de puertos como única función","Sustituir la autenticación multifactor"],"explicacao":"Un SIEM agrega y correlaciona eventos de distintas fuentes para apoyar la detección y la investigación."},
+  "au-177":{"enunciado":"¿Qué opción describe correctamente un SOC?","alternativas":["Equipo o función operativa que supervisa y responde a eventos de seguridad","Algoritmo de cifrado simétrico","Estándar de cableado estructurado","Autoridad certificadora pública"],"explicacao":"Un SOC organiza personas, procesos y tecnología para las operaciones y la respuesta de seguridad."},
+  "au-178":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una organización centraliza la supervisión, el triaje y la respuesta a incidentes.","alternativas":["Equipo o función operativa que supervisa y responde a eventos de seguridad","Algoritmo de cifrado simétrico","Estándar de cableado estructurado","Autoridad certificadora pública"],"explicacao":"Un SOC organiza personas, procesos y tecnología para las operaciones y la respuesta de seguridad."},
+  "au-179":{"enunciado":"En una revisión de seguridad, ¿qué opción presenta la característica correcta de un SOC?","alternativas":["Equipo o función operativa que supervisa y responde a eventos de seguridad","Algoritmo de cifrado simétrico","Estándar de cableado estructurado","Autoridad certificadora pública"],"explicacao":"Un SOC organiza personas, procesos y tecnología para las operaciones y la respuesta de seguridad."},
+  "au-180":{"enunciado":"Un equipo tiene esta necesidad: Una organización centraliza la supervisión, el triaje y la respuesta a incidentes. ¿Qué opción se ajusta mejor?","alternativas":["Equipo o función operativa que supervisa y responde a eventos de seguridad","Algoritmo de cifrado simétrico","Estándar de cableado estructurado","Autoridad certificadora pública"],"explicacao":"Un SOC organiza personas, procesos y tecnología para las operaciones y la respuesta de seguridad."},
+  "au-181":{"enunciado":"¿Qué opción describe correctamente el phishing?","alternativas":["Engañar a personas con mensajes o páginas falsas para obtener datos o inducir acciones","Agotar conexiones TCP con paquetes SYN","Cambiar una ruta BGP por una fuga accidental","Cifrar una copia de seguridad con una clave pública"],"explicacao":"El phishing usa ingeniería social para inducir a la víctima a revelar datos o realizar acciones."},
+  "au-182":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un correo falso imita el portal corporativo y solicita una contraseña con urgencia.","alternativas":["Engañar a personas con mensajes o páginas falsas para obtener datos o inducir acciones","Agotar conexiones TCP con paquetes SYN","Cambiar una ruta BGP por una fuga accidental","Cifrar una copia de seguridad con una clave pública"],"explicacao":"El phishing usa ingeniería social para inducir a la víctima a revelar datos o realizar acciones."},
+  "au-183":{"enunciado":"En una revisión de ataques y amenazas, ¿qué opción presenta la característica correcta del phishing?","alternativas":["Engañar a personas con mensajes o páginas falsas para obtener datos o inducir acciones","Agotar conexiones TCP con paquetes SYN","Cambiar una ruta BGP por una fuga accidental","Cifrar una copia de seguridad con una clave pública"],"explicacao":"El phishing usa ingeniería social para inducir a la víctima a revelar datos o realizar acciones."},
+  "au-184":{"enunciado":"Un equipo tiene esta necesidad: Un correo falso imita el portal corporativo y solicita una contraseña con urgencia. ¿Qué opción se ajusta mejor?","alternativas":["Engañar a personas con mensajes o páginas falsas para obtener datos o inducir acciones","Agotar conexiones TCP con paquetes SYN","Cambiar una ruta BGP por una fuga accidental","Cifrar una copia de seguridad con una clave pública"],"explicacao":"El phishing usa ingeniería social para inducir a la víctima a revelar datos o realizar acciones."},
+  "au-185":{"enunciado":"¿Qué opción describe correctamente el ransomware?","alternativas":["Malware que bloquea o cifra datos y exige un rescate","Software que solo muestra anuncios","Herramienta legítima de compresión","Protocolo de autenticación Wi-Fi"],"explicacao":"El ransomware suele cifrar o bloquear datos y extorsionar a la víctima; las copias aisladas ayudan a recuperarse."},
+  "au-186":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Los archivos quedan inaccesibles y una nota exige un pago para recuperarlos.","alternativas":["Malware que bloquea o cifra datos y exige un rescate","Software que solo muestra anuncios","Herramienta legítima de compresión","Protocolo de autenticación Wi-Fi"],"explicacao":"El ransomware suele cifrar o bloquear datos y extorsionar a la víctima; las copias aisladas ayudan a recuperarse."},
+  "au-187":{"enunciado":"En una revisión de malware, ¿qué opción presenta la característica correcta del ransomware?","alternativas":["Malware que bloquea o cifra datos y exige un rescate","Software que solo muestra anuncios","Herramienta legítima de compresión","Protocolo de autenticación Wi-Fi"],"explicacao":"El ransomware suele cifrar o bloquear datos y extorsionar a la víctima; las copias aisladas ayudan a recuperarse."},
+  "au-188":{"enunciado":"Un equipo tiene esta necesidad: Los archivos quedan inaccesibles y una nota exige un pago para recuperarlos. ¿Qué opción se ajusta mejor?","alternativas":["Malware que bloquea o cifra datos y exige un rescate","Software que solo muestra anuncios","Herramienta legítima de compresión","Protocolo de autenticación Wi-Fi"],"explicacao":"El ransomware suele cifrar o bloquear datos y extorsionar a la víctima; las copias aisladas ayudan a recuperarse."},
+  "au-189":{"enunciado":"¿Qué opción describe correctamente SQL injection?","alternativas":["Insertar una entrada no confiable que altera la consulta SQL de la aplicación","Ejecutar un script en el navegador de otra persona","Envenenar la caché ARP de una LAN","Adivinar una clave WPA con un diccionario sin conexión"],"explicacao":"SQL injection ocurre cuando datos controlados por el usuario alteran la estructura de una consulta SQL."},
+  "au-190":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Una aplicación concatena directamente texto recibido en una consulta a la base de datos.","alternativas":["Insertar una entrada no confiable que altera la consulta SQL de la aplicación","Ejecutar un script en el navegador de otra persona","Envenenar la caché ARP de una LAN","Adivinar una clave WPA con un diccionario sin conexión"],"explicacao":"SQL injection ocurre cuando datos controlados por el usuario alteran la estructura de una consulta SQL."},
+  "au-191":{"enunciado":"En una revisión de ataques y amenazas, ¿qué opción presenta la característica correcta de SQL injection?","alternativas":["Insertar una entrada no confiable que altera la consulta SQL de la aplicación","Ejecutar un script en el navegador de otra persona","Envenenar la caché ARP de una LAN","Adivinar una clave WPA con un diccionario sin conexión"],"explicacao":"SQL injection ocurre cuando datos controlados por el usuario alteran la estructura de una consulta SQL."},
+  "au-192":{"enunciado":"Un equipo tiene esta necesidad: Una aplicación concatena directamente texto recibido en una consulta a la base de datos. ¿Qué opción se ajusta mejor?","alternativas":["Insertar una entrada no confiable que altera la consulta SQL de la aplicación","Ejecutar un script en el navegador de otra persona","Envenenar la caché ARP de una LAN","Adivinar una clave WPA con un diccionario sin conexión"],"explicacao":"SQL injection ocurre cuando datos controlados por el usuario alteran la estructura de una consulta SQL."},
+  "au-193":{"enunciado":"¿Qué opción describe correctamente XSS?","alternativas":["Inyectar un script que se ejecutará en los navegadores de los usuarios","Alterar la tabla de enrutamiento de un switch","Falsificar respuestas ARP para desviar tráfico","Denegar el servicio saturando el ancho de banda"],"explicacao":"XSS explota un tratamiento inadecuado del contenido y ejecuta un script en el contexto del navegador."},
+  "au-194":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? Un campo de comentarios muestra HTML y JavaScript sin sanitizar a los visitantes.","alternativas":["Inyectar un script que se ejecutará en los navegadores de los usuarios","Alterar la tabla de enrutamiento de un switch","Falsificar respuestas ARP para desviar tráfico","Denegar el servicio saturando el ancho de banda"],"explicacao":"XSS explota un tratamiento inadecuado del contenido y ejecuta un script en el contexto del navegador."},
+  "au-195":{"enunciado":"En una revisión de ataques y amenazas, ¿qué opción presenta la característica correcta de XSS?","alternativas":["Inyectar un script que se ejecutará en los navegadores de los usuarios","Alterar la tabla de enrutamiento de un switch","Falsificar respuestas ARP para desviar tráfico","Denegar el servicio saturando el ancho de banda"],"explicacao":"XSS explota un tratamiento inadecuado del contenido y ejecuta un script en el contexto del navegador."},
+  "au-196":{"enunciado":"Un equipo tiene esta necesidad: Un campo de comentarios muestra HTML y JavaScript sin sanitizar a los visitantes. ¿Qué opción se ajusta mejor?","alternativas":["Inyectar un script que se ejecutará en los navegadores de los usuarios","Alterar la tabla de enrutamiento de un switch","Falsificar respuestas ARP para desviar tráfico","Denegar el servicio saturando el ancho de banda"],"explicacao":"XSS explota un tratamiento inadecuado del contenido y ejecuta un script en el contexto del navegador."},
+  "au-197":{"enunciado":"¿Qué opción describe correctamente el ARP spoofing?","alternativas":["Enviar mensajes ARP falsos para asociar la IP de otro host con la MAC del atacante","Presentar un certificado TLS caducado","Alterar una consulta SQL parametrizada","Enviar paquetes SYN sin completar las conexiones"],"explicacao":"El ARP spoofing puede envenenar la tabla de vecinos IPv4 y facilitar la interceptación en la red local."},
+  "au-198":{"enunciado":"En la práctica, ¿qué mecanismo corresponde a este escenario? En la LAN, la puerta de enlace aparece asociada a la MAC de una estación no autorizada.","alternativas":["Enviar mensajes ARP falsos para asociar la IP de otro host con la MAC del atacante","Presentar un certificado TLS caducado","Alterar una consulta SQL parametrizada","Enviar paquetes SYN sin completar las conexiones"],"explicacao":"El ARP spoofing puede envenenar la tabla de vecinos IPv4 y facilitar la interceptación en la red local."},
+  "au-199":{"enunciado":"En una revisión de ataques y amenazas, ¿qué opción presenta la característica correcta del ARP spoofing?","alternativas":["Enviar mensajes ARP falsos para asociar la IP de otro host con la MAC del atacante","Presentar un certificado TLS caducado","Alterar una consulta SQL parametrizada","Enviar paquetes SYN sin completar las conexiones"],"explicacao":"El ARP spoofing puede envenenar la tabla de vecinos IPv4 y facilitar la interceptación en la red local."},
+  "au-200":{"enunciado":"Un equipo tiene esta necesidad: En la LAN, la puerta de enlace aparece asociada a la MAC de una estación no autorizada. ¿Qué opción se ajusta mejor?","alternativas":["Enviar mensajes ARP falsos para asociar la IP de otro host con la MAC del atacante","Presentar un certificado TLS caducado","Alterar una consulta SQL parametrizada","Enviar paquetes SYN sin completar las conexiones"],"explicacao":"El ARP spoofing puede envenenar la tabla de vecinos IPv4 y facilitar la interceptación en la red local."}
+}

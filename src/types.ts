@@ -1,4 +1,4 @@
-export type Locale = 'pt-BR' | 'en-US' | 'es' | 'zh-CN' | 'fr';
+export type Locale = 'pt-BR' | 'en' | 'es' | 'zh-CN' | 'fr';
 export type ThemeMode = 'system' | 'light' | 'dark';
 export type QuestionType = 'multiple-choice' | 'true-false';
 export type QuestionSource = 'web' | 'autoral' | 'pdf';
@@ -19,9 +19,16 @@ export interface Question {
   dificuldade: 'fácil' | 'médio' | 'difícil';
   fonte: QuestionSource;
   idioma: string;
+  idiomaFonte?: string;
   urlFonte: string | null;
   urlGabarito?: string | null;
   certificacao?: string;
+}
+
+export interface QuestionTranslation {
+  enunciado: string;
+  alternativas: string[];
+  explicacao: string;
 }
 
 export interface StoredProgress {
@@ -50,7 +57,6 @@ export interface SessionConfig {
   years: string[];
   certifications: string[];
   difficulties: string[];
-  sources: string[];
   types: string[];
   onlyMistakes: boolean;
   onlyUnanswered: boolean;

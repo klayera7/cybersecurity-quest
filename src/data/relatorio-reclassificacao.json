@@ -1,0 +1,1903 @@
+{
+  "total": 465,
+  "reclassificadas": 376,
+  "assuntos": {
+    "Fundamentos e arquitetura": 33,
+    "Infraestrutura e equipamentos": 27,
+    "Endereçamento IP": 42,
+    "Protocolos e transporte": 24,
+    "Roteamento e multicast": 17,
+    "Redes sem fio": 13,
+    "Transmissão e desempenho": 17,
+    "Segurança de redes e endpoints": 83,
+    "Ataques e malwares": 44,
+    "Identidade e certificados": 47,
+    "Criptografia aplicada": 26,
+    "Operações e continuidade": 19,
+    "Governança e conformidade": 33,
+    "Vulnerabilidades e testes": 23,
+    "Segurança de aplicações": 17
+  },
+  "mudancas": [
+    {
+      "id": "au-001",
+      "de": "Fundamentos",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-002",
+      "de": "Fundamentos",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-003",
+      "de": "Fundamentos",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-004",
+      "de": "Fundamentos",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-005",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-006",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-007",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-008",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-009",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-010",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-011",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-012",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-013",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-014",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-015",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-016",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-017",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-018",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-019",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-020",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-021",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-022",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-023",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-024",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-025",
+      "de": "Endereçamento IPv6",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-026",
+      "de": "Endereçamento IPv6",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-027",
+      "de": "Endereçamento IPv6",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-028",
+      "de": "Endereçamento IPv6",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-029",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-030",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-031",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-032",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-033",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-034",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-035",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-036",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-037",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-038",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-039",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-040",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-041",
+      "de": "Aplicação",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-042",
+      "de": "Aplicação",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-043",
+      "de": "Aplicação",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-044",
+      "de": "Aplicação",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-045",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-046",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-047",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-048",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-049",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-050",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-051",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-052",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-053",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-054",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-055",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-056",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-057",
+      "de": "Rede",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-058",
+      "de": "Rede",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-059",
+      "de": "Rede",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-060",
+      "de": "Rede",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-061",
+      "de": "Rede",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-062",
+      "de": "Rede",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-063",
+      "de": "Rede",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-064",
+      "de": "Rede",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-065",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-066",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-067",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-068",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-069",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-070",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-071",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-072",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-073",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-074",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-075",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-076",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-077",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-078",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-079",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-080",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-081",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-082",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-083",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-084",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-085",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-086",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-087",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-088",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-089",
+      "de": "Endereçamento IPv6",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-090",
+      "de": "Endereçamento IPv6",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-091",
+      "de": "Endereçamento IPv6",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-092",
+      "de": "Endereçamento IPv6",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-105",
+      "de": "Transmissão de dados",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-106",
+      "de": "Transmissão de dados",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-107",
+      "de": "Transmissão de dados",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-108",
+      "de": "Transmissão de dados",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-109",
+      "de": "Topologias e cabeamento",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-110",
+      "de": "Topologias e cabeamento",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-111",
+      "de": "Topologias e cabeamento",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-112",
+      "de": "Topologias e cabeamento",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "au-113",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-114",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-115",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-116",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-117",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-118",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-119",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-120",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-121",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-122",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-123",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-124",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "au-125",
+      "de": "Multicast",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-126",
+      "de": "Multicast",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-127",
+      "de": "Multicast",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-128",
+      "de": "Multicast",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-129",
+      "de": "Endereçamento IPv6",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-130",
+      "de": "Endereçamento IPv6",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-131",
+      "de": "Endereçamento IPv6",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-132",
+      "de": "Endereçamento IPv6",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "au-133",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-134",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-135",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-136",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-137",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-138",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-139",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-140",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "au-141",
+      "de": "Modelos e serviços",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-142",
+      "de": "Modelos e serviços",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-143",
+      "de": "Modelos e serviços",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-144",
+      "de": "Modelos e serviços",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-145",
+      "de": "Modelos e serviços",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-146",
+      "de": "Modelos e serviços",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-147",
+      "de": "Modelos e serviços",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-148",
+      "de": "Modelos e serviços",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-149",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-150",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-151",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-152",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "au-153",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-154",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-155",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-156",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-157",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-158",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-159",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-160",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-161",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-162",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-163",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-164",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-165",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-166",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-167",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-168",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-169",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-170",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-171",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-172",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-173",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-174",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-175",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-176",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-177",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-178",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-179",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-180",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-181",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-182",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-183",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-184",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-185",
+      "de": "Malwares",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-186",
+      "de": "Malwares",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-187",
+      "de": "Malwares",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-188",
+      "de": "Malwares",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-189",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-190",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-191",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-192",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-193",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-194",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-195",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-196",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-197",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-198",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-199",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-200",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-201",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-202",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-203",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-204",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-205",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-206",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-207",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-208",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-209",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-210",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-211",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-212",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-213",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-214",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-215",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-216",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-237",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-238",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-239",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-240",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-241",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-242",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-243",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-244",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-245",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-246",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-247",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-248",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-249",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-250",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-251",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-252",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-253",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-254",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-255",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-256",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-257",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-258",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-259",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-260",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-261",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-262",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-263",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-264",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-265",
+      "de": "Análise de logs",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-266",
+      "de": "Análise de logs",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-267",
+      "de": "Análise de logs",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-268",
+      "de": "Análise de logs",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-269",
+      "de": "Resposta a incidentes",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-270",
+      "de": "Resposta a incidentes",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-271",
+      "de": "Resposta a incidentes",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-272",
+      "de": "Resposta a incidentes",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-273",
+      "de": "Continuidade e recuperação",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-274",
+      "de": "Continuidade e recuperação",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-275",
+      "de": "Continuidade e recuperação",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-276",
+      "de": "Continuidade e recuperação",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-289",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-290",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-291",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-292",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-293",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-294",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-295",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-296",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-297",
+      "de": "Segurança de endpoints",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-298",
+      "de": "Segurança de endpoints",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-299",
+      "de": "Segurança de endpoints",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-300",
+      "de": "Segurança de endpoints",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-301",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-302",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-303",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-304",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-305",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-306",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-307",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-308",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-309",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-310",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-311",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-312",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-313",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-314",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-315",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-316",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-317",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-318",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-319",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-320",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "au-321",
+      "de": "Testes de segurança",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-322",
+      "de": "Testes de segurança",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-323",
+      "de": "Testes de segurança",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-324",
+      "de": "Testes de segurança",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-325",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-326",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-327",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-328",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-329",
+      "de": "Fundamentos de segurança",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-330",
+      "de": "Fundamentos de segurança",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-331",
+      "de": "Fundamentos de segurança",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-332",
+      "de": "Fundamentos de segurança",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-333",
+      "de": "Fundamentos de segurança",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-334",
+      "de": "Fundamentos de segurança",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-335",
+      "de": "Fundamentos de segurança",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-336",
+      "de": "Fundamentos de segurança",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-337",
+      "de": "Fundamentos de segurança",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-338",
+      "de": "Fundamentos de segurança",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-339",
+      "de": "Fundamentos de segurança",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-340",
+      "de": "Fundamentos de segurança",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "au-349",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-350",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-351",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-352",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-353",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-354",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-355",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-356",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-361",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-362",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-363",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-364",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-365",
+      "de": "Segurança de e-mail",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-366",
+      "de": "Segurança de e-mail",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-367",
+      "de": "Segurança de e-mail",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-368",
+      "de": "Segurança de e-mail",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-369",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-370",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-371",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-372",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-385",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-386",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-387",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-388",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "au-389",
+      "de": "Continuidade e recuperação",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-390",
+      "de": "Continuidade e recuperação",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-391",
+      "de": "Continuidade e recuperação",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-392",
+      "de": "Continuidade e recuperação",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "au-393",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-394",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-395",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-396",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "au-397",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-398",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-399",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "au-400",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "web-001",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "web-002",
+      "de": "Aplicação",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "web-004",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "web-005",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "web-006",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "web-007",
+      "de": "Desempenho",
+      "para": "Transmissão e desempenho"
+    },
+    {
+      "id": "web-008",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "web-009",
+      "de": "Modelos e serviços",
+      "para": "Fundamentos e arquitetura"
+    },
+    {
+      "id": "web-010",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "web-011",
+      "de": "Malwares",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "web-012",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "web-013",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "web-015",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "web-016",
+      "de": "Testes de segurança",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "web-017",
+      "de": "Resposta a incidentes",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "web-018",
+      "de": "Testes de segurança",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "web-019",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "web-020",
+      "de": "Continuidade e recuperação",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "web-021",
+      "de": "Segurança",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "web-023",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "web-024",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "web-025",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "web-026",
+      "de": "Malwares",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "web-029",
+      "de": "Aplicação",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "web-030",
+      "de": "Malwares",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "web-032",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "web-033",
+      "de": "Equipamentos",
+      "para": "Infraestrutura e equipamentos"
+    },
+    {
+      "id": "web-034",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "web-036",
+      "de": "Continuidade e recuperação",
+      "para": "Operações e continuidade"
+    },
+    {
+      "id": "web-037",
+      "de": "Endereçamento IPv4",
+      "para": "Endereçamento IP"
+    },
+    {
+      "id": "web-038",
+      "de": "Roteamento",
+      "para": "Roteamento e multicast"
+    },
+    {
+      "id": "web-039",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "web-040",
+      "de": "Transporte",
+      "para": "Protocolos e transporte"
+    },
+    {
+      "id": "web-043",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "web-044",
+      "de": "Autenticação e acesso",
+      "para": "Identidade e certificados"
+    },
+    {
+      "id": "web-046",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "web-047",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "web-049",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "web-051",
+      "de": "Gestão de vulnerabilidades",
+      "para": "Vulnerabilidades e testes"
+    },
+    {
+      "id": "web-054",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "web-059",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "web-060",
+      "de": "Ataques e ameaças",
+      "para": "Ataques e malwares"
+    },
+    {
+      "id": "web-062",
+      "de": "Segurança de redes",
+      "para": "Segurança de redes e endpoints"
+    },
+    {
+      "id": "web-065",
+      "de": "Certificados e PKI",
+      "para": "Identidade e certificados"
+    }
+  ]
+}

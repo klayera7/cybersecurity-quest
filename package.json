@@ -9,7 +9,10 @@
     "preview": "vite preview",
     "test:e2e": "playwright test",
     "validate": "node scripts/validate-questions.mjs",
+    "validate:translations": "node scripts/validate-translations.mjs",
+    "list:translations": "node scripts/list-pending-translations.mjs",
     "generate:questions": "node scripts/generate-questions.mjs",
+    "reclassify:subjects": "node scripts/reclassify-subjects.mjs",
     "extract:pdfs": "python scripts/extract-pdfs.py"
   },
   "dependencies": {
